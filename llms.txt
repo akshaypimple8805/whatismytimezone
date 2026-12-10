@@ -1,0 +1,17 @@
+# WhatIsMyTimeZone
+> Free 100% browser-based precision time zone suite for instant IANA time zone auto-detection, live UTC offset and DST countdowns, global time zone conversion, UTC-to-local calculation, multi-city meeting overlap planning, Unix epoch & Discord timestamp generation, and 12h/24h military time conversion.
+
+## Core Chrono Tools
+- [What Is My Time Zone? Auto-Detect IANA, UTC & DST (72 Languages)](https://whatismytimezone.maharashtraboardsolutions.net/): Auto-detects canonical IANA ID (aliasing legacy Asia/Calcutta to Asia/Kolkata), live ticking clock with 12h/24h toggle, UTC offset, DST status with algorithmic next clock-change countdown, Unix epoch ticker, ISO-8601, and 1-click Copy chips.
+- [Time Zone Converter](https://whatismytimezone.maharashtraboardsolutions.net/time-zone-converter/): Bidirectional converter across 40+ global IANA time zones with date/time picker, quick Swap, and exact hour difference readout.
+- [UTC to Local Time Converter](https://whatismytimezone.maharashtraboardsolutions.net/utc-to-local-time/): Live ticking UTC clock, instant HH:MM UTC to local time calculator, and auto-generated 24-hour UTC reference chart for your detected time zone.
+- [Meeting Time Zone Planner](https://whatismytimezone.maharashtraboardsolutions.net/meeting-time-zone-planner/): Responsive multi-city 24-hour draggable overlap slider with business-hours highlights (09:00-17:00), zero mobile overflow, and 1-click Copy Meeting Invite Times.
+- [Daylight Saving Time (DST) Checker](https://whatismytimezone.maharashtraboardsolutions.net/daylight-saving-time-check/): Algorithmic Intl.DateTimeFormat DST inspector showing live active/standard state and exact countdown to the next clock change plus US/EU/UK/AZ/HI DST matrix.
+- [Unix Timestamp & Discord Tag Converter](https://whatismytimezone.maharashtraboardsolutions.net/unix-timestamp-converter/): Live ticking Unix epoch seconds/milliseconds, bidirectional timestamp converter, and 1-click Discord dynamic timestamp tag generator (<t:UNIX:F>, :R, :t, :D).
+- [Military Time Converter (24-Hour Clock)](https://whatismytimezone.maharashtraboardsolutions.net/military-time-converter/): Bidirectional 12-hour AM/PM to 24-hour military time (0000-2359) calculator, spoken military phrasing, and 24-row conversion chart.
+- [All Time Zone Tools Hub](https://whatismytimezone.maharashtraboardsolutions.net/tools/): Directory of all client-side time zone, UTC, DST, epoch, and military time utilities.
+
+## Architecture & Policies
+- Static zero-backend HTML5, CSS3, and Vanilla JavaScript powered natively by browser Intl.DateTimeFormat IANA tzdata with zero server tracking.
+- Contact and feedback: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
