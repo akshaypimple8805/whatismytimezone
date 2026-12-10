@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Яка моя часова зона? Живий годинник IANA, зміщення UTC та літній час</title>
+  <meta name="description" content="Дізнайтеся, в якій часовій зоні ви зараз перебуваєте. Миттєвий визначальник канонічної часової зони IANA, живий tik-тикуючий годинник, зміщення UTC, відлік до переходу на літній час, планувальник зустрічей, позначки часу Unix та Discord.">
+  <meta name="theme-color" content="#fefdfb">
+  <link rel="canonical" href="https://whatismytimezone.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="en" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismytimezone.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismytimezone.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismytimezone.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismytimezone.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismytimezone.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismytimezone.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismytimezone.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismytimezone.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismytimezone.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismytimezone.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismytimezone.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismytimezone.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismytimezone.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismytimezone.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismytimezone.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismytimezone.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismytimezone.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismytimezone.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismytimezone.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismytimezone.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismytimezone.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismytimezone.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismytimezone.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismytimezone.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismytimezone.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismytimezone.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismytimezone.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismytimezone.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismytimezone.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismytimezone.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismytimezone.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismytimezone.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismytimezone.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismytimezone.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismytimezone.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismytimezone.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismytimezone.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismytimezone.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismytimezone.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismytimezone.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismytimezone.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismytimezone.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismytimezone.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismytimezone.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismytimezone.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismytimezone.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismytimezone.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismytimezone.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismytimezone.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismytimezone.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismytimezone.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismytimezone.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismytimezone.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismytimezone.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismytimezone.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismytimezone.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismytimezone.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismytimezone.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismytimezone.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismytimezone.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismytimezone.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismytimezone.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismytimezone.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismytimezone.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismytimezone.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismytimezone.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismytimezone.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismytimezone.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismytimezone.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismytimezone.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismytimezone.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Яка моя часова зона? Живий годинник IANA, зміщення UTC та літній час">
+  <meta property="og:description" content="Дізнайтеся, в якій часовій зоні ви зараз перебуваєте. Миттєвий визначальник канонічної часової зони IANA, живий tik-тикуючий годинник, зміщення UTC, відлік до переходу на літній час, планувальник зустрічей, позначки часу Unix та Discord.">
+  <meta property="og:url" content="https://whatismytimezone.maharashtraboardsolutions.net/uk/">
+  <meta property="og:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Яка моя часова зона? Живий годинник IANA, зміщення UTC та літній час">
+  <meta name="twitter:description" content="Дізнайтеся, в якій часовій зоні ви зараз перебуваєте. Миттєвий визначальник канонічної часової зони IANA, живий tik-тикуючий годинник, зміщення UTC, відлік до переходу на літній час, планувальник зустрічей, позначки часу Unix та Discord.">
+  <meta name="twitter:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239f1239'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23fefdfb' stroke-width='3'/%3E%3Cpath d='M32 20v12l8 5' fill='none' stroke='%23fefdfb' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='15' r='6' fill='%230369a1' stroke='%23fefdfb' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website", "name": "WhatIsMyTimeZone", "url": "https://whatismytimezone.maharashtraboardsolutions.net/", "inLanguage": "uk"}, {"@type": "ImageObject", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/uk/#webpage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/uk/", "name": "Яка моя часова зона? Живий годинник IANA, зміщення UTC та літній час", "inLanguage": "uk", "isPartOf": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Дізнайтеся, в якій часовій зоні ви зараз перебуваєте. Миттєвий визначальник канонічної часової зони IANA, живий tik-тикуючий годинник, зміщення UTC, відлік до переходу на літній час, планувальник зустрічей, позначки часу Unix та Discord."}, {"@type": "BreadcrumbList", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/uk/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://whatismytimezone.maharashtraboardsolutions.net/uk/"}]}, {"@type": "WebApplication", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/uk/#app", "name": "Яка моя часова зона? Живий годинник, зміщення UTC та перевірка літнього часу", "url": "https://whatismytimezone.maharashtraboardsolutions.net/uk/", "inLanguage": "uk", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Дізнайтеся, в якій часовій зоні ви зараз перебуваєте. Миттєвий визначальник канонічної часової зони IANA, живий tik-тикуючий годинник, зміщення UTC, відлік до переходу на літній час, планувальник зустрічей, позначки часу Unix та Discord."}, {"@type": "HowTo", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/uk/#howto", "name": "Як перевірити поточний часовий пояс та планувати міжкордонний час за 3 кроки", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Прочитайте плитки з живим годинником, канонічним часовим поясом IANA, зміщенням UTC та статусом літнього часу угорі сторінки, або натисніть Копіювати ID IANA, Копіювати ISO-8601, Копіювати зміщення UTC або Копіювати епоху."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Перейдіть до конвертера часових поясів, UTC на місцевий або планувальника зустрічей, щоб перекласти конкретні години, такі як 14:00 UTC, або синхронізувати робочі години з 09:00 до 17:00 між міжнародними командами."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Відкрийте перевірку переходу на літній час, Unix і Discord або військовий 24-годинний формат, коли вам потрібен відлік часу до подальшої зміни стрілок, динамічний тег Discord або перетворення у 24-годинний формат."}]}, {"@type": "FAQPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/uk/#faq", "mainEntity": [{"@type": "Question", "name": "Який зараз мій поточний часовий пояс, зміщення UTC та канонічний ідентифікатор IANA?", "acceptedAnswer": {"@type": "Answer", "text": "Подивіться на динамічні плитки метрик угорі WhatIsMyTimeZone відразу після відкриття сторінки. Розв’язник часових поясів Intl вашого браузера виводить канонічний ідентифікатор IANA (наприклад, America/New_York, Europe/London або Asia/Kolkata), точний числовий зсув UTC (наприклад, UTC-05:00 або UTC+05:30), поточну скорочення та живий тикаючий годинник з кнопками копіювання одним кліком."}}, {"@type": "Question", "name": "Ми використовуємо GMT чи UTC, і як перетворити час UTC (наприклад, 14:00 UTC) на місцевий час?", "acceptedAnswer": {"@type": "Answer", "text": "UTC (Coordinated Universal Time), це сучасний атомічний стандарт часу, який використовується на серверах, в авіації та в API планування, тоді як GMT (Greenwich Mean Time), це цивільний часовий пояс на основі сонячного часу UTC+00:00, який дотримується в Великій Британії під час зими до початку BST. Щоб перетворити позначку часу, наприклад 14:00 UTC, на місцевий час, додайте або відніміть поточне зміщення UTC: наприклад, 14:00 UTC дорівнює 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00) або 19:30 IST (UTC+05:30), або скористайтеся вкладкою UTC to Local для миттєвої 24-годинної таблиці."}}, {"@type": "Question", "name": "Чому мій часовий пояс показує стандартний час (EST/PST/IST) замість літнього (EDT/PDT), і ми втратили чи отримали годину?", "acceptedAnswer": {"@type": "Answer", "text": "Ваш пояс показує стандартний час, коли літній час не діє узимку або коли ваш регіон взагалі не практикує сезонного переведення годинників, наприклад Арізона, Гаваї, Індія (IST) та Японія. Під час переходу на літній час годинники переставляються вперед на годину з 01:59 на 03:00 (втрачається одна година сну у 23-годинний день); під час повернення до зимового часу годинники переставляються назад на годину з 01:59 на 01:00 (додається одна година у 25-годинний день)."}}, {"@type": "Question", "name": "Як перевірити та змінити часовий пояс на Windows 11, Mac, iPhone, Android або Nintendo Switch?", "acceptedAnswer": {"@type": "Answer", "text": "На Windows 11 відкрийте Налаштування > Час і мова > Дата і час і увімкніть або вимкніть Встановити часову зону автоматично, або оберіть своє місто вручну. На macOS відкрийте Системні налаштування > Загальне > Дата і час. На iPhone відкрийте Налаштування > Загальне > Дата і час, а на Android, Налаштування > Система > Дата і час. На Nintendo Switch перейдіть до Системних налаштувань > Система > Дата і час, тимчасово вимкніть Синхронізувати годинник через Інтернет, якщо потрібно, і оберіть своє точне місто UTC."}}, {"@type": "Question", "name": "Як спланувати зустріч між декількома часовими поясами без помилок з накладанням?", "acceptedAnswer": {"@type": "Answer", "text": "Відкрийте вкладку Планувальник зустрічей вище, додайте місто кожного учасника, оберіть точну майбутню дату зустрічі, щоб зміни сезонного літнього часу застосовувалися автоматично, і натисніть Знайти найкраще накладення або перетягніть повзунок 15 хвилин. Зелені сегменти виділяють робочі години з 09:00 до 17:00 для кожного міста, а Копіювати час запрошення форматує чіткий багатофузовий підсумок для календарних запрошень."}}, {"@type": "Question", "name": "Як перетворити позначку часу Unix epoch на людську дату або тег Discord <t:...>?", "acceptedAnswer": {"@type": "Answer", "text": "Відкрийте вкладку Unix та Discord вище, вставте будь-яку 10-значну кількість секунд або 13-значну кількість мілісекунд Unix-мітки часу (або оберіть дату та час) та прочитайте миттєві виводи UTC, місцевого часу, ISO-8601 та відносного часу. Нижче від конвертера натисніть Копіювати тег поруч із будь-якою згенерованою теговою Discord, такою як <t:EPOCH:F> для повної дати та часу або <t:EPOCH:R> для живого відліку у повідомленнях Discord."}}, {"@type": "Question", "name": "Як працює перетворення військового часу (24-годинного) порівняно з 12-годинним форматом AM/PM?", "acceptedAnswer": {"@type": "Answer", "text": "Військовий та 24-годинний час рахуються безперервно від 0000 (полуніч, 12:00 AM) до 2359 (23:59, 11:59 PM) без позначок AM або PM. Ранкові години з 01:00 до 11:59 залишаються однаковими з ведучим нулем (наприклад, 0630 для 6:30 ранку), 1200 дорівнює 12:00 полудня, а для годин після полудня або вечора з 1:00 PM до 11:59 PM до години додається 12 (отже, 6:00 PM стає 1800, що вимовляється як «Вісімнадцятьсот годин»)."}}, {"@type": "Question", "name": "Чому штати, такі як Арізона, Юта або Індіана, мають розділені або не дотримуються правил переходу на літній час?", "acceptedAnswer": {"@type": "Answer", "text": "У Сполучених Штатах штати можуть відмовитися від літнього часу, залишаючись на стандартному часі весь рік. Арізона (America/Phoenix) залишається на гірському стандартному часі (UTC-07:00) весь рік, тому у літо вона відповідає PDT, а узимку, MST, хоча Навахо на північному сході Арізони дотримується літнього часу. Юта дотримується гірського часу з літнім часом (UTC-07:00 узимку, UTC-06:00 у літо), тоді як Індіана розділена між America/Indiana/Indianapolis (Східний час) та північно-західними / північно-західними округами на Центральному часі."}}]}]}</script>
+</head>
+<body data-default-mode="myzone">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/uk/" class="brand" aria-label="WhatIsMyTimeZone Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><path d="M16 9v7l5 3" stroke="#9f1239" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="7" r="3" fill="#0369a1"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyTimeZone</strong>
+          <small>Миттєвий визначальник часової зони, зміщення UTC та переходу на літній час</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/uk/" aria-current="page">Головна</a>
+        <a href="/tools/">Інструменти часу</a>
+        <a href="#guide">Посібник</a>
+        <a href="/contact/">Контакти</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk" selected>Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/uk/">Головна</a>
+      <a href="/tools/">Інструменти часу</a>
+      <a href="#guide">Посібник</a>
+      <a href="/contact/">Контакти</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">Яка моя часова зона? Живий годинник, зміщення UTC та перевірка літнього часу</h1>
+      <p class="hero-subtitle">Автоматичне визначення вашої канонічної часової зони IANA, точного зміщення UTC, відліку до переходу на літній час та живого часу Unix Epoch з копіюванням одним к lik ом.</p>
+      <div class="hero-pills" aria-label="Dedicated time zone utilities">
+        <a href="/time-zone-converter/" class="hero-pill">Конвертер часових поясів</a>
+        <a href="/utc-to-local-time/" class="hero-pill">UTC до місцевого</a>
+        <a href="/meeting-time-zone-planner/" class="hero-pill">Планувальник зустрічей</a>
+        <a href="/daylight-saving-time-check/" class="hero-pill">Перевірка літнього часу</a>
+        <a href="/unix-timestamp-converter/" class="hero-pill">Unix та Discord</a>
+        <a href="/military-time-converter/" class="hero-pill">Військовий 24г</a>
+      </div>
+    </div>
+
+    <section id="tzConsole" class="console-card" data-default-mode="myzone" aria-label="Interactive Time Zone Detector, Converter, Meeting Planner, DST, Unix and Military Time Console">
+      <div class="mode-tabs" role="tablist" aria-label="Time zone tool modes">
+        <button type="button" class="mode-tab active" data-mode="myzone" role="tab" aria-selected="true">Мій часовий пояс</button>
+        <button type="button" class="mode-tab" data-mode="converter" role="tab" aria-selected="false">Конвертер часових поясів</button>
+        <button type="button" class="mode-tab" data-mode="utclocal" role="tab" aria-selected="false">UTC до місцевого</button>
+        <button type="button" class="mode-tab" data-mode="meeting" role="tab" aria-selected="false">Планувальник зустрічей</button>
+        <button type="button" class="mode-tab" data-mode="dst" role="tab" aria-selected="false">Перевірка літнього часу</button>
+        <button type="button" class="mode-tab" data-mode="unix" role="tab" aria-selected="false">Unix та Discord</button>
+        <button type="button" class="mode-tab" data-mode="military" role="tab" aria-selected="false">Військовий 24г</button>
+      </div>
+
+      <div data-panel="myzone">
+        <div class="panel-head-row">
+          <h2>Your Live Time Zone, UTC Offset &amp; Canonical IANA Zone</h2>
+          <div class="panel-head-actions">
+            <span id="myZoneBadge" class="status-badge">Detecting...</span>
+            <button id="clockFormatToggleBtn" type="button" class="btn btn-secondary btn-sm">Switch to 12h AM/PM</button>
+          </div>
+        </div>
+
+        <div class="tz-clock-hero">
+          <div>
+            <div id="liveLocalClock" class="tz-clock-big">00:00:00</div>
+            <div id="liveLocalDate" class="tz-date-sub">Detecting browser date and local time zone...</div>
+          </div>
+          <div class="tz-hero-badges">
+            <span id="legacyAliasBadge" class="status-badge is-info" hidden></span>
+          </div>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Канонічний часовий пояс IANA</span>
+            <span id="ianaZoneVal" class="metric-value">Detecting...</span>
+            <span id="ianaRegionSub" class="metric-sub">Browser Intl IANA ID</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Зміщення UTC та назва</span>
+            <span id="utcOffsetVal" class="metric-value">UTC+00:00</span>
+            <span id="tzAbbrVal" class="metric-sub">Standard Time</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Статус та зміна літнього часу</span>
+            <span id="dstStatusVal" class="metric-value">Checking...</span>
+            <span id="dstCountdownSub" class="metric-sub">Scanning upcoming clock change</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Поточний Unix Epoch та ISO</span>
+            <span id="liveEpochVal" class="metric-value">0</span>
+            <span id="liveIsoVal" class="metric-sub">ISO-8601</span>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button id="copyIanaBtn" type="button" class="btn btn-primary">Скопіювати ID IANA</button>
+          <button id="copyIsoBtn" type="button" class="btn btn-secondary">Скопіювати ISO-8601</button>
+          <button id="copyUtcBtn" type="button" class="btn btn-secondary">Скопіювати зміщення UTC</button>
+          <button id="copyEpochBtn" type="button" class="btn btn-secondary">Скопіювати Epoch</button>
+        </div>
+
+        <div class="world-ref-grid" aria-label="Live global reference clocks">
+          <div class="world-ref-card">
+            <span class="world-ref-city">UTC</span>
+            <span id="refUtcTime" class="world-ref-time">00:00:00</span>
+            <span id="refUtcSub" class="world-ref-sub">UTC+00:00</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">New York</span>
+            <span id="refNyTime" class="world-ref-time">00:00:00</span>
+            <span id="refNySub" class="world-ref-sub">America/New_York</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">London</span>
+            <span id="refLonTime" class="world-ref-time">00:00:00</span>
+            <span id="refLonSub" class="world-ref-sub">Europe/London</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">Tokyo</span>
+            <span id="refTokTime" class="world-ref-time">00:00:00</span>
+            <span id="refTokSub" class="world-ref-sub">Asia/Tokyo</span>
+          </div>
+        </div>
+      </div>
+
+      <div data-panel="converter" hidden>
+        <div class="panel-head-row">
+          <h2>Global Time Zone Converter &amp; Hour Difference Calculator</h2>
+          <span id="convDiffReadout" class="status-badge is-info">Ready</span>
+        </div>
+        <div class="input-row">
+          <label for="convDateTimeInput" class="chip-label">Date &amp; Time:</label>
+          <input id="convDateTimeInput" class="text-input" type="datetime-local" aria-label="Date and time to convert">
+          <button id="convNowBtn" type="button" class="btn btn-secondary">Використати поточний час</button>
+        </div>
+        <div class="tz-converter-grid">
+          <div class="ctrl-box">
+            <label for="convFromSelect">З часової зони</label>
+            <select id="convFromSelect" class="select-input"></select>
+          </div>
+          <button id="convSwapBtn" type="button" class="btn btn-secondary" aria-label="Swap source and target time zones">Поміняти зони</button>
+          <div class="ctrl-box">
+            <label for="convToSelect">У часову зону</label>
+            <select id="convToSelect" class="select-input"></select>
+          </div>
+        </div>
+        <div id="convResultMain" class="verdict-banner is-info" role="status">Select source and target time zones to compare times.</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Time Zone</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Date</th>
+                <th>UTC Offset</th>
+              </tr>
+            </thead>
+            <tbody id="convMultiBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="utclocal" hidden>
+        <div class="panel-head-row">
+          <h2>Live UTC Clock &amp; UTC to Local Time Converter</h2>
+          <span id="utcLocalDetectedBadge" class="status-badge is-info">Detecting Local Zone...</span>
+        </div>
+        <div class="tz-clock-hero">
+          <div>
+            <div id="utcLiveClock" class="tz-clock-big">00:00:00 UTC</div>
+            <div id="utcLiveDate" class="tz-date-sub">Coordinated Universal Time</div>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="utcTimeInput" class="text-input" type="time" value="14:00" aria-label="UTC time to convert">
+          <select id="utcTargetZoneSelect" class="select-input" aria-label="Target local time zone"></select>
+          <button id="utcConvertBtn" type="button" class="btn btn-primary">Конвертувати UTC</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Quick UTC:</span>
+          <button type="button" class="sample-chip utc-chip" data-utc="00:00">00:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="12:00">12:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="14:00">14:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="19:00">19:00 UTC</button>
+        </div>
+        <div id="utcConvertResult" class="verdict-banner is-ok" role="status">Converting UTC time to your local zone...</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>UTC Time</th>
+                <th>Local (24h)</th>
+                <th>Local (12h)</th>
+                <th>Day Shift</th>
+              </tr>
+            </thead>
+            <tbody id="utc24TableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="meeting" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-City Meeting Time Zone Overlap Planner</h2>
+        </div>
+        <div class="input-row">
+          <input id="meetingDateInput" class="text-input" type="date" aria-label="Meeting date">
+          <select id="meetingAddSelect" class="select-input" aria-label="Add city time zone"></select>
+          <button id="meetingAddBtn" type="button" class="btn btn-secondary">Додати місто</button>
+          <button id="meetingBestSlotBtn" type="button" class="btn btn-accent">Знайти найкраще накладання</button>
+          <button id="meetingCopyBtn" type="button" class="btn btn-primary">Скопіювати час запрошення</button>
+        </div>
+        <div class="meeting-slider-wrap">
+          <div class="meeting-slider-head">
+            <strong id="meetingSelectedLabel">Selected: 14:00 UTC</strong>
+            <span class="chip-label">Green = 09:00 to 17:00 Work Hours</span>
+          </div>
+          <input id="meetingHourSlider" class="meeting-range" type="range" min="0" max="95" step="1" value="56" aria-label="Meeting UTC time slider">
+          <div class="meeting-scale-labels">
+            <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:45 UTC</span>
+          </div>
+        </div>
+        <div id="meetingCitiesList" class="meeting-cities-list"></div>
+      </div>
+
+      <div data-panel="dst" hidden>
+        <div class="panel-head-row">
+          <h2>Daylight Saving Time (DST) Status &amp; Next Clock Change</h2>
+          <span id="dstInspectStatusBadge" class="status-badge">Checking DST...</span>
+        </div>
+        <div class="input-row">
+          <select id="dstZoneSelect" class="select-input" aria-label="Select time zone for DST inspection"></select>
+          <button id="dstCheckBtn" type="button" class="btn btn-primary">Перевірити DST зони</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Current Offset</span>
+            <span id="dstInspectOffset" class="metric-value">UTC+00:00</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Next Clock Change</span>
+            <span id="dstInspectNextDate" class="metric-value">Scanning...</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Countdown</span>
+            <span id="dstInspectCountdown" class="metric-value">0d 00h 00m 00s</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Shift Direction</span>
+            <span id="dstInspectDirection" class="metric-value">Checking...</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Zone</th>
+                <th>Abbr</th>
+                <th>Current Offset</th>
+                <th>DST Status</th>
+                <th>Next Transition</th>
+              </tr>
+            </thead>
+            <tbody id="dstMatrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="unix" hidden>
+        <div class="panel-head-row">
+          <h2>Unix Epoch Timestamp &amp; Discord Dynamic Tag Generator</h2>
+          <button id="unixCopyNowBtn" type="button" class="btn btn-secondary btn-sm">Скопіювати Epoch</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Live Unix Seconds</span>
+            <span id="unixLiveSeconds" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Unix Milliseconds</span>
+            <span id="unixLiveMillis" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">UTC Output</span>
+            <span id="unixOutUtc" class="metric-value">Ready</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">ISO-8601 &amp; Relative</span>
+            <span id="unixOutIso" class="metric-value">Ready</span>
+            <span id="unixOutRelative" class="metric-sub">Now</span>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="unixInput" class="text-input" type="text" placeholder="Enter Unix timestamp (s or ms)" aria-label="Unix epoch timestamp">
+          <select id="unixUnitSelect" class="select-input" aria-label="Timestamp unit">
+            <option value="auto">Auto (s / ms)</option>
+            <option value="s">Seconds (10-digit)</option>
+            <option value="ms">Milliseconds (13-digit)</option>
+          </select>
+          <button id="unixConvertBtn" type="button" class="btn btn-primary">Конвертувати Епоху</button>
+          <button id="unixUseNowBtn" type="button" class="btn btn-secondary">Використати зараз</button>
+        </div>
+        <div id="unixOutLocal" class="verdict-banner is-info" role="status">Local converted date and time...</div>
+        <div class="input-row">
+          <input id="unixDateInput" class="text-input" type="datetime-local" aria-label="Human date to Unix epoch">
+          <select id="unixDateZoneSelect" class="select-input" aria-label="Input date time zone">
+            <option value="local">My Local Time Zone</option>
+            <option value="utc">UTC</option>
+          </select>
+          <button id="unixDateToEpochBtn" type="button" class="btn btn-accent">Дата в Епоху</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">Epoch (s):</span>
+          <code id="unixOutEpochSec">0</code>
+          <span class="chip-label">Epoch (ms):</span>
+          <code id="unixOutEpochMs">0</code>
+        </div>
+        <div id="discordTagGrid" class="discord-grid"></div>
+      </div>
+
+      <div data-panel="military" hidden>
+        <div class="panel-head-row">
+          <h2>Military Time (24-Hour) &amp; 12-Hour AM/PM Converter</h2>
+        </div>
+        <div class="input-row">
+          <input id="milInput" class="text-input" type="text" value="1800" maxlength="5" placeholder="e.g. 1800 or 0630" aria-label="Military 24-hour time">
+          <button id="milTo12Btn" type="button" class="btn btn-primary">На 12г AM/PM</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Common:</span>
+          <button type="button" class="sample-chip mil-chip" data-mil="0000">0000</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="0600">0600</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1200">1200</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1530">1530</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1800">1800</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2145">2145</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2359">2359</button>
+        </div>
+        <div class="input-row">
+          <select id="stdHourSelect" class="select-input" aria-label="12-hour hour">
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6" selected>6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+          </select>
+          <input id="stdMinInput" class="text-input" type="number" min="0" max="59" value="00" aria-label="Minutes">
+          <select id="stdAmPmSelect" class="select-input" aria-label="AM or PM">
+            <option value="AM">AM</option>
+            <option value="PM" selected>PM</option>
+          </select>
+          <button id="stdToMilBtn" type="button" class="btn btn-accent">На 24г військовий</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Military / 24h</span>
+            <span id="milResult24" class="metric-value">1800 (18:00)</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">12-Hour Standard</span>
+            <span id="milResult12" class="metric-value">6:00 PM</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Spoken Phrasing</span>
+            <span id="milSpoken" class="metric-value">Eighteen Hundred Hours</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Zulu / NATO Note</span>
+            <span id="milZuluNote" class="metric-value">Zulu format: 1800Z</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Military</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Spoken Format</th>
+              </tr>
+            </thead>
+            <tbody id="mil24ChartBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="privacy-sla">100% точність часу на стороні клієнта через нативні API ECMAScript Intl та tzdata браузера: відстеження IP відсутнє, зберігання на сервері відсутнє, спливаючі вікна відсутні.</p>
+      <script>window.TZ_CONFIG = {"defaultMode": "myzone", "pageSlug": "/uk/", "lang": "uk"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Місце для спонсора / AdSense (під консоллю часової зони, без зміни макета)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Пошук «який мій часовий пояс» або «в якому я часовому поясі» часто веде до завантажених сіток мап, застарілих таблиць штатів або інструментів, які все ще видають застарілі імена IANA, такі як Asia/Calcutta замість Asia/Kolkata. WhatIsMyTimeZone одразу читає нативний IntL-годинник вашого браузера над згином сторінки, канонізує застарілі ідентифікатори зон, показує поточні бігучі секунди у форматі 12 або 24 годин, обчислює точний зсув UTC та відлік до наступного переходу на літній час, і об&#x27;єднує глобальний конвертер, інструмент UTC до місцевого часу, мобільний слайдер перекриття зустрічей, конструктор Unix і Discord-міток часу, та конвертер військового часу в одній швидкій робочій області Daylight Porcelain.</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Повний посібник щодо вашої часової зони, канонічних ідентифікаторів IANA, зміщення UTC та правил переходу на літній час</h2>
+        <div class="aeo-capsule">Ваш активний часовий пояс визначається трьома окремими сигналами, що відображаються у живій консолі вище: ваш канонічний ідентифікатор IANA (наприклад, America/New_York, Europe/London або Asia/Kolkata), ваш числовий зсув UTC (наприклад, UTC-05:00 або UTC+05:30) та ваш поточний стан сезонного переходу на літній час. Перевірка всіх трьох разом запобігає помилкам на годину у календарі при роботі через кордони та сервери.</div>
+
+        <h3>1. Канонічна часова зона IANA проти зміщення UTC проти скорочення GMT</h3>
+        <p>Люди часто плутають скорочення часових поясів, такі як EST, CST, PST або IST, із постійними географічними зсувами, хоча скорочення можуть збігатися по всьому світу та змінюватися двічі на рік. Наприклад, IST може означати Indian Standard Time (UTC+05:30), Irish Standard Time (UTC+01:00) та Israel Standard Time (UTC+02:00), а CST, North American Central Standard Time (UTC-06:00), China Standard Time (UTC+08:00) або Cuba Standard Time (UTC-05:00). Канонічні ідентифікатори IANA tzdb у форматі Area/Location вирішують цю неоднозначність, кодуючи кожне історичне та майбутнє правило переходу на літній час для міста.</p>
+
+        <h3>2. Правила переходу на літній час (DST), розділені штати США та глобальні зміни годинників</h3>
+        <p>Чи показує ваш годинник стандартний час (EST, CST, MST, PST) чи літній час (EDT, CDT, MDT, PDT), залежить від національного та регіонального законодавства щодо переведення годинників, а не лише від довготи. У Сполічених Штатах більшість штатів переводять годинники на годину вперед у другу неділю березня о 02:00 за місцевим часом і переводять назад у першу неділю листопада, тоді як Арізона (крім Навахо-Нейшн) та Гаваї залишаються на стандартному часі весь рік. Оскільки Велика Британія та Європейський Союз перемикаються в останню неділю березня і останню неділю жовтня, трансзатлантичні зміщення зсуваються на годину на два-три тижні кожної весни і осені.</p>
+
+        <h3>3. Як перевірити та змінити свій часовий пояс на Windows 11, Mac, iPhone, Android і Nintendo Switch</h3>
+        <p>Коли ноутбук, телефон, консоль або додаток календаря показують неправильний місцевий час, причиною зазвичай є вимкнений перемикач автоматичного часового поясу, місце виходу VPN або застаріле оновлення tzdata після змін у державних правилах. Порівняння даних браузера вище з годинником операційної системи допомагає визначити, чи пов&#x27;язане невідповідність із налаштуваннями пристрою, приховуванням приватності браузера або параметрами облікового запису календаря, такими як Google Calendar або Outlook.</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyTimeZone</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>ECMAScript Intl API &amp; IANA tzdata</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">Інструменти часу</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Інструменти точного часу в одному чистому консолі</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Детектор канонічних IANA та застарілих псевдонімів</h3><p>Визначає ваш браузерний часовий пояс IANA одразу при завантаженні та відображає застарілі псевдоніми, такі як Asia/Calcutta або Europe/Kiev, поточними канонічними назвами.</p></div>
+          <div class="mini-card"><h3>Алгоритмічний відлік до наступного переходу на літній час</h3><p>Сканує майбутні переходи зміщення UTC вашої обраної зони протягом наступних 365 днів, щоб показати точні дати зміни годинника та онлайн-відлік.</p></div>
+          <div class="mini-card"><h3>Мобільний повзунок перекриття зустрічей</h3><p>Порівнюйте 24-годинні перекриття робочого часу між кількома містами за допомогою адаптивної смуги теплових відтінків без переповнення та одноклацкових резюме запрошень.</p></div>
+          <div class="mini-card"><h3>Unix Epoch, теги Discord та військовий 24-годинний формат</h3><p>Генеруйте готові до копіювання коди динамічних міток Discord, конвертуйте 10- або 13-розрядні епохи Unix та перекладайте військовий час у 24-годинному форматі.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Як перевірити поточний часовий пояс та планувати міжкордонний час за 3 кроки</h2>
+        <ol>
+          <li>Прочитайте плитки з живим годинником, канонічним часовим поясом IANA, зміщенням UTC та статусом літнього часу угорі сторінки, або натисніть Копіювати ID IANA, Копіювати ISO-8601, Копіювати зміщення UTC або Копіювати епоху.</li>
+          <li>Перейдіть до конвертера часових поясів, UTC на місцевий або планувальника зустрічей, щоб перекласти конкретні години, такі як 14:00 UTC, або синхронізувати робочі години з 09:00 до 17:00 між міжнародними командами.</li>
+          <li>Відкрийте перевірку переходу на літній час, Unix і Discord або військовий 24-годинний формат, коли вам потрібен відлік часу до подальшої зміни стрілок, динамічний тег Discord або перетворення у 24-годинний формат.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Чому розробники, віддалені команди та подорожуючі довіряють WhatIsMyTimeZone</h2>
+        <ul>
+          <li>Видає чисті канонічні ідентифікатори IANA замість застарілих рядків і відразу на екрані надає перемикачі 12г/24г, ISO-8601 та секунди Епохи.</li>
+          <li>Працює на 100% локально у вашому браузері через нативні API Intl.DateTimeFormat без запису IP, без платних про-підписок і без горизонтального переповнення на мобільних екранах.</li>
+          <li>Поєднує сім інтерактивних хроно-калькуляторів із спеціальними сторінками для закладок та перевіреними локалізаціями на 72 мовах, включаючи п’ять версій з текстом справа наліво.</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Часті питання</h2>
+        <details open>
+          <summary>Який зараз мій поточний часовий пояс, зміщення UTC та канонічний ідентифікатор IANA?</summary>
+          <p>Подивіться на динамічні плитки метрик угорі WhatIsMyTimeZone відразу після відкриття сторінки. Розв’язник часових поясів Intl вашого браузера виводить канонічний ідентифікатор IANA (наприклад, America/New_York, Europe/London або Asia/Kolkata), точний числовий зсув UTC (наприклад, UTC-05:00 або UTC+05:30), поточну скорочення та живий тикаючий годинник з кнопками копіювання одним кліком.</p>
+        </details>
+        <details>
+          <summary>Ми використовуємо GMT чи UTC, і як перетворити час UTC (наприклад, 14:00 UTC) на місцевий час?</summary>
+          <p>UTC (Coordinated Universal Time), це сучасний атомічний стандарт часу, який використовується на серверах, в авіації та в API планування, тоді як GMT (Greenwich Mean Time), це цивільний часовий пояс на основі сонячного часу UTC+00:00, який дотримується в Великій Британії під час зими до початку BST. Щоб перетворити позначку часу, наприклад 14:00 UTC, на місцевий час, додайте або відніміть поточне зміщення UTC: наприклад, 14:00 UTC дорівнює 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00) або 19:30 IST (UTC+05:30), або скористайтеся вкладкою UTC to Local для миттєвої 24-годинної таблиці.</p>
+        </details>
+        <details>
+          <summary>Чому мій часовий пояс показує стандартний час (EST/PST/IST) замість літнього (EDT/PDT), і ми втратили чи отримали годину?</summary>
+          <p>Ваш пояс показує стандартний час, коли літній час не діє узимку або коли ваш регіон взагалі не практикує сезонного переведення годинників, наприклад Арізона, Гаваї, Індія (IST) та Японія. Під час переходу на літній час годинники переставляються вперед на годину з 01:59 на 03:00 (втрачається одна година сну у 23-годинний день); під час повернення до зимового часу годинники переставляються назад на годину з 01:59 на 01:00 (додається одна година у 25-годинний день).</p>
+        </details>
+        <details>
+          <summary>Як перевірити та змінити часовий пояс на Windows 11, Mac, iPhone, Android або Nintendo Switch?</summary>
+          <p>На Windows 11 відкрийте Налаштування &gt; Час і мова &gt; Дата і час і увімкніть або вимкніть Встановити часову зону автоматично, або оберіть своє місто вручну. На macOS відкрийте Системні налаштування &gt; Загальне &gt; Дата і час. На iPhone відкрийте Налаштування &gt; Загальне &gt; Дата і час, а на Android, Налаштування &gt; Система &gt; Дата і час. На Nintendo Switch перейдіть до Системних налаштувань &gt; Система &gt; Дата і час, тимчасово вимкніть Синхронізувати годинник через Інтернет, якщо потрібно, і оберіть своє точне місто UTC.</p>
+        </details>
+        <details>
+          <summary>Як спланувати зустріч між декількома часовими поясами без помилок з накладанням?</summary>
+          <p>Відкрийте вкладку Планувальник зустрічей вище, додайте місто кожного учасника, оберіть точну майбутню дату зустрічі, щоб зміни сезонного літнього часу застосовувалися автоматично, і натисніть Знайти найкраще накладення або перетягніть повзунок 15 хвилин. Зелені сегменти виділяють робочі години з 09:00 до 17:00 для кожного міста, а Копіювати час запрошення форматує чіткий багатофузовий підсумок для календарних запрошень.</p>
+        </details>
+        <details>
+          <summary>Як перетворити позначку часу Unix epoch на людську дату або тег Discord &lt;t:...&gt;?</summary>
+          <p>Відкрийте вкладку Unix та Discord вище, вставте будь-яку 10-значну кількість секунд або 13-значну кількість мілісекунд Unix-мітки часу (або оберіть дату та час) та прочитайте миттєві виводи UTC, місцевого часу, ISO-8601 та відносного часу. Нижче від конвертера натисніть Копіювати тег поруч із будь-якою згенерованою теговою Discord, такою як &lt;t:EPOCH:F&gt; для повної дати та часу або &lt;t:EPOCH:R&gt; для живого відліку у повідомленнях Discord.</p>
+        </details>
+        <details>
+          <summary>Як працює перетворення військового часу (24-годинного) порівняно з 12-годинним форматом AM/PM?</summary>
+          <p>Військовий та 24-годинний час рахуються безперервно від 0000 (полуніч, 12:00 AM) до 2359 (23:59, 11:59 PM) без позначок AM або PM. Ранкові години з 01:00 до 11:59 залишаються однаковими з ведучим нулем (наприклад, 0630 для 6:30 ранку), 1200 дорівнює 12:00 полудня, а для годин після полудня або вечора з 1:00 PM до 11:59 PM до години додається 12 (отже, 6:00 PM стає 1800, що вимовляється як «Вісімнадцятьсот годин»).</p>
+        </details>
+        <details>
+          <summary>Чому штати, такі як Арізона, Юта або Індіана, мають розділені або не дотримуються правил переходу на літній час?</summary>
+          <p>У Сполучених Штатах штати можуть відмовитися від літнього часу, залишаючись на стандартному часі весь рік. Арізона (America/Phoenix) залишається на гірському стандартному часі (UTC-07:00) весь рік, тому у літо вона відповідає PDT, а узимку, MST, хоча Навахо на північному сході Арізони дотримується літнього часу. Юта дотримується гірського часу з літнім часом (UTC-07:00 узимку, UTC-06:00 у літо), тоді як Індіана розділена між America/Indiana/Indianapolis (Східний час) та північно-західними / північно-західними округами на Центральному часі.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% точність часу на стороні клієнта через нативні API ECMAScript Intl та tzdata браузера: відстеження IP відсутнє, зберігання на сервері відсутнє, спливаючі вікна відсутні.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyTimeZone</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser IANA Time Zone Detector, UTC Converter &amp; DST Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/tz-engine.js" defer></script>
+  <script src="/assets/js/tz-modes.js" defer></script>
+</body>
+</html>

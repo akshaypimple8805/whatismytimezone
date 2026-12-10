@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="kk" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Менің уақыт аймағым қандай? Canonic IANA, UTC офсеті және DST сағаты</title>
+  <meta name="description" content="Сіз қазір қай уақыт аймағыңызды біліңіз. Canonic IANA уақыт аймағы анықтаушысы, тик сағат, UTC офсеті, DST саны, кездесу жоспарласы, Unix және Discord таңбалары.">
+  <meta name="theme-color" content="#fefdfb">
+  <link rel="canonical" href="https://whatismytimezone.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="en" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismytimezone.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismytimezone.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismytimezone.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismytimezone.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismytimezone.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismytimezone.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismytimezone.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismytimezone.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismytimezone.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismytimezone.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismytimezone.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismytimezone.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismytimezone.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismytimezone.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismytimezone.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismytimezone.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismytimezone.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismytimezone.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismytimezone.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismytimezone.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismytimezone.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismytimezone.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismytimezone.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismytimezone.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismytimezone.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismytimezone.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismytimezone.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismytimezone.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismytimezone.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismytimezone.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismytimezone.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismytimezone.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismytimezone.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismytimezone.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismytimezone.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismytimezone.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismytimezone.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismytimezone.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismytimezone.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismytimezone.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismytimezone.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismytimezone.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismytimezone.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismytimezone.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismytimezone.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismytimezone.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismytimezone.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismytimezone.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismytimezone.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismytimezone.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismytimezone.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismytimezone.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismytimezone.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismytimezone.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismytimezone.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismytimezone.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismytimezone.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismytimezone.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismytimezone.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismytimezone.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismytimezone.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismytimezone.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismytimezone.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismytimezone.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismytimezone.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismytimezone.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismytimezone.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismytimezone.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismytimezone.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismytimezone.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismytimezone.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Менің уақыт аймағым қандай? Canonic IANA, UTC офсеті және DST сағаты">
+  <meta property="og:description" content="Сіз қазір қай уақыт аймағыңызды біліңіз. Canonic IANA уақыт аймағы анықтаушысы, тик сағат, UTC офсеті, DST саны, кездесу жоспарласы, Unix және Discord таңбалары.">
+  <meta property="og:url" content="https://whatismytimezone.maharashtraboardsolutions.net/kk/">
+  <meta property="og:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Менің уақыт аймағым қандай? Canonic IANA, UTC офсеті және DST сағаты">
+  <meta name="twitter:description" content="Сіз қазір қай уақыт аймағыңызды біліңіз. Canonic IANA уақыт аймағы анықтаушысы, тик сағат, UTC офсеті, DST саны, кездесу жоспарласы, Unix және Discord таңбалары.">
+  <meta name="twitter:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239f1239'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23fefdfb' stroke-width='3'/%3E%3Cpath d='M32 20v12l8 5' fill='none' stroke='%23fefdfb' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='15' r='6' fill='%230369a1' stroke='%23fefdfb' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website", "name": "WhatIsMyTimeZone", "url": "https://whatismytimezone.maharashtraboardsolutions.net/", "inLanguage": "kk"}, {"@type": "ImageObject", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/kk/#webpage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/kk/", "name": "Менің уақыт аймағым қандай? Canonic IANA, UTC офсеті және DST сағаты", "inLanguage": "kk", "isPartOf": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Сіз қазір қай уақыт аймағыңызды біліңіз. Canonic IANA уақыт аймағы анықтаушысы, тик сағат, UTC офсеті, DST саны, кездесу жоспарласы, Unix және Discord таңбалары."}, {"@type": "BreadcrumbList", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/kk/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Басты бет", "item": "https://whatismytimezone.maharashtraboardsolutions.net/kk/"}]}, {"@type": "WebApplication", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/kk/#app", "name": "Менің уақыт аймағым қандай? Тік сағат, UTC офсеті және DST тексеру", "url": "https://whatismytimezone.maharashtraboardsolutions.net/kk/", "inLanguage": "kk", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Сіз қазір қай уақыт аймағыңызды біліңіз. Canonic IANA уақыт аймағы анықтаушысы, тик сағат, UTC офсеті, DST саны, кездесу жоспарласы, Unix және Discord таңбалары."}, {"@type": "HowTo", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/kk/#howto", "name": "Ағымдағы уақыт бөлшегіңізді тексеру және 3 қадамда шекарадан тыс уақытты жоспарлау", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Беттің басындағы онлайн сағат, Канон IANA Бөлшегі, UTC Офсеті және DST Статусы тақталарын оқыңыз, немесе Copy IANA ID, Copy ISO-8601, Copy UTC Offset, немесе Copy Epoch-тің батырмаларын басыңыз."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Ауытты уақыт аймағына, UTC-ден жергілікті уақытқа немесе кездесу жоспарлаушысына өтіңіз, мысалы 14:00 UTC-ны ауыстыру немесе халықаралық командаларға 09:00-ден 17:00-ге жұмыс уақытын сәйкестендіру үшін."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Сағатты өзгерту саны, Discord динамик тегі немесе 24-сағатты ауыстыру қажет болса DST-ны тексеру, Unix және Discord немесе Askerlik 24h-ны ашыңыз."}]}, {"@type": "FAQPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/kk/#faq", "mainEntity": [{"@type": "Question", "name": "Menin á stingi uaqt ý ajymaq, UTC offset men kanonik IANA belgem ne?", "acceptedAnswer": {"@type": "Answer", "text": "WhatIsMyTimeZone беті ашылғанда басты беттегі ағымдағы метрлік тақталарға қараңыз. Сіздің браузеріңіздің Intl уақыт аймағы шешімдері сіздің canonikal IANA идентификаторыңызды (мысақ, America/New_York, Europe/London немесе Asia/Kolkata), дәл сандық UTC офсетіңізді (мысақ, UTC-05:00 немесе UTC+05:30), сіздің актив қысқаша атауңызды және 1-тіркеу Copy түймелері бар ағымдағы тик сағатты шығарады."}}, {"@type": "Question", "name": "Біз GMT-демі UTC-деміміз, және UTC уақытын (мысақ, 14:00 UTC) өзімнің жергілікті уақытыма қалай өткіземін?", "acceptedAnswer": {"@type": "Answer", "text": "UTC (Coordinated Universal Time), серверлер, авиация және ресми кестелеу API-лерінің қолданылатын,jana atomik uaqyt standarty, GMT (Greenwich Mean Time), UTC+00:00 boylai quyashka bagalanghan aqparat uaqyt belti, Britaniya-da kystyn BST basqanyn aldynda qollaniladi. 14:00 UTC dep atalgan uaqyt belgisigizdi oz uaqyngizge o'zgartyrtu kerek, bunaqa: 14:00 UTC = 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00), 19:30 IST (UTC+05:30), allaginiz kerek bolsa 'UTC to Local' betinden 24-saatlik jadynyzdi koriniz."}}, {"@type": "Question", "name": "Менің уақыт бөл i г i м Standard Time (EST/PST/IST) деп көр i нед i, б i рақ Daylight Time (EDT/PDT) деп емес, және б i з сағатты қойдық ба, алдырдық ба?", "acceptedAnswer": {"@type": "Answer", "text": "Сіздің көңілңіз зимадағы күнінің күшті күшінен немесе сіздің айдыңыз әлеуметтік сағат өзгерістерін жүргізбейтін кезде Стандарт күні көрсетеді, бұл ретте Аризона, Хвайи, Индия (ИСТ) және Япония ретінде түсінілетін. Қияқтылыққа дейін сағаттар бір сағатқа арттырылады: 01:59-ден 03:00-ге (қалған бір сағат үйнінде); қияқтылыққа дейін сағаттар бір сағатқа қысқартылады: 01:59-ден 01:00-ге (25 сағаттан тұратын күнде бір сағат алуға болады)."}}, {"@type": "Question", "name": "Windows 11, Mac, iPhone, Android немесе Nintendo Switch-те уақыт бөл i г i м i н тексеру және өзгерту қалай?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11-де Баптаулар > Уақыт және тіл > Күн және уақыт бөліміне өтіңіз, Уақыт бөлмесіне автоматты орнатуды қосуңыз немесе қалаңызды қолмен таңдаңыз. macOS-де Жүйелік баптаулар > Жалпы > Күн және уақыт бөліміне өтіңіз. iPhone-де Баптаулар > Жалпы > Күн және уақыт, Android-де Баптаулар > Жүйе > Күн және уақыт бөліміне өтіңіз. Nintendo Switch-де Жүйелік баптаулар > Жүйе > Күн және уақыт бөліміне өтіңіз, қажет болса Интернет арқылы сағатты синхрондауды уақытша ошырыңыз және дәл UTC қалаңызды таңдаңыз."}}, {"@type": "Question", "name": "Көп уақыт бөл i г i не сәйкес кездесуге жоспар салу және өт i спелерден сақтану қалай?", "acceptedAnswer": {"@type": "Answer", "text": "Жоғарғыдағы «Meeting Planner» бетін ашыңыз, әрбір қатысушының қаласын қосыңыз, мезгілдігіңізге сәйкес уақытты таңдаңыз, содан кейін «Find Best Overlap» түймесін басыңыз немесе 15 минуттық сызықтың орынын өзгертіңіз. Жасыл бөлектер әрбір қала үшін 09:00-ден 17:00-ге дейінгі жұмыс уақытын көрсетеді, «Copy Invite Times» календар шақырулары үшін анық көп-зоналы қысқаша ақпаратты дайындайды."}}, {"@type": "Question", "name": "Unix epoch timestamp-ды адамға түс i н i к берет i н күннекке немесе Discord <t:EPOCH:F> тег i не қалай өтк i зуге болады?", "acceptedAnswer": {"@type": "Answer", "text": "Жоғарғыдағы «Unix & Discord» бетін ашыңыз, 10 ханалы секундты немесе 13 ханалы миллисекундты Unix таңбаларын қосыңыз (немесе күн мен уақытты таңдаңыз), содан кейін UTC, жергілікті уақыт, ISO-8601 және сабақша уақыт нәтижелерін оқыңыз. Конвертердің төменінде, әрбір жасалған Discord тегінің қасындағы «Copy Tag» түймесін басыңı z, мысалы: <t:EPOCH:F> толық күн мен уақыт үшін немесе <t:EPOCH:R> Discord хабарламаларындағы тікелей санау үшін."}}, {"@type": "Question", "name": "Askerlik (24-сағатты) уақыт өтк i зу 12-сағатты AM/PM-ден қалай фарқлайды?", "acceptedAnswer": {"@type": "Answer", "text": "Аскерлік және 24-сағатты уақыт 0000 (түнгі 12:00 AM) бастап 2359 (кешті 11:59 PM) дейін AM немесе PM белгісіз жалпырақ есептеледі. Ертеңгі сағаттар 01:00-ден 11:59-ге дейін алдыңғы нөлмен бірдей қалады (мысақ, 6:30 AM үшін 0630), 1200, түнгі 12:00 PM-ге тең, ал күндізгі немесе кешкі сағаттар 1:00 PM-ден 11:59 PM-ге дейін сағатқа 12 қосылды (мысақ, 6:00 PM, 1800, «Екі жүз онсыз бес» деп оқылады)."}}, {"@type": "Question", "name": "Neden Arizona, Utah, Indiiana мұндай бөл i нген немесе DST-ке сәйкес емес ережелер i бар?", "acceptedAnswer": {"@type": "Answer", "text": "АҚШ штаттары күндізгі сағатты өткізуден бас тартып, жыл бойы стандартты сағатқа өте алады. Аризона (America/Phoenix) жыл бойы Маунтин стандартты сағатта (UTC-07:00) қалады, сондықтан жазда PDT-ге, кызда MST-ге сәйкес келеді, бірақ шоғыс Аризонадағы Навахо ұлттығы DST-ді сақтайды. Юта Маунтин уақыттағы DST-ді (қызда UTC-07:00, жазда UTC-06:00) сақтайды, ал Индиана America/Indiana/Indianapolis (Шығыс) және шол/sh ығыс округтеріне бөлінген, олар Орталық уақытта."}}]}]}</script>
+</head>
+<body data-default-mode="myzone">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/kk/" class="brand" aria-label="WhatIsMyTimeZone Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><path d="M16 9v7l5 3" stroke="#9f1239" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="7" r="3" fill="#0369a1"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyTimeZone</strong>
+          <small>Ұзақтық аймағы, UTC офсеті және DST анықтаушысы</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/kk/" aria-current="page">Басты бет</a>
+        <a href="/tools/">Уақыт құралдары</a>
+        <a href="#guide">Нұсқаулық</a>
+        <a href="/contact/">Байланыс</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk" selected>Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/kk/">Басты бет</a>
+      <a href="/tools/">Уақыт құралдары</a>
+      <a href="#guide">Нұсқаулық</a>
+      <a href="/contact/">Байланыс</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">Менің уақыт аймағым қандай? Тік сағат, UTC офсеті және DST тексеру</h1>
+      <p class="hero-subtitle">Canonic IANA уақыт аймағыңызды, тоғыз UTC офсетін, күндізгі сағатты сақтау саны мен тик Unix Epoch-ты 1-босынан көшіру тақталарымен анықтаңыз.</p>
+      <div class="hero-pills" aria-label="Dedicated time zone utilities">
+        <a href="/time-zone-converter/" class="hero-pill">Бөл i к өтк i зуш i</a>
+        <a href="/utc-to-local-time/" class="hero-pill">UTC-ден жерг i л i кке</a>
+        <a href="/meeting-time-zone-planner/" class="hero-pill">Кездесу жоспарласушы</a>
+        <a href="/daylight-saving-time-check/" class="hero-pill">DST тексеру</a>
+        <a href="/unix-timestamp-converter/" class="hero-pill">Unix &amp; Discord</a>
+        <a href="/military-time-converter/" class="hero-pill">Аскерлік 24 сағат</a>
+      </div>
+    </div>
+
+    <section id="tzConsole" class="console-card" data-default-mode="myzone" aria-label="Interactive Time Zone Detector, Converter, Meeting Planner, DST, Unix and Military Time Console">
+      <div class="mode-tabs" role="tablist" aria-label="Time zone tool modes">
+        <button type="button" class="mode-tab active" data-mode="myzone" role="tab" aria-selected="true">М ening уақыт бөл i г i м</button>
+        <button type="button" class="mode-tab" data-mode="converter" role="tab" aria-selected="false">Бөл i к өтк i зуш i</button>
+        <button type="button" class="mode-tab" data-mode="utclocal" role="tab" aria-selected="false">UTC-ден жерг i л i кке</button>
+        <button type="button" class="mode-tab" data-mode="meeting" role="tab" aria-selected="false">Кездесу жоспарласушы</button>
+        <button type="button" class="mode-tab" data-mode="dst" role="tab" aria-selected="false">DST тексеру</button>
+        <button type="button" class="mode-tab" data-mode="unix" role="tab" aria-selected="false">Unix &amp; Discord</button>
+        <button type="button" class="mode-tab" data-mode="military" role="tab" aria-selected="false">Аскерлік 24 сағат</button>
+      </div>
+
+      <div data-panel="myzone">
+        <div class="panel-head-row">
+          <h2>Your Live Time Zone, UTC Offset &amp; Canonical IANA Zone</h2>
+          <div class="panel-head-actions">
+            <span id="myZoneBadge" class="status-badge">Detecting...</span>
+            <button id="clockFormatToggleBtn" type="button" class="btn btn-secondary btn-sm">Switch to 12h AM/PM</button>
+          </div>
+        </div>
+
+        <div class="tz-clock-hero">
+          <div>
+            <div id="liveLocalClock" class="tz-clock-big">00:00:00</div>
+            <div id="liveLocalDate" class="tz-date-sub">Detecting browser date and local time zone...</div>
+          </div>
+          <div class="tz-hero-badges">
+            <span id="legacyAliasBadge" class="status-badge is-info" hidden></span>
+          </div>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Канон IANA аймағы</span>
+            <span id="ianaZoneVal" class="metric-value">Detecting...</span>
+            <span id="ianaRegionSub" class="metric-sub">Browser Intl IANA ID</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">UTC офсеті және атауы</span>
+            <span id="utcOffsetVal" class="metric-value">UTC+00:00</span>
+            <span id="tzAbbrVal" class="metric-sub">Standard Time</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">DST статусы және өзгерісі</span>
+            <span id="dstStatusVal" class="metric-value">Checking...</span>
+            <span id="dstCountdownSub" class="metric-sub">Scanning upcoming clock change</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Жауапты Unix Epoch және ISO</span>
+            <span id="liveEpochVal" class="metric-value">0</span>
+            <span id="liveIsoVal" class="metric-sub">ISO-8601</span>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button id="copyIanaBtn" type="button" class="btn btn-primary">IANA ID-ны көшіру</button>
+          <button id="copyIsoBtn" type="button" class="btn btn-secondary">ISO-8601-ны көшіру</button>
+          <button id="copyUtcBtn" type="button" class="btn btn-secondary">UTC офсетін көшіру</button>
+          <button id="copyEpochBtn" type="button" class="btn btn-secondary">Epoch-ты көшіру</button>
+        </div>
+
+        <div class="world-ref-grid" aria-label="Live global reference clocks">
+          <div class="world-ref-card">
+            <span class="world-ref-city">UTC</span>
+            <span id="refUtcTime" class="world-ref-time">00:00:00</span>
+            <span id="refUtcSub" class="world-ref-sub">UTC+00:00</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">New York</span>
+            <span id="refNyTime" class="world-ref-time">00:00:00</span>
+            <span id="refNySub" class="world-ref-sub">America/New_York</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">London</span>
+            <span id="refLonTime" class="world-ref-time">00:00:00</span>
+            <span id="refLonSub" class="world-ref-sub">Europe/London</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">Tokyo</span>
+            <span id="refTokTime" class="world-ref-time">00:00:00</span>
+            <span id="refTokSub" class="world-ref-sub">Asia/Tokyo</span>
+          </div>
+        </div>
+      </div>
+
+      <div data-panel="converter" hidden>
+        <div class="panel-head-row">
+          <h2>Global Time Zone Converter &amp; Hour Difference Calculator</h2>
+          <span id="convDiffReadout" class="status-badge is-info">Ready</span>
+        </div>
+        <div class="input-row">
+          <label for="convDateTimeInput" class="chip-label">Date &amp; Time:</label>
+          <input id="convDateTimeInput" class="text-input" type="datetime-local" aria-label="Date and time to convert">
+          <button id="convNowBtn" type="button" class="btn btn-secondary">Қазіргі уақытты пайдалану</button>
+        </div>
+        <div class="tz-converter-grid">
+          <div class="ctrl-box">
+            <label for="convFromSelect">Бастапқы уақыт аймағы</label>
+            <select id="convFromSelect" class="select-input"></select>
+          </div>
+          <button id="convSwapBtn" type="button" class="btn btn-secondary" aria-label="Swap source and target time zones">Аймақтарды ауыстыру</button>
+          <div class="ctrl-box">
+            <label for="convToSelect">Келесі уақыт аймағы</label>
+            <select id="convToSelect" class="select-input"></select>
+          </div>
+        </div>
+        <div id="convResultMain" class="verdict-banner is-info" role="status">Select source and target time zones to compare times.</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Time Zone</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Date</th>
+                <th>UTC Offset</th>
+              </tr>
+            </thead>
+            <tbody id="convMultiBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="utclocal" hidden>
+        <div class="panel-head-row">
+          <h2>Live UTC Clock &amp; UTC to Local Time Converter</h2>
+          <span id="utcLocalDetectedBadge" class="status-badge is-info">Detecting Local Zone...</span>
+        </div>
+        <div class="tz-clock-hero">
+          <div>
+            <div id="utcLiveClock" class="tz-clock-big">00:00:00 UTC</div>
+            <div id="utcLiveDate" class="tz-date-sub">Coordinated Universal Time</div>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="utcTimeInput" class="text-input" type="time" value="14:00" aria-label="UTC time to convert">
+          <select id="utcTargetZoneSelect" class="select-input" aria-label="Target local time zone"></select>
+          <button id="utcConvertBtn" type="button" class="btn btn-primary">UTC-ге өткізу</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Quick UTC:</span>
+          <button type="button" class="sample-chip utc-chip" data-utc="00:00">00:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="12:00">12:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="14:00">14:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="19:00">19:00 UTC</button>
+        </div>
+        <div id="utcConvertResult" class="verdict-banner is-ok" role="status">Converting UTC time to your local zone...</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>UTC Time</th>
+                <th>Local (24h)</th>
+                <th>Local (12h)</th>
+                <th>Day Shift</th>
+              </tr>
+            </thead>
+            <tbody id="utc24TableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="meeting" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-City Meeting Time Zone Overlap Planner</h2>
+        </div>
+        <div class="input-row">
+          <input id="meetingDateInput" class="text-input" type="date" aria-label="Meeting date">
+          <select id="meetingAddSelect" class="select-input" aria-label="Add city time zone"></select>
+          <button id="meetingAddBtn" type="button" class="btn btn-secondary">Қаланы қосу</button>
+          <button id="meetingBestSlotBtn" type="button" class="btn btn-accent">Ең жаңық араластыруды табу</button>
+          <button id="meetingCopyBtn" type="button" class="btn btn-primary">Қатысу уақытын көшіру</button>
+        </div>
+        <div class="meeting-slider-wrap">
+          <div class="meeting-slider-head">
+            <strong id="meetingSelectedLabel">Selected: 14:00 UTC</strong>
+            <span class="chip-label">Green = 09:00 to 17:00 Work Hours</span>
+          </div>
+          <input id="meetingHourSlider" class="meeting-range" type="range" min="0" max="95" step="1" value="56" aria-label="Meeting UTC time slider">
+          <div class="meeting-scale-labels">
+            <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:45 UTC</span>
+          </div>
+        </div>
+        <div id="meetingCitiesList" class="meeting-cities-list"></div>
+      </div>
+
+      <div data-panel="dst" hidden>
+        <div class="panel-head-row">
+          <h2>Daylight Saving Time (DST) Status &amp; Next Clock Change</h2>
+          <span id="dstInspectStatusBadge" class="status-badge">Checking DST...</span>
+        </div>
+        <div class="input-row">
+          <select id="dstZoneSelect" class="select-input" aria-label="Select time zone for DST inspection"></select>
+          <button id="dstCheckBtn" type="button" class="btn btn-primary">Болмалы уақытты тексеру</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Current Offset</span>
+            <span id="dstInspectOffset" class="metric-value">UTC+00:00</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Next Clock Change</span>
+            <span id="dstInspectNextDate" class="metric-value">Scanning...</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Countdown</span>
+            <span id="dstInspectCountdown" class="metric-value">0d 00h 00m 00s</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Shift Direction</span>
+            <span id="dstInspectDirection" class="metric-value">Checking...</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Zone</th>
+                <th>Abbr</th>
+                <th>Current Offset</th>
+                <th>DST Status</th>
+                <th>Next Transition</th>
+              </tr>
+            </thead>
+            <tbody id="dstMatrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="unix" hidden>
+        <div class="panel-head-row">
+          <h2>Unix Epoch Timestamp &amp; Discord Dynamic Tag Generator</h2>
+          <button id="unixCopyNowBtn" type="button" class="btn btn-secondary btn-sm">Epoch-ты көшіру</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Live Unix Seconds</span>
+            <span id="unixLiveSeconds" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Unix Milliseconds</span>
+            <span id="unixLiveMillis" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">UTC Output</span>
+            <span id="unixOutUtc" class="metric-value">Ready</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">ISO-8601 &amp; Relative</span>
+            <span id="unixOutIso" class="metric-value">Ready</span>
+            <span id="unixOutRelative" class="metric-sub">Now</span>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="unixInput" class="text-input" type="text" placeholder="Enter Unix timestamp (s or ms)" aria-label="Unix epoch timestamp">
+          <select id="unixUnitSelect" class="select-input" aria-label="Timestamp unit">
+            <option value="auto">Auto (s / ms)</option>
+            <option value="s">Seconds (10-digit)</option>
+            <option value="ms">Milliseconds (13-digit)</option>
+          </select>
+          <button id="unixConvertBtn" type="button" class="btn btn-primary">Эпохаға өткізу</button>
+          <button id="unixUseNowBtn" type="button" class="btn btn-secondary">Қазір пайдалану</button>
+        </div>
+        <div id="unixOutLocal" class="verdict-banner is-info" role="status">Local converted date and time...</div>
+        <div class="input-row">
+          <input id="unixDateInput" class="text-input" type="datetime-local" aria-label="Human date to Unix epoch">
+          <select id="unixDateZoneSelect" class="select-input" aria-label="Input date time zone">
+            <option value="local">My Local Time Zone</option>
+            <option value="utc">UTC</option>
+          </select>
+          <button id="unixDateToEpochBtn" type="button" class="btn btn-accent">Күнін эпохаға өткізу</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">Epoch (s):</span>
+          <code id="unixOutEpochSec">0</code>
+          <span class="chip-label">Epoch (ms):</span>
+          <code id="unixOutEpochMs">0</code>
+        </div>
+        <div id="discordTagGrid" class="discord-grid"></div>
+      </div>
+
+      <div data-panel="military" hidden>
+        <div class="panel-head-row">
+          <h2>Military Time (24-Hour) &amp; 12-Hour AM/PM Converter</h2>
+        </div>
+        <div class="input-row">
+          <input id="milInput" class="text-input" type="text" value="1800" maxlength="5" placeholder="e.g. 1800 or 0630" aria-label="Military 24-hour time">
+          <button id="milTo12Btn" type="button" class="btn btn-primary">12h AM/PM-ге өткізу</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Common:</span>
+          <button type="button" class="sample-chip mil-chip" data-mil="0000">0000</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="0600">0600</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1200">1200</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1530">1530</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1800">1800</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2145">2145</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2359">2359</button>
+        </div>
+        <div class="input-row">
+          <select id="stdHourSelect" class="select-input" aria-label="12-hour hour">
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6" selected>6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+          </select>
+          <input id="stdMinInput" class="text-input" type="number" min="0" max="59" value="00" aria-label="Minutes">
+          <select id="stdAmPmSelect" class="select-input" aria-label="AM or PM">
+            <option value="AM">AM</option>
+            <option value="PM" selected>PM</option>
+          </select>
+          <button id="stdToMilBtn" type="button" class="btn btn-accent">24h әскери уақытқа өткізу</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Military / 24h</span>
+            <span id="milResult24" class="metric-value">1800 (18:00)</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">12-Hour Standard</span>
+            <span id="milResult12" class="metric-value">6:00 PM</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Spoken Phrasing</span>
+            <span id="milSpoken" class="metric-value">Eighteen Hundred Hours</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Zulu / NATO Note</span>
+            <span id="milZuluNote" class="metric-value">Zulu format: 1800Z</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Military</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Spoken Format</th>
+              </tr>
+            </thead>
+            <tbody id="mil24ChartBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="privacy-sla">100% клиент-жақ таңбалы уақыт: натив ECMAScript Intl API және браузер tzdata арқылы: IP-кеңесу жоқ, серверде сақтау жоқ, pop-up-тар жоқ.</p>
+      <script>window.TZ_CONFIG = {"defaultMode": "myzone", "pageSlug": "/kk/", "lang": "kk"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Спонсор / AdSense дайын орын (Уақыт бетінен төмен, макет ауыстырылмайды)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Менің уақыт аймағым не немесе мен қай уақыт аймағындамын деп іздеу сізді бейбітшілікке толмаған карта сіткелеріне, ескі мемлекеттік кестеге немесе Asia/Calcutta орынында Asia/Kolkata деп емес, кемсітілген IANA теңдеулерін шығаруға ыдыратын құралдарға әкелуі мүмкін. WhatIsMyTimeZone сіздің браузеріңіздің Intl сағатын беттің басында оқиды, ескі аймақ идентификаторларын канондылайды, сіздің тік уақыттың секундтарын 12-сағатты немесе 24-сағатты форматында көрсетеді, сіздің тоғыз UTC офсетіңізді және келесі күндің уақытты өзгерту (DST) өткізу санының санына есептеді және бір тез &#x27;Daylight Porcelain&#x27; жұмыс орындарындағы глобалды конвертерді, UTC-ден жергілікті уақытқа құралды, мобайл-қауіпсіз кездесулердің орталу-slider-ін, Unix және Discord таңбалаушысын құрылғыны және әскери уақыт конвертерін бірегейлендіреді.</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Уақыт аймағыңыз, canonic IANA идентификаторлары, UTC офсеттері және DST ережелері туралы толық нұсқаулық</h2>
+        <div class="aeo-capsule">Сіздің актив уақыт бөлшегіңіз жоғарғы аяқталған консолда көрсетілген үш жеке сигналмен анықталады: сіздің каноникал IANA идентификаторыңыз (мысалы, America/New_York, Europe/London немесе Asia/Kolkata), сіздің сандық UTC офсетіңіз (мысалы, UTC-05:00 немесе UTC+05:30), және сіздің мезг i лдек күн сақтау уақыты (DST) күйіңіз. Бұл үшіненін барлығын бірге тексеру шекаралар мен серверлер арасындағы сағатқа бір сағатқа қателіктің календар қатесіне болдырмайды.</div>
+
+        <h3>1. Canonic IANA уақыт аймағы vs. UTC офсеті vs. GMT қı s қармасы</h3>
+        <p>Әдімдерінің көпшілігі EST, CST, PST немесе IST сияқ уақыт аймақ қысқартылатын атауларын тұрақты географиялық офсеттермен ыстырады, ол қысқартулар әлемдегі бірнеше орында қайта пайдаланылатын және жылда екі рет өзгерілетіндігіне қарамастан. Мысалы, IST Indian Standard Time (UTC+05:30), Irish Standard Time (UTC+01:00) және Israel Standard Time (UTC+02:00) дегенді білдіреді, CST-де North American Central Standard Time (UTC-06:00), China Standard Time (UTC+08:00) немесе Cuba Standard Time (UTC-05:00) бола алады. Kanonik IANA tzdb идентификаторлары Area/Location форматында қалаға қатысты барлық тарихи және келесі DST ережелерін кодтап, оның анықтығын шешеді.</p>
+
+        <h3>2. Күндізгі сағатты сақтау (DST) ережелері, AQSh бөлінгелі штаттары және әлемдегі сағат өзгерістері</h3>
+        <p>Сәғатңыз стандартты уақытты (EST, CST, MST, PST) не күндізгі уақытты (EDT, CDT, MDT, PDT) көрсетуі, ғана ұзындығынан емес, мемлекеттік және аудандық DST заңнамасына байланысты. АҚШ-те көптеген шеттерде 3-ші аяның екінші жаршамына 02:00 жергілікті уақытта бір сағатқа алға өтіліп, 11-ші аяның бірінші жаршамына қайтып барады, оған қарай Аризона (Навахо Ұлттығын қоспағанда) және Гавайі жыл бойы стандартты уақытта қалады. Біртұтас Королдік және Еуропа Бірігінің 3-ші аяның соңғы жаршамына және 10-ші аяның соңғы жаршамына өтуіне байланысты, трансатлантік офсеттер әрбір күн және күндеуде екі-үш аптаға бір сағатқа өзгеріледі.</p>
+
+        <h3>3. Windows 11, Mac, iPhone, Android және Nintendo Switch-де уақыт бөлшегін тексеру және өзгерту</h3>
+        <p>Ноутбук, телефон, консоль немесе календар бағдарламасы дұрыс yer гі уақытты көрсетпесе, бұл бәліміңіз автоматты уақыт белгісінің ошырылғаны, VPN-нің шығыш орны немесе мемлекеттік ережелер өзгерген соң tzdata жаңартылуының ескі болуымен байланысты болуы мүмкін. Үстіндегі браузердің көрсеткішін операциялық жүйеңіздің сағатпен салыстыру арқылы бұл бәлім сіздің құрылғыңыз параметрлері, браузердің хакерлік қорғауы немесе Google Calendar немесе Outlook сиялы календар аккаунтын баптауларында міндетті етіп алуға көмектеседі.</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyTimeZone</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>ECMAScript Intl API &amp; IANA tzdata</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">Уақыт құралдары</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Бір таза консольдағы жедел уақыт анықтау құралдары</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Канон IANA және ескі атау анықтаушысы</h3><p>Браузердің IANA бөлшегін жүктелген кезде анықтайды және Asia/Calcutta немесе Europe/Kiev сияй ескі атауларды ағымдағы канон атауларға сәйкестендіреді.</p></div>
+          <div class="mini-card"><h3>Алгоритмик келесі DST саны</h3><p>Таңдаулы бөлшенің келесі 365 күндегі UTC офсетінің өткізгішін сканерден өткізеді және сағатты өзгерту күнін және онлайн саныңын көрсетеді.</p></div>
+          <div class="mini-card"><h3>Мобайл-тілгілі келісудің өткізушісі</h3><p>Бірнеше қаладағы 24 сағатты жұмыс өткізуін нөл-overflow responsive ı s ı сыртасымен салыстырып, бір тіркес шақыру қысқамаларын береді.</p></div>
+          <div class="mini-card"><h3>Unix Epoch, Discord тегтері және әскери 24h</h3><p>Көшіруге дайын Discord динамик таңба кодтарын жасау, 10-нұсқалы немесе 13-нұсқалы Unix epoch-тің түрлендіруі және 24-сағатты әскери уақыттарға ауыстыру.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Ағымдағы уақыт бөлшегіңізді тексеру және 3 қадамда шекарадан тыс уақытты жоспарлау</h2>
+        <ol>
+          <li>Беттің басындағы онлайн сағат, Канон IANA Бөлшегі, UTC Офсеті және DST Статусы тақталарын оқыңыз, немесе Copy IANA ID, Copy ISO-8601, Copy UTC Offset, немесе Copy Epoch-тің батырмаларын басыңыз.</li>
+          <li>Ауытты уақыт аймағына, UTC-ден жергілікті уақытқа немесе кездесу жоспарлаушысына өтіңіз, мысалы 14:00 UTC-ны ауыстыру немесе халықаралық командаларға 09:00-ден 17:00-ге жұмыс уақытын сәйкестендіру үшін.</li>
+          <li>Сағатты өзгерту саны, Discord динамик тегі немесе 24-сағатты ауыстыру қажет болса DST-ны тексеру, Unix және Discord немесе Askerlik 24h-ны ашыңыз.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Neden Geli ş tiriciler, Uzaq Jarganda Ishle ýä n Jemaalar men Sair ý sh ı lar WhatIsMyTimeZone-ga ú yren ý di</h2>
+        <ul>
+          <li>Jasald ı qanaat-ş ekilde IANA belgelerini berip, eskiden beri ú lken belgelerden ó tken, 12h/24h k ó sker ý, ISO-8601 men Epoch sek ü ndin í n basqa betke k ó sip ber ý di.</li>
+          <li>100% ó siri br á wserde Intl.DateTimeFormat API-leri arqyly isle ý di, IP jurnalizatsiya joq, Pro tolqan joq, mobil ekranda qat ı y q ı y ı l ış joq.</li>
+          <li>Jeti interaktiv chrono kalkulyatorge, kitapkan betke biriktirip, 72 tilde tekserilgen yerelle ş tirmege biriktirip, besh RTL basqysy bar.</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Sykysyq sorawlar</h2>
+        <details open>
+          <summary>Menin á stingi uaqt ý ajymaq, UTC offset men kanonik IANA belgem ne?</summary>
+          <p>WhatIsMyTimeZone беті ашылғанда басты беттегі ағымдағы метрлік тақталарға қараңыз. Сіздің браузеріңіздің Intl уақыт аймағы шешімдері сіздің canonikal IANA идентификаторыңызды (мысақ, America/New_York, Europe/London немесе Asia/Kolkata), дәл сандық UTC офсетіңізді (мысақ, UTC-05:00 немесе UTC+05:30), сіздің актив қысқаша атауңызды және 1-тіркеу Copy түймелері бар ағымдағы тик сағатты шығарады.</p>
+        </details>
+        <details>
+          <summary>Біз GMT-демі UTC-деміміз, және UTC уақытын (мысақ, 14:00 UTC) өзімнің жергілікті уақытыма қалай өткіземін?</summary>
+          <p>UTC (Coordinated Universal Time), серверлер, авиация және ресми кестелеу API-лерінің қолданылатын,jana atomik uaqyt standarty, GMT (Greenwich Mean Time), UTC+00:00 boylai quyashka bagalanghan aqparat uaqyt belti, Britaniya-da kystyn BST basqanyn aldynda qollaniladi. 14:00 UTC dep atalgan uaqyt belgisigizdi oz uaqyngizge o&#x27;zgartyrtu kerek, bunaqa: 14:00 UTC = 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00), 19:30 IST (UTC+05:30), allaginiz kerek bolsa &#x27;UTC to Local&#x27; betinden 24-saatlik jadynyzdi koriniz.</p>
+        </details>
+        <details>
+          <summary>Менің уақыт бөл i г i м Standard Time (EST/PST/IST) деп көр i нед i, б i рақ Daylight Time (EDT/PDT) деп емес, және б i з сағатты қойдық ба, алдырдық ба?</summary>
+          <p>Сіздің көңілңіз зимадағы күнінің күшті күшінен немесе сіздің айдыңыз әлеуметтік сағат өзгерістерін жүргізбейтін кезде Стандарт күні көрсетеді, бұл ретте Аризона, Хвайи, Индия (ИСТ) және Япония ретінде түсінілетін. Қияқтылыққа дейін сағаттар бір сағатқа арттырылады: 01:59-ден 03:00-ге (қалған бір сағат үйнінде); қияқтылыққа дейін сағаттар бір сағатқа қысқартылады: 01:59-ден 01:00-ге (25 сағаттан тұратын күнде бір сағат алуға болады).</p>
+        </details>
+        <details>
+          <summary>Windows 11, Mac, iPhone, Android немесе Nintendo Switch-те уақыт бөл i г i м i н тексеру және өзгерту қалай?</summary>
+          <p>Windows 11-де Баптаулар &gt; Уақыт және тіл &gt; Күн және уақыт бөліміне өтіңіз, Уақыт бөлмесіне автоматты орнатуды қосуңыз немесе қалаңызды қолмен таңдаңыз. macOS-де Жүйелік баптаулар &gt; Жалпы &gt; Күн және уақыт бөліміне өтіңіз. iPhone-де Баптаулар &gt; Жалпы &gt; Күн және уақыт, Android-де Баптаулар &gt; Жүйе &gt; Күн және уақыт бөліміне өтіңіз. Nintendo Switch-де Жүйелік баптаулар &gt; Жүйе &gt; Күн және уақыт бөліміне өтіңіз, қажет болса Интернет арқылы сағатты синхрондауды уақытша ошырыңыз және дәл UTC қалаңызды таңдаңыз.</p>
+        </details>
+        <details>
+          <summary>Көп уақыт бөл i г i не сәйкес кездесуге жоспар салу және өт i спелерден сақтану қалай?</summary>
+          <p>Жоғарғыдағы «Meeting Planner» бетін ашыңыз, әрбір қатысушының қаласын қосыңыз, мезгілдігіңізге сәйкес уақытты таңдаңыз, содан кейін «Find Best Overlap» түймесін басыңыз немесе 15 минуттық сызықтың орынын өзгертіңіз. Жасыл бөлектер әрбір қала үшін 09:00-ден 17:00-ге дейінгі жұмыс уақытын көрсетеді, «Copy Invite Times» календар шақырулары үшін анық көп-зоналы қысқаша ақпаратты дайындайды.</p>
+        </details>
+        <details>
+          <summary>Unix epoch timestamp-ды адамға түс i н i к берет i н күннекке немесе Discord &lt;t:EPOCH:F&gt; тег i не қалай өтк i зуге болады?</summary>
+          <p>Жоғарғыдағы «Unix &amp; Discord» бетін ашыңыз, 10 ханалы секундты немесе 13 ханалы миллисекундты Unix таңбаларын қосыңыз (немесе күн мен уақытты таңдаңыз), содан кейін UTC, жергілікті уақыт, ISO-8601 және сабақша уақыт нәтижелерін оқыңыз. Конвертердің төменінде, әрбір жасалған Discord тегінің қасындағы «Copy Tag» түймесін басыңı z, мысалы: &lt;t:EPOCH:F&gt; толық күн мен уақыт үшін немесе &lt;t:EPOCH:R&gt; Discord хабарламаларындағы тікелей санау үшін.</p>
+        </details>
+        <details>
+          <summary>Askerlik (24-сағатты) уақыт өтк i зу 12-сағатты AM/PM-ден қалай фарқлайды?</summary>
+          <p>Аскерлік және 24-сағатты уақыт 0000 (түнгі 12:00 AM) бастап 2359 (кешті 11:59 PM) дейін AM немесе PM белгісіз жалпырақ есептеледі. Ертеңгі сағаттар 01:00-ден 11:59-ге дейін алдыңғы нөлмен бірдей қалады (мысақ, 6:30 AM үшін 0630), 1200, түнгі 12:00 PM-ге тең, ал күндізгі немесе кешкі сағаттар 1:00 PM-ден 11:59 PM-ге дейін сағатқа 12 қосылды (мысақ, 6:00 PM, 1800, «Екі жүз онсыз бес» деп оқылады).</p>
+        </details>
+        <details>
+          <summary>Neden Arizona, Utah, Indiiana мұндай бөл i нген немесе DST-ке сәйкес емес ережелер i бар?</summary>
+          <p>АҚШ штаттары күндізгі сағатты өткізуден бас тартып, жыл бойы стандартты сағатқа өте алады. Аризона (America/Phoenix) жыл бойы Маунтин стандартты сағатта (UTC-07:00) қалады, сондықтан жазда PDT-ге, кызда MST-ге сәйкес келеді, бірақ шоғыс Аризонадағы Навахо ұлттығы DST-ді сақтайды. Юта Маунтин уақыттағы DST-ді (қызда UTC-07:00, жазда UTC-06:00) сақтайды, ал Индиана America/Indiana/Indianapolis (Шығыс) және шол/sh ығыс округтеріне бөлінген, олар Орталық уақытта.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% клиент-жақ таңбалы уақыт: натив ECMAScript Intl API және браузер tzdata арқылы: IP-кеңесу жоқ, серверде сақтау жоқ, pop-up-тар жоқ.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyTimeZone</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser IANA Time Zone Detector, UTC Converter &amp; DST Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/tz-engine.js" defer></script>
+  <script src="/assets/js/tz-modes.js" defer></script>
+</body>
+</html>

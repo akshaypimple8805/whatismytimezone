@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="si" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>මගේ වේලා ප්‍රදේශය කුමන්තේ? ප්‍රතිබේදන කරන IANA, UTC අවස්ථාව සහ DST කලාපය</title>
+  <meta name="description" content="ඔබ දැන් කොටසේ කොටස් කියන වේලා ප්‍රදේශය කුමන්තේ ගන්න. ඉහත කළ ප්‍රමාණවත් IANA වේලා ප්‍රදේශ තේරුම් දැනුම, ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව, DST ගණනා කිරීම, සැමිකරණ ප්‍රතිපත්තිය, Unix සහ Discord කාල අකුරිය.">
+  <meta name="theme-color" content="#fefdfb">
+  <link rel="canonical" href="https://whatismytimezone.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="en" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismytimezone.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismytimezone.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismytimezone.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismytimezone.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismytimezone.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismytimezone.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismytimezone.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismytimezone.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismytimezone.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismytimezone.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismytimezone.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismytimezone.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismytimezone.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismytimezone.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismytimezone.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismytimezone.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismytimezone.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismytimezone.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismytimezone.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismytimezone.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismytimezone.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismytimezone.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismytimezone.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismytimezone.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismytimezone.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismytimezone.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismytimezone.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismytimezone.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismytimezone.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismytimezone.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismytimezone.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismytimezone.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismytimezone.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismytimezone.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismytimezone.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismytimezone.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismytimezone.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismytimezone.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismytimezone.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismytimezone.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismytimezone.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismytimezone.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismytimezone.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismytimezone.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismytimezone.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismytimezone.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismytimezone.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismytimezone.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismytimezone.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismytimezone.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismytimezone.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismytimezone.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismytimezone.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismytimezone.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismytimezone.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismytimezone.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismytimezone.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismytimezone.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismytimezone.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismytimezone.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismytimezone.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismytimezone.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismytimezone.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismytimezone.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismytimezone.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismytimezone.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismytimezone.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismytimezone.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismytimezone.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismytimezone.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismytimezone.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="මගේ වේලා ප්‍රදේශය කුමන්තේ? ප්‍රතිබේදන කරන IANA, UTC අවස්ථාව සහ DST කලාපය">
+  <meta property="og:description" content="ඔබ දැන් කොටසේ කොටස් කියන වේලා ප්‍රදේශය කුමන්තේ ගන්න. ඉහත කළ ප්‍රමාණවත් IANA වේලා ප්‍රදේශ තේරුම් දැනුම, ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව, DST ගණනා කිරීම, සැමිකරණ ප්‍රතිපත්තිය, Unix සහ Discord කාල අකුරිය.">
+  <meta property="og:url" content="https://whatismytimezone.maharashtraboardsolutions.net/si/">
+  <meta property="og:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="මගේ වේලා ප්‍රදේශය කුමන්තේ? ප්‍රතිබේදන කරන IANA, UTC අවස්ථාව සහ DST කලාපය">
+  <meta name="twitter:description" content="ඔබ දැන් කොටසේ කොටස් කියන වේලා ප්‍රදේශය කුමන්තේ ගන්න. ඉහත කළ ප්‍රමාණවත් IANA වේලා ප්‍රදේශ තේරුම් දැනුම, ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව, DST ගණනා කිරීම, සැමිකරණ ප්‍රතිපත්තිය, Unix සහ Discord කාල අකුරිය.">
+  <meta name="twitter:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239f1239'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23fefdfb' stroke-width='3'/%3E%3Cpath d='M32 20v12l8 5' fill='none' stroke='%23fefdfb' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='15' r='6' fill='%230369a1' stroke='%23fefdfb' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website", "name": "WhatIsMyTimeZone", "url": "https://whatismytimezone.maharashtraboardsolutions.net/", "inLanguage": "si"}, {"@type": "ImageObject", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/si/#webpage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/si/", "name": "මගේ වේලා ප්‍රදේශය කුමන්තේ? ප්‍රතිබේදන කරන IANA, UTC අවස්ථාව සහ DST කලාපය", "inLanguage": "si", "isPartOf": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "ඔබ දැන් කොටසේ කොටස් කියන වේලා ප්‍රදේශය කුමන්තේ ගන්න. ඉහත කළ ප්‍රමාණවත් IANA වේලා ප්‍රදේශ තේරුම් දැනුම, ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව, DST ගණනා කිරීම, සැමිකරණ ප්‍රතිපත්තිය, Unix සහ Discord කාල අකුරිය."}, {"@type": "BreadcrumbList", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/si/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "මුල් පිටුව", "item": "https://whatismytimezone.maharashtraboardsolutions.net/si/"}]}, {"@type": "WebApplication", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/si/#app", "name": "මගේ වේලා ප්‍රදේශය කුමන්තේ? ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව සහ DST තේරුම්", "url": "https://whatismytimezone.maharashtraboardsolutions.net/si/", "inLanguage": "si", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "ඔබ දැන් කොටසේ කොටස් කියන වේලා ප්‍රදේශය කුමන්තේ ගන්න. ඉහත කළ ප්‍රමාණවත් IANA වේලා ප්‍රදේශ තේරුම් දැනුම, ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව, DST ගණනා කිරීම, සැමිකරණ ප්‍රතිපත්තිය, Unix සහ Discord කාල අකුරිය."}, {"@type": "HowTo", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/si/#howto", "name": "ඔබගේ දැනුම වේලා ප්‍රදේශය තේරුම් කිරීම් සහ ප්‍රාදේශවල වේලාව සැකසීම 3 සිරිපදවන් අතර", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "පිටුවේ ප්‍රධාන අග්‍ර කොටස් තුළ ඇති තොරතුරු කොටස් කිරීම් කරන්න, නැවත Copy IANA ID, Copy ISO-8601, Copy UTC Offset, හෝ Copy Epoch ඇතුළත් කරන්න."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "ප්‍රතිපත්ති වේලා පිළිබඳ අපේක්ෂා කරන විට, Zone Converter, UTC to Local, හෝ Meeting Planner වලට පිවිසෙන්න. එමඟින් 14:00 UTC යන නිසාදායක වේලාවක් අපේක්ෂා කරන්න හෝ ජාත්‍යන්තර කණගාටුවන් සමග 09:00 වෙනත් 17:00 වලට අඩංගු ව්‍යාපාර වේලා කාලය එකතු කරන්න."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "ආදායමන් කලා කරන කලාප ප්‍රතිපත්ති ගණනය, Discord ගැටුම් ටැග්, හෝ මිලිටරි 24h පරිවර්තනය අවශ්‍ය විට, DST Check, Unix & Discord, හෝ Military 24h වලට පිවිසෙන්න."}]}, {"@type": "FAQPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/si/#faq", "mainEntity": [{"@type": "Question", "name": "මගේ දැනුම වේලා ප්‍රදේශය, UTC වෙනස් අඩුස්ථානය සහ කොනොමල් IANA ප්‍රතිපත්ති අකුරු දැනුම මෙතනින් කුමක්ද", "acceptedAnswer": {"@type": "Answer", "text": "WhatIsMyTimeZone පිටුව වෙනස්වීමේ පහත අගෝනුවේ ප්‍රතිපත්ති ටයිල් ගනුදෙනුවන් බලන්න. ඔබගේ බ්‍රවුසර් Intl වේලා අද්දීමේ ප්‍රවර්ධකය Intl.DateTimeFormat ඔබගේ ප්‍රමාණවත් IANA හැඳුනුම්කරණය (උදා: America/New_York, Europe/London, කියන්නෙ Asia/Kolkata), ඔබගේ නිර්ණායක සංඛ්‍යාත්මක UTC ව්‍යවසාය (උදා: UTC-05:00 කියන්නෙ UTC+05:30), ඔබගේ ක්‍රියාත්මක ලිපිය, අනෙකුත් 1-ක් පිටුවෙන් Copy බටන් සමග ජීවිතවරයක් කළමනාකරණයක්."}}, {"@type": "Question", "name": "අපි GMT හෝ UTC අතර කොටස් කියන්නේ, නමුත් UTC වේලාව (උදා 14:00 UTC) මගේ ප්‍රදේශ වේලාවට පරිවර්තනය කිරීමේ ක්‍රමය කුමක්ද", "acceptedAnswer": {"@type": "Answer", "text": "UTC (Coordinated Universal Time) යනය සේවක, ගුවන්තර සහ වෙනත් වේලා ප්‍රාදේශීය අපියිය් ප්‍රතිපත්තිවලදී භාවිතා වන නවම පරමාණු වේලා ප්‍රමාණයක් වේ. GMT (Greenwich Mean Time) යනය අත්දැකීම් ආදායම් අතරින් යුතු ප්‍රදේශීය වේලාවක් වේ, එය UTC+00:00 අතර යුක්තරාජ්‍යේ හිමලාතන කාලයකට අදාළ වේ එම BST ආරම්භ වෙනවා. 14:00 UTC වලදී ඔබගේ අදහස් වේලාවට පිළිගත් කිරීමට, ඔබගේ දැනුම UTC අපේක්ෂා අගය එකක් එකතු කර නැවත අලෙවිකරගත කරන්න: උදාහරණයක් ලෙස, 14:00 UTC යනය 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00), හෝ 19:30 IST (UTC+05:30) වෙනුවට සමාන වේ, නමුත් අපේ UTC වෙනත් Local tab භාවිතා කර තවමතක 24 පැය කොටසක් ලබා ගත හැකිය."}}, {"@type": "Question", "name": "මගේ වේලා කොණුව Standard Time (EST/PST/IST) ලෙස දැක්ම Daylight Time (EDT/PDT) ලෙසත් නැතිවීමේ හේතුයෙන් කුමන්ත් නම්, අපි අකුරු අලෙවියක් අලෙවියි නොවේ කියන්නේ නැත?", "acceptedAnswer": {"@type": "Answer", "text": "ඔබගේ අයිතියක් පිළිබඳ සිංහල ප්‍රකාශය මෙම අක්ෂර ප්‍රමාණයක් නිර්මාණය කරනු ලබනු ලැබේ. වසන්ත කාලයේ දිනවාර්ථයේදී ඔබගේ ඔලු 01:59 සිට 03:00 දක්වා පැයක් ඉදිරියට යාමෙන් ඔබ පැයක් නිදාගන්නා වේලාව අහිමි වේ (23 පැයක දිනයක්); පතන කාලයේ දිනවාර්ථයේදී ඔලු 01:59 සිට 01:00 දක්වා පැයක් පසුවට යාමෙන් ඔබට පැයක් අධික වේලාව ලැබේ (25 පැයක දිනයක්)."}}, {"@type": "Question", "name": "Windows 11, Mac, iPhone, Android, හෝ Nintendo Switch වලින් මගේ වේලා කොණුව තේරීම් කිරීම් සහ වෙනස්කිරීම් කළ යුතුද?", "acceptedAnswer": {"@type": "Answer", "text": "Windows 11 එකේ Settings > Time & language > Date & time එකකට යන්න එක්ක Set time zone automatically එක on කරන්න නම් ඔයාගේ පුරාණ නිලධාරීය ප්‍රදේශයක් තෝරන්න. macOS එකේ System Settings > General > Date & Time එකකට යන්න. iPhone එකේ Settings > General > Date & Time එකකට යන්න, Android එකේ Settings > System > Date & time එකකට යන්න. Nintendo Switch එකේ System Settings > System > Date and Time එකකට යන්න, අවශ්‍ය නම් Synchronize Clock via Internet එක temporarily disable කරන්න එක්ක ඔයාගේ අනෙකුත් UTC පුරාණ ප්‍රදේශයක් තෝරන්න."}}, {"@type": "Question", "name": "අනෙකුත් වේලා කොන්දේසියන් අතරින් අත්සන් තොරතුරු නොවේසියි නියමිත කිරීමට කොටස් වේලා කොන්දේසියන් අතර කොටස් සැකසීමක් පිළිබඳ කියවන්න?", "acceptedAnswer": {"@type": "Answer", "text": "ඉහළ ඇති සාකච්ඡා සැලසුම් කරුණු ටැබ් විවෘත කරන්න, ප්‍රතිභාගීන්ගේ නගර ඇතුළත් කරන්න, සැලකිය යුතු අනාගත සාකච්ඡා දිනය තෝරන්න එය උතුරු දිශා කාල වෙනස්කම් ස්වයංක්‍රීයව යොදා ගනී, හා හොඳම අතිරේක සොයන්න හෝ 15 මිනිත්තු ස්ලයිඩර් ඒක්සත් කරන්න. ප්‍රසාද කොටස් ප්‍රතිභාගී සියලු නගරවලට ව්‍යාපාරික කාලසීමා ලෙස උදා 09:00 සිට සවස 05:00 දක්වා පෙන්වයි, හා ආරම්භක කාල පිළිබඳ සංක්ෂිප්ත බහු කාල කලාප සාරාංශයක් ප්‍රතිපත් කරයි."}}, {"@type": "Question", "name": "Unix එක්පෙත් අගයක් මානව දිනයක් හෝ Discord <t:EPOCH:F> ටැගයකට ප්‍රතිපරිවර්තනය කිරීමට කළ යුතු කරගනිමින්?", "acceptedAnswer": {"@type": "Answer", "text": "ඉහළ ඇති Unix හා Discord ටැබ් විවෘත කරන්න, එහි 10 අංක සෙකන්තුවක් හෝ 13 අංක මිලිසෙකන්තුවක් යන Unix වේලාව ඇතුළත් කරන්න (හෝ දිනයක් හා වේලාවක් තෝරන්න), ඉන්පසු UTC, ස්ථානික වේලාව, ISO-8601, සහ සාපේක්ෂ වේලාව පෙන්වීම් කියවන්න. පරිවර්තකය පහළ ඇති ජනනය වූ Discord ටැග් වල පසුව Copy Tag යනුවෙන් ක්ලික් කරන්න, උදාහරණයට <t:EPOCH:F> වූ වේලාව සම්පූර්ණ දිනය හා වේලාවට හෝ <t:EPOCH:R> වූ Discord පණිවුඩවල ජීවිත ගණනයක් සඳහා."}}, {"@type": "Question", "name": "සේනායික වේලාව (24-ප්‍රතිපත්ති) ප්‍රතිපරිවර්තනය 12-ප්‍රතිපත්ති AM/PM සමග අපරාධය කළ හැකි අතරම කියවන්න?", "acceptedAnswer": {"@type": "Answer", "text": "සේනා සහ 24 ප්‍රහාර වේලා ගණනය 0000 (12:00 AM මධ්‍යරාත්‍රිය) වෙනින් 2359 (11:59 PM) දක්වා අම් හෝ පී.එම් ලේබල් නොභිරිමින් අදාළ වේ. සක්‍රිය ප්‍රහාර 01:00 වෙනින් 11:59 දක්වා ප්‍රධාන සහිත ප්‍රමාණයක් සහිත වේ (උදාහරණයක් ලෙස 0630 යනයි 6:30 AM සඳහා), 1200 යනය 12:00 PM මධ්‍යාන්‍ය සඳහා, සහ අපරාධ හෝ සංධ්‍යා ප්‍රහාර 1:00 PM වෙනින් 11:59 PM දක්වා ඔබට 12 එකක් ඔරල් අදාළ වේ (උදාහරණයක් ලෙස 6:00 PM 1800 යනයි, Eighteen Hundred Hours ලෙස කියවනු ඇත)."}}, {"@type": "Question", "name": "Arizona, Utah, හෝ Indiana වලට අයිති වේලා කොන්දේසියන් අතර විශේෂ හෝ DST නොවේ නියමිතයින් කියවන්න?", "acceptedAnswer": {"@type": "Answer", "text": "අමෙරිකා එකතු රාජ්‍යයේ රාජ්‍යයක් දිනය පහරදීම් වේලාව (Daylight Saving Time) වෙත අඩංගුවේ සැලසුම් ගනිනවා. අරිසොනා (America/Phoenix) අවස්ථාවන් සඳහා මොවුන් තාන්ත්‍රික වේලාව (Mountain Standard Time) (UTC-07:00) යම් අවස්ථාවන් තුළ තිබේ. එම රාජ්‍යයේ උතුරු-නැගෙනහිර ප්‍රදේශයේ නාවහෝ ජාතිය (Navajo Nation) දිනය පහරදීම් වේලාව අදාළ කරයි. යූටා (Utah) මොවුන් තාන්ත්‍රික වේලාව දිනය පහරදීම් වේලාව සහිත අදාළ කරයි (UTC-07:00 හිමුණු කාලය, UTC-06:00 වසරේ කාලය), ඉන්ඩියානා (Indiana) අමෙරිකා/ඉන්ඩියානා/ඉන්ඩියානාපොලිස් (America/Indiana/Indianapolis) (ඉස්ටර්න්) සහ උතුරු-නැගෙනහිර/දකුණු-නැගෙනහිර ප්‍රදේශයන් මධ්‍යම වේලායේ අදාළ කරයි."}}]}]}</script>
+</head>
+<body data-default-mode="myzone">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/si/" class="brand" aria-label="WhatIsMyTimeZone Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><path d="M16 9v7l5 3" stroke="#9f1239" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="7" r="3" fill="#0369a1"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyTimeZone</strong>
+          <small>වෙනත් වේලා ප්‍රදේශය, UTC අවස්ථාව සහ DST තේරුම් දැනුම</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/si/" aria-current="page">මුල් පිටුව</a>
+        <a href="/tools/">වේලා මෙවලම්</a>
+        <a href="#guide">මාර්ගුපේක්ෂා</a>
+        <a href="/contact/">සබඳගත්</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku">Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si" selected>සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/si/">මුල් පිටුව</a>
+      <a href="/tools/">වේලා මෙවලම්</a>
+      <a href="#guide">මාර්ගුපේක්ෂා</a>
+      <a href="/contact/">සබඳගත්</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">මගේ වේලා ප්‍රදේශය කුමන්තේ? ප්‍රතිබේදන කරන කලාපය, UTC අවස්ථාව සහ DST තේරුම්</h1>
+      <p class="hero-subtitle">ඔබගේ කැනොනිකල් IANA වේලා ප්‍රදේශය, අක්ෂරයක් UTC වැසිය, දිවයින් කාලගුණ ව්‍යවස්ථාවේ කාලකිරීම, සහ ජීවිතවත් Unix Epoch එක එකක් කොපි කිරීමේ චිප්ස් සහිතයි.</p>
+      <div class="hero-pills" aria-label="Dedicated time zone utilities">
+        <a href="/time-zone-converter/" class="hero-pill">වේලා කොන්දේසිය ප්‍රතිපරිවර්තනය</a>
+        <a href="/utc-to-local-time/" class="hero-pill">UTC සමග ප්‍රදේශීය වේලාව</a>
+        <a href="/meeting-time-zone-planner/" class="hero-pill">සැකසීමේ සැකසුම</a>
+        <a href="/daylight-saving-time-check/" class="hero-pill">DST තොරතුරු</a>
+        <a href="/unix-timestamp-converter/" class="hero-pill">Unix සහ Discord</a>
+        <a href="/military-time-converter/" class="hero-pill">සේනා 24ක්</a>
+      </div>
+    </div>
+
+    <section id="tzConsole" class="console-card" data-default-mode="myzone" aria-label="Interactive Time Zone Detector, Converter, Meeting Planner, DST, Unix and Military Time Console">
+      <div class="mode-tabs" role="tablist" aria-label="Time zone tool modes">
+        <button type="button" class="mode-tab active" data-mode="myzone" role="tab" aria-selected="true">මගේ වේලා කොන්දේසිය</button>
+        <button type="button" class="mode-tab" data-mode="converter" role="tab" aria-selected="false">වේලා කොන්දේසිය ප්‍රතිපරිවර්තනය</button>
+        <button type="button" class="mode-tab" data-mode="utclocal" role="tab" aria-selected="false">UTC සමග ප්‍රදේශීය වේලාව</button>
+        <button type="button" class="mode-tab" data-mode="meeting" role="tab" aria-selected="false">සැකසීමේ සැකසුම</button>
+        <button type="button" class="mode-tab" data-mode="dst" role="tab" aria-selected="false">DST තොරතුරු</button>
+        <button type="button" class="mode-tab" data-mode="unix" role="tab" aria-selected="false">Unix සහ Discord</button>
+        <button type="button" class="mode-tab" data-mode="military" role="tab" aria-selected="false">සේනා 24ක්</button>
+      </div>
+
+      <div data-panel="myzone">
+        <div class="panel-head-row">
+          <h2>Your Live Time Zone, UTC Offset &amp; Canonical IANA Zone</h2>
+          <div class="panel-head-actions">
+            <span id="myZoneBadge" class="status-badge">Detecting...</span>
+            <button id="clockFormatToggleBtn" type="button" class="btn btn-secondary btn-sm">Switch to 12h AM/PM</button>
+          </div>
+        </div>
+
+        <div class="tz-clock-hero">
+          <div>
+            <div id="liveLocalClock" class="tz-clock-big">00:00:00</div>
+            <div id="liveLocalDate" class="tz-date-sub">Detecting browser date and local time zone...</div>
+          </div>
+          <div class="tz-hero-badges">
+            <span id="legacyAliasBadge" class="status-badge is-info" hidden></span>
+          </div>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">කැනොනිකල් IANA අයිතිය</span>
+            <span id="ianaZoneVal" class="metric-value">Detecting...</span>
+            <span id="ianaRegionSub" class="metric-sub">Browser Intl IANA ID</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">UTC අවස්ථාව &amp; නම</span>
+            <span id="utcOffsetVal" class="metric-value">UTC+00:00</span>
+            <span id="tzAbbrVal" class="metric-sub">Standard Time</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">DST අවස්ථාව &amp; ප්‍රතිපත්ති</span>
+            <span id="dstStatusVal" class="metric-value">Checking...</span>
+            <span id="dstCountdownSub" class="metric-sub">Scanning upcoming clock change</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">ජීවත් Unix Epoch &amp; ISO</span>
+            <span id="liveEpochVal" class="metric-value">0</span>
+            <span id="liveIsoVal" class="metric-sub">ISO-8601</span>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button id="copyIanaBtn" type="button" class="btn btn-primary">IANA ID පිටපත් කරන්න</button>
+          <button id="copyIsoBtn" type="button" class="btn btn-secondary">ISO-8601 පිටපත් කරන්න</button>
+          <button id="copyUtcBtn" type="button" class="btn btn-secondary">UTC අවස්ථාව පිටපත් කරන්න</button>
+          <button id="copyEpochBtn" type="button" class="btn btn-secondary">Epoch පිටපත් කරන්න</button>
+        </div>
+
+        <div class="world-ref-grid" aria-label="Live global reference clocks">
+          <div class="world-ref-card">
+            <span class="world-ref-city">UTC</span>
+            <span id="refUtcTime" class="world-ref-time">00:00:00</span>
+            <span id="refUtcSub" class="world-ref-sub">UTC+00:00</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">New York</span>
+            <span id="refNyTime" class="world-ref-time">00:00:00</span>
+            <span id="refNySub" class="world-ref-sub">America/New_York</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">London</span>
+            <span id="refLonTime" class="world-ref-time">00:00:00</span>
+            <span id="refLonSub" class="world-ref-sub">Europe/London</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">Tokyo</span>
+            <span id="refTokTime" class="world-ref-time">00:00:00</span>
+            <span id="refTokSub" class="world-ref-sub">Asia/Tokyo</span>
+          </div>
+        </div>
+      </div>
+
+      <div data-panel="converter" hidden>
+        <div class="panel-head-row">
+          <h2>Global Time Zone Converter &amp; Hour Difference Calculator</h2>
+          <span id="convDiffReadout" class="status-badge is-info">Ready</span>
+        </div>
+        <div class="input-row">
+          <label for="convDateTimeInput" class="chip-label">Date &amp; Time:</label>
+          <input id="convDateTimeInput" class="text-input" type="datetime-local" aria-label="Date and time to convert">
+          <button id="convNowBtn" type="button" class="btn btn-secondary">දැන් වේලාව භාවිතයෙන් ප්‍රතිපත්ති කරන්න</button>
+        </div>
+        <div class="tz-converter-grid">
+          <div class="ctrl-box">
+            <label for="convFromSelect">වෙනත් වේලා ප්‍රදේශය</label>
+            <select id="convFromSelect" class="select-input"></select>
+          </div>
+          <button id="convSwapBtn" type="button" class="btn btn-secondary" aria-label="Swap source and target time zones">ප්‍රදේශයන් අලෙවිකරන්න</button>
+          <div class="ctrl-box">
+            <label for="convToSelect">අදාළ වේලා ප්‍රදේශය</label>
+            <select id="convToSelect" class="select-input"></select>
+          </div>
+        </div>
+        <div id="convResultMain" class="verdict-banner is-info" role="status">Select source and target time zones to compare times.</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Time Zone</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Date</th>
+                <th>UTC Offset</th>
+              </tr>
+            </thead>
+            <tbody id="convMultiBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="utclocal" hidden>
+        <div class="panel-head-row">
+          <h2>Live UTC Clock &amp; UTC to Local Time Converter</h2>
+          <span id="utcLocalDetectedBadge" class="status-badge is-info">Detecting Local Zone...</span>
+        </div>
+        <div class="tz-clock-hero">
+          <div>
+            <div id="utcLiveClock" class="tz-clock-big">00:00:00 UTC</div>
+            <div id="utcLiveDate" class="tz-date-sub">Coordinated Universal Time</div>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="utcTimeInput" class="text-input" type="time" value="14:00" aria-label="UTC time to convert">
+          <select id="utcTargetZoneSelect" class="select-input" aria-label="Target local time zone"></select>
+          <button id="utcConvertBtn" type="button" class="btn btn-primary">UTC ප්‍රතිපත්ති කරන්න</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Quick UTC:</span>
+          <button type="button" class="sample-chip utc-chip" data-utc="00:00">00:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="12:00">12:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="14:00">14:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="19:00">19:00 UTC</button>
+        </div>
+        <div id="utcConvertResult" class="verdict-banner is-ok" role="status">Converting UTC time to your local zone...</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>UTC Time</th>
+                <th>Local (24h)</th>
+                <th>Local (12h)</th>
+                <th>Day Shift</th>
+              </tr>
+            </thead>
+            <tbody id="utc24TableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="meeting" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-City Meeting Time Zone Overlap Planner</h2>
+        </div>
+        <div class="input-row">
+          <input id="meetingDateInput" class="text-input" type="date" aria-label="Meeting date">
+          <select id="meetingAddSelect" class="select-input" aria-label="Add city time zone"></select>
+          <button id="meetingAddBtn" type="button" class="btn btn-secondary">නගරයක් එකතු කරන්න</button>
+          <button id="meetingBestSlotBtn" type="button" class="btn btn-accent">හොඳම අත්දැකීමක් සොයන්න</button>
+          <button id="meetingCopyBtn" type="button" class="btn btn-primary">ආයතන වේලා කොපි කරන්න</button>
+        </div>
+        <div class="meeting-slider-wrap">
+          <div class="meeting-slider-head">
+            <strong id="meetingSelectedLabel">Selected: 14:00 UTC</strong>
+            <span class="chip-label">Green = 09:00 to 17:00 Work Hours</span>
+          </div>
+          <input id="meetingHourSlider" class="meeting-range" type="range" min="0" max="95" step="1" value="56" aria-label="Meeting UTC time slider">
+          <div class="meeting-scale-labels">
+            <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:45 UTC</span>
+          </div>
+        </div>
+        <div id="meetingCitiesList" class="meeting-cities-list"></div>
+      </div>
+
+      <div data-panel="dst" hidden>
+        <div class="panel-head-row">
+          <h2>Daylight Saving Time (DST) Status &amp; Next Clock Change</h2>
+          <span id="dstInspectStatusBadge" class="status-badge">Checking DST...</span>
+        </div>
+        <div class="input-row">
+          <select id="dstZoneSelect" class="select-input" aria-label="Select time zone for DST inspection"></select>
+          <button id="dstCheckBtn" type="button" class="btn btn-primary">අයිටි දිවයින අයිටි පරීක්ෂා කරන්න</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Current Offset</span>
+            <span id="dstInspectOffset" class="metric-value">UTC+00:00</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Next Clock Change</span>
+            <span id="dstInspectNextDate" class="metric-value">Scanning...</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Countdown</span>
+            <span id="dstInspectCountdown" class="metric-value">0d 00h 00m 00s</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Shift Direction</span>
+            <span id="dstInspectDirection" class="metric-value">Checking...</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Zone</th>
+                <th>Abbr</th>
+                <th>Current Offset</th>
+                <th>DST Status</th>
+                <th>Next Transition</th>
+              </tr>
+            </thead>
+            <tbody id="dstMatrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="unix" hidden>
+        <div class="panel-head-row">
+          <h2>Unix Epoch Timestamp &amp; Discord Dynamic Tag Generator</h2>
+          <button id="unixCopyNowBtn" type="button" class="btn btn-secondary btn-sm">Epoch පිටපත් කරන්න</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Live Unix Seconds</span>
+            <span id="unixLiveSeconds" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Unix Milliseconds</span>
+            <span id="unixLiveMillis" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">UTC Output</span>
+            <span id="unixOutUtc" class="metric-value">Ready</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">ISO-8601 &amp; Relative</span>
+            <span id="unixOutIso" class="metric-value">Ready</span>
+            <span id="unixOutRelative" class="metric-sub">Now</span>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="unixInput" class="text-input" type="text" placeholder="Enter Unix timestamp (s or ms)" aria-label="Unix epoch timestamp">
+          <select id="unixUnitSelect" class="select-input" aria-label="Timestamp unit">
+            <option value="auto">Auto (s / ms)</option>
+            <option value="s">Seconds (10-digit)</option>
+            <option value="ms">Milliseconds (13-digit)</option>
+          </select>
+          <button id="unixConvertBtn" type="button" class="btn btn-primary">Epoch ප්‍රතිපත්ති කරන්න</button>
+          <button id="unixUseNowBtn" type="button" class="btn btn-secondary">දැන් භාවිතයෙන් ප්‍රතිපත්ති කරන්න</button>
+        </div>
+        <div id="unixOutLocal" class="verdict-banner is-info" role="status">Local converted date and time...</div>
+        <div class="input-row">
+          <input id="unixDateInput" class="text-input" type="datetime-local" aria-label="Human date to Unix epoch">
+          <select id="unixDateZoneSelect" class="select-input" aria-label="Input date time zone">
+            <option value="local">My Local Time Zone</option>
+            <option value="utc">UTC</option>
+          </select>
+          <button id="unixDateToEpochBtn" type="button" class="btn btn-accent">දිනය Epoch ට ප්‍රතිපත්ති කරන්න</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">Epoch (s):</span>
+          <code id="unixOutEpochSec">0</code>
+          <span class="chip-label">Epoch (ms):</span>
+          <code id="unixOutEpochMs">0</code>
+        </div>
+        <div id="discordTagGrid" class="discord-grid"></div>
+      </div>
+
+      <div data-panel="military" hidden>
+        <div class="panel-head-row">
+          <h2>Military Time (24-Hour) &amp; 12-Hour AM/PM Converter</h2>
+        </div>
+        <div class="input-row">
+          <input id="milInput" class="text-input" type="text" value="1800" maxlength="5" placeholder="e.g. 1800 or 0630" aria-label="Military 24-hour time">
+          <button id="milTo12Btn" type="button" class="btn btn-primary">12h AM/PM ට ප්‍රතිපත්ති කරන්න</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Common:</span>
+          <button type="button" class="sample-chip mil-chip" data-mil="0000">0000</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="0600">0600</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1200">1200</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1530">1530</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1800">1800</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2145">2145</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2359">2359</button>
+        </div>
+        <div class="input-row">
+          <select id="stdHourSelect" class="select-input" aria-label="12-hour hour">
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6" selected>6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+          </select>
+          <input id="stdMinInput" class="text-input" type="number" min="0" max="59" value="00" aria-label="Minutes">
+          <select id="stdAmPmSelect" class="select-input" aria-label="AM or PM">
+            <option value="AM">AM</option>
+            <option value="PM" selected>PM</option>
+          </select>
+          <button id="stdToMilBtn" type="button" class="btn btn-accent">24h සේනායක කාලයට ප්‍රතිපත්ති කරන්න</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Military / 24h</span>
+            <span id="milResult24" class="metric-value">1800 (18:00)</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">12-Hour Standard</span>
+            <span id="milResult12" class="metric-value">6:00 PM</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Spoken Phrasing</span>
+            <span id="milSpoken" class="metric-value">Eighteen Hundred Hours</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Zulu / NATO Note</span>
+            <span id="milZuluNote" class="metric-value">Zulu format: 1800Z</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Military</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Spoken Format</th>
+              </tr>
+            </thead>
+            <tbody id="mil24ChartBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="privacy-sla">100% ක්‍රයන්වාසික නිකුත් කාල අකුරු ප්‍රමාණය මුළු ක්‍රයන්වාසික ECMAScript Intl APIs සහ බ්‍රවුසරු tzdata මධ්‍යමවලදී: IP තේරීම් නොමැති, සේවාදායක සුරක්ෂිත සේවා නොමැති, පොප්-අප් නොමැති.</p>
+      <script>window.TZ_CONFIG = {"defaultMode": "myzone", "pageSlug": "/si/", "lang": "si"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">ස්පොන්සර් / AdSense සුදුසුකොටියක් (වේලා කොන්සෝල් පහරට අඩුවීම, සුන්‍ය ලේආත්‍රික වෙනස්කම)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>ඔබගේ වේලා කොටසක් කුමන්ත්රණය කරන්නේ නැහැ ඔබ කොහේ වේලා කොටසේ තිබේ යැයි සොයන්නේ පහළවල් මප් ග්‍රීඩ්, පැරණි රාජ්‍ය කොළඹ කොටස් කොටස් හෝ IANA අලියාස් පුරාණව කරන තාක්ෂණ අතරින් ඔබට ගොස් ඇති විය. එමඟින් Asia/Calcutta යන පුරාණව අලියාස් අතරින් Asia/Kolkata යන අලියාස් යනු ප්‍රකාශ කරන්නේ නැහැ. සිංහලේ අඩු අධ්‍යක්ෂණ කිරීම පිළිබඳ අනුව අතින් අදහස් කළ හොත් අනුව අපිටි අධ්‍යක්ෂණ කිරීමට අපිටි අධ්‍යක්ෂණ කිරීම පිළිබඳ අනුව අදහස් කළ හොත් අනුව අපිටි අධ්‍යක්ෂණ කිරීමට අපිටි අධ්‍යක්ෂණ කිරීම පිළිබඳ අනුව අදහස් කළ හොත් අනුව අපිටි අධ්‍යක්ෂණ කිරීම පිළිබඳ අනුව අදහස් කළ හොත් අනුව අපිටි අධ්‍යක්ෂණ කිරීම පිළිබඳ අනුව අදහස් කළ හොත් අනුව අපිටි අධ්‍යක්ෂණ කිරී</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>ඔබගේ වේලා ප්‍රදේශය, කැනොනිකල් IANA සැකසුම්, UTC වැසිය සහ DST නියෝජන ගැන සම්පූර්ණ මාර්ගුපේක්ෂාව</h2>
+        <div class="aeo-capsule">ඔබේ ක්‍රියාත්මක කාල කලාපය ඉහළ දැක්වෙන ජීවිත කොන්සෝල්වල පෙන්වන ත්‍රි විශිෂ්ට සංඥා වලින් විනිශ්චිත වේ: ඔබේ කානෝනික IANA හරහානය (උදා: America/New_York, Europe/London, හෝ Asia/Kolkata), ඔබේ සංඛ්‍යාත්මක UTC වෙනස (උදා: UTC-05:00 හෝ UTC+05:30), සහ ඔබේ උතුරු ප්‍රකාශ සේවා කාල තත්ත්වය. මෙම ත්‍රි අංග සම්බන්ධව පරීක්ෂා කිරීම සීමාවලට අතර සහ සර්වර් වලට අතර කාලසටහන් තිරස් කිරීම් වළක්වා ගැනීමට උපකාරී වේ.</div>
+
+        <h3>1. කැනොනිකල් IANA වේලා ප්‍රදේශය vs. UTC වැසිය vs. GMT ලිපිපත්‍රය</h3>
+        <p>පසුගිය කළ දත්ත නිර්මාණය කරන ලද පළමු ප්‍රතිපත්තිය ලෙස ඇතුලත් කරන EST, CST, PST, හෝ IST නිර්මාණයක් ඇත. උදාවන් EST නිර්මාණයක් ඇතුළත් කරන Indian Standard Time (UTC+05:30), Irish Standard Time (UTC+01:00), හෝ Israel Standard Time (UTC+02:00) නිර්මාණයක් ඇත. සැලකුණ කිරීම CST නිර්මාණයක් ඇත North American Central Standard Time (UTC-06:00), China Standard Time (UTC+08:00), හෝ Cuba Standard Time (UTC-05:00) නිර්මාණයක් ඇත. පළමු ප්‍රතිපත්තිය IANA tzdb ඞිල් ප්‍රතිමාව Area/Location ඞිල් ඇතුළත් කරන්න දැක්වීමට පසුවත් ප්‍රතිපත්තිය ඇත.</p>
+
+        <h3>2. දිවයින් කාලගුණ ව්‍යවස්ථාව (DST) නියෝජන, US විභාග රට්ටම් සහ ලෝකයේ කලාප වෙනස්කම්</h3>
+        <p>ඔබගේ ඔරලෝගිය Standard Time (EST, CST, MST, PST) කියන්නෙන් Daylight Time (EDT, CDT, MDT, PDT) කියන්නෙන් කියනු ලැබේ නම් එය ජාතික සහ ප්‍රදේශීය DST නියෝජන අයුරින් අදාළ වේ, දිගුණය එකතු කරන අතර නොමැත. ආමේරිකාවේ, ප්‍රධාන ප්‍රදේශවලට මාර්තු මසේ දෙවන ඉරිදියක් සහ 02:00 වේලාවේ එකක් ප්‍රතික්ෂේපයක් පෙනී ගියේයි, නොවැම්බර් මසේ පළමු ඉරිදියක් අඩුවෙන් පසුගියේයි. අරිසොනා (Navajo Nation අතර එකතු කරන අතර) සහ හාවායි අග්‍රාමාර්ගයේ Standard Time එක අවුරුදුවක් තුළ තිබේ. යුනයිටේඩ් කිංග්ඩම් සහ යුරෝපීය සංගමය මාර්තු මසේ අවසාන ඉරිදියක් සහ අක්තෝබර් මසේ අවසාන ඉරිදියක් පෙනී ගියේයි, එමෙන්ක් අට්ලැන්ටික් අතර අවස්ථාවලදී එකක් ප්‍රතික්ෂේපයක් දෙක් සහ තිරස් අවස්ථාවලදී එකක් ප්‍රතික්ෂේපයක් පෙනී ගියේයි.</p>
+
+        <h3>3. Windows 11, Mac, iPhone, Android හි Nintendo Switch වලට ඔබගේ වේලා අයිතිය තේරීම් සහ වෙනත් වෙනත් ප්‍රදේශවල වේලාව සැකසීම් කිරීම</h3>
+        <p>ලැප්ටොප්, දුරකථනය, කොන්සෝල් හෝ කැලැන්ඩර් යෙදුම වැරදි ස්ථානික පැය පෙන්වා දෙන විට, එය ස්වයංක්‍රීය කාල කලාප මාරු කිරීම අක්‍රිය කර ඇතිවීමක්, VPN නිගමන ස්ථානයක් හෝ රජයේ නියෝග වෙනස් වීමෙන් පසු පැරණි tzdata යාවත්කාලීන කිරීමක් නිසා සිදු වේ. ඔබගේ බ්‍රව්සර් ප්‍රතික්ෂේපය ඔබගේ පරිපාලන පද්ධතියේ ඔරලෝජියය සමග සාධරණ කරන්නේ අසම්පූර්ණතාවය ඔබගේ දිවයිනේ සැකසුම්, බ්‍රව්සර් රහස් මුල්මය, කියන්නත් ගිණුම් ප්‍රතිපත්ති අතර කොහොමද තිබේ තේරුම් කරන ලෙස උපකාරි වේ.</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyTimeZone</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>ECMAScript Intl API &amp; IANA tzdata</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">වේලා මෙවලම්</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>එකම සුරකින කොන්සොල් එකක් තුළ තිරස්වාසියෙන් අනුරූප වේලා මෙවලම්</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Canonical IANA සහ පැරණි අලියාස් සංවේදකය</h3><p>පිටුව ලෝඩ් කරන්නේ පහලින් ඔබගේ බ්‍රව්සර් IANA අයදුම්කරගැනීම් කරනු ලබනු ලැබේ සහ Asia/Calcutta හෝ Europe/Kiev වලදී ප්‍රකාශනාත්මක නාමයන් සමග ප්‍රතිරූපය කරනු ලබනු ලැබේ.</p></div>
+          <div class="mini-card"><h3>අල්ගොරිතමික ආරම්භ කරන අගෝන් ගණනායක</h3><p>ඔබේ තෝරාගත් කලාපයේ සිටින යූටීසී අන්තරාල වෙනස්කම් වසර 365ක පුරා සෝදුසින් පරීක්ෂා කර නිවැරදි ඔරලෝසු වෙනස් දිනයන් සහ ජීවිත ගණනය පෙන්වා දෙයි.</p></div>
+          <div class="mini-card"><h3>මොබයිල්-සුරක්ෂිත සමාජම් අත්පත් ස්ලයිඩර්</h3><p>නුවර කිහිපයක අතර 24 පැය වැඩ අත්පිටුවන් සැලකිය යුතු කරන්න, ශුන්‍ය අතිරේක ප්‍රතිචාරක උෂ්ණත්ව පටිත්ත සහ එක් ක්ලික් කිරීමෙන් ආරාධනා සාරාංශ ලබා ගන්න.</p></div>
+          <div class="mini-card"><h3>ඞවින් ගැටළු ක්‍රිකට් පිළිබඳ දිනය, Discord ඞවින් ගැටළු ක්‍රිකට් පිළිබඳ දිනය භාවිතා කරනු ඇති පැමුණු ප්‍රදේශය</h3><p>10 හි 13 අක්ෂරයක Unix epoch අගයක් පරිවර්තනය කරන්න, 24 ප්‍රහාදිය සමඟ සංකේතයක් අගයක් පරිවර්තනය කරන්න, සහ Discord සම්ප්‍රේප්තියෙන් ප්‍රතිපාදනය කරන්න.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>ඔබගේ දැනුම වේලා ප්‍රදේශය තේරුම් කිරීම් සහ ප්‍රාදේශවල වේලාව සැකසීම 3 සිරිපදවන් අතර</h2>
+        <ol>
+          <li>පිටුවේ ප්‍රධාන අග්‍ර කොටස් තුළ ඇති තොරතුරු කොටස් කිරීම් කරන්න, නැවත Copy IANA ID, Copy ISO-8601, Copy UTC Offset, හෝ Copy Epoch ඇතුළත් කරන්න.</li>
+          <li>ප්‍රතිපත්ති වේලා පිළිබඳ අපේක්ෂා කරන විට, Zone Converter, UTC to Local, හෝ Meeting Planner වලට පිවිසෙන්න. එමඟින් 14:00 UTC යන නිසාදායක වේලාවක් අපේක්ෂා කරන්න හෝ ජාත්‍යන්තර කණගාටුවන් සමග 09:00 වෙනත් 17:00 වලට අඩංගු ව්‍යාපාර වේලා කාලය එකතු කරන්න.</li>
+          <li>ආදායමන් කලා කරන කලාප ප්‍රතිපත්ති ගණනය, Discord ගැටුම් ටැග්, හෝ මිලිටරි 24h පරිවර්තනය අවශ්‍ය විට, DST Check, Unix &amp; Discord, හෝ Military 24h වලට පිවිසෙන්න.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>විකේල්ස්, දුරකථන කණ්ඩායම් සහ ප්‍රවාහනයක් අතරින් WhatIsMyTimeZone භාවිතා කරන්නේ කෙසේද</h2>
+        <ul>
+          <li>පැරණි පරම්පරා ස්ට්‍රිංග් නොකරන්කර ව්‍යාපෘතියක් පිළිබඳ ස්වභාවික IANA අනුපාතයක් පිළිබඳ තොරතුරු ලබා දෙන්න සහ 12h/24h අග්‍රහද්ධ සහ ISO-8601 සමග Epoch සේකන්ඩ් පිළිබඳ තොරතුරු මුල පිටේ තිබේ.</li>
+          <li>මෙම ප්‍රවර්ධනය ඔබගේ බ්‍රවුසරයේ ප්‍රතිප්‍රාදේශීය Intl.DateTimeFormat API මඟින් 100% අත්දැකීම් සඳහා ක්‍රියාකරයි. IP ලියාපදිංචි කිරීම් නොමැති, Pro ප්‍රතිපත්ති නොමැති, සහ මොබයිල් තේරුම් පිටුවන්ට අදිරිය නොමැති.</li>
+          <li>7 අත්දැකීම් කලාපය සමග විශේෂ පුරක් පිටුව් සහ 72 භාෂා වලට සහිත තේරුම් කරන ලද ලිපිකරණ අතරින් එක් කරනු ලබනු ලැබේ</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>ප්‍රශ්න පිළිතුරු</h2>
+        <details open>
+          <summary>මගේ දැනුම වේලා ප්‍රදේශය, UTC වෙනස් අඩුස්ථානය සහ කොනොමල් IANA ප්‍රතිපත්ති අකුරු දැනුම මෙතනින් කුමක්ද</summary>
+          <p>WhatIsMyTimeZone පිටුව වෙනස්වීමේ පහත අගෝනුවේ ප්‍රතිපත්ති ටයිල් ගනුදෙනුවන් බලන්න. ඔබගේ බ්‍රවුසර් Intl වේලා අද්දීමේ ප්‍රවර්ධකය Intl.DateTimeFormat ඔබගේ ප්‍රමාණවත් IANA හැඳුනුම්කරණය (උදා: America/New_York, Europe/London, කියන්නෙ Asia/Kolkata), ඔබගේ නිර්ණායක සංඛ්‍යාත්මක UTC ව්‍යවසාය (උදා: UTC-05:00 කියන්නෙ UTC+05:30), ඔබගේ ක්‍රියාත්මක ලිපිය, අනෙකුත් 1-ක් පිටුවෙන් Copy බටන් සමග ජීවිතවරයක් කළමනාකරණයක්.</p>
+        </details>
+        <details>
+          <summary>අපි GMT හෝ UTC අතර කොටස් කියන්නේ, නමුත් UTC වේලාව (උදා 14:00 UTC) මගේ ප්‍රදේශ වේලාවට පරිවර්තනය කිරීමේ ක්‍රමය කුමක්ද</summary>
+          <p>UTC (Coordinated Universal Time) යනය සේවක, ගුවන්තර සහ වෙනත් වේලා ප්‍රාදේශීය අපියිය් ප්‍රතිපත්තිවලදී භාවිතා වන නවම පරමාණු වේලා ප්‍රමාණයක් වේ. GMT (Greenwich Mean Time) යනය අත්දැකීම් ආදායම් අතරින් යුතු ප්‍රදේශීය වේලාවක් වේ, එය UTC+00:00 අතර යුක්තරාජ්‍යේ හිමලාතන කාලයකට අදාළ වේ එම BST ආරම්භ වෙනවා. 14:00 UTC වලදී ඔබගේ අදහස් වේලාවට පිළිගත් කිරීමට, ඔබගේ දැනුම UTC අපේක්ෂා අගය එකක් එකතු කර නැවත අලෙවිකරගත කරන්න: උදාහරණයක් ලෙස, 14:00 UTC යනය 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00), හෝ 19:30 IST (UTC+05:30) වෙනුවට සමාන වේ, නමුත් අපේ UTC වෙනත් Local tab භාවිතා කර තවමතක 24 පැය කොටසක් ලබා ගත හැකිය.</p>
+        </details>
+        <details>
+          <summary>මගේ වේලා කොණුව Standard Time (EST/PST/IST) ලෙස දැක්ම Daylight Time (EDT/PDT) ලෙසත් නැතිවීමේ හේතුයෙන් කුමන්ත් නම්, අපි අකුරු අලෙවියක් අලෙවියි නොවේ කියන්නේ නැත?</summary>
+          <p>ඔබගේ අයිතියක් පිළිබඳ සිංහල ප්‍රකාශය මෙම අක්ෂර ප්‍රමාණයක් නිර්මාණය කරනු ලබනු ලැබේ. වසන්ත කාලයේ දිනවාර්ථයේදී ඔබගේ ඔලු 01:59 සිට 03:00 දක්වා පැයක් ඉදිරියට යාමෙන් ඔබ පැයක් නිදාගන්නා වේලාව අහිමි වේ (23 පැයක දිනයක්); පතන කාලයේ දිනවාර්ථයේදී ඔලු 01:59 සිට 01:00 දක්වා පැයක් පසුවට යාමෙන් ඔබට පැයක් අධික වේලාව ලැබේ (25 පැයක දිනයක්).</p>
+        </details>
+        <details>
+          <summary>Windows 11, Mac, iPhone, Android, හෝ Nintendo Switch වලින් මගේ වේලා කොණුව තේරීම් කිරීම් සහ වෙනස්කිරීම් කළ යුතුද?</summary>
+          <p>Windows 11 එකේ Settings &gt; Time &amp; language &gt; Date &amp; time එකකට යන්න එක්ක Set time zone automatically එක on කරන්න නම් ඔයාගේ පුරාණ නිලධාරීය ප්‍රදේශයක් තෝරන්න. macOS එකේ System Settings &gt; General &gt; Date &amp; Time එකකට යන්න. iPhone එකේ Settings &gt; General &gt; Date &amp; Time එකකට යන්න, Android එකේ Settings &gt; System &gt; Date &amp; time එකකට යන්න. Nintendo Switch එකේ System Settings &gt; System &gt; Date and Time එකකට යන්න, අවශ්‍ය නම් Synchronize Clock via Internet එක temporarily disable කරන්න එක්ක ඔයාගේ අනෙකුත් UTC පුරාණ ප්‍රදේශයක් තෝරන්න.</p>
+        </details>
+        <details>
+          <summary>අනෙකුත් වේලා කොන්දේසියන් අතරින් අත්සන් තොරතුරු නොවේසියි නියමිත කිරීමට කොටස් වේලා කොන්දේසියන් අතර කොටස් සැකසීමක් පිළිබඳ කියවන්න?</summary>
+          <p>ඉහළ ඇති සාකච්ඡා සැලසුම් කරුණු ටැබ් විවෘත කරන්න, ප්‍රතිභාගීන්ගේ නගර ඇතුළත් කරන්න, සැලකිය යුතු අනාගත සාකච්ඡා දිනය තෝරන්න එය උතුරු දිශා කාල වෙනස්කම් ස්වයංක්‍රීයව යොදා ගනී, හා හොඳම අතිරේක සොයන්න හෝ 15 මිනිත්තු ස්ලයිඩර් ඒක්සත් කරන්න. ප්‍රසාද කොටස් ප්‍රතිභාගී සියලු නගරවලට ව්‍යාපාරික කාලසීමා ලෙස උදා 09:00 සිට සවස 05:00 දක්වා පෙන්වයි, හා ආරම්භක කාල පිළිබඳ සංක්ෂිප්ත බහු කාල කලාප සාරාංශයක් ප්‍රතිපත් කරයි.</p>
+        </details>
+        <details>
+          <summary>Unix එක්පෙත් අගයක් මානව දිනයක් හෝ Discord &lt;t:EPOCH:F&gt; ටැගයකට ප්‍රතිපරිවර්තනය කිරීමට කළ යුතු කරගනිමින්?</summary>
+          <p>ඉහළ ඇති Unix හා Discord ටැබ් විවෘත කරන්න, එහි 10 අංක සෙකන්තුවක් හෝ 13 අංක මිලිසෙකන්තුවක් යන Unix වේලාව ඇතුළත් කරන්න (හෝ දිනයක් හා වේලාවක් තෝරන්න), ඉන්පසු UTC, ස්ථානික වේලාව, ISO-8601, සහ සාපේක්ෂ වේලාව පෙන්වීම් කියවන්න. පරිවර්තකය පහළ ඇති ජනනය වූ Discord ටැග් වල පසුව Copy Tag යනුවෙන් ක්ලික් කරන්න, උදාහරණයට &lt;t:EPOCH:F&gt; වූ වේලාව සම්පූර්ණ දිනය හා වේලාවට හෝ &lt;t:EPOCH:R&gt; වූ Discord පණිවුඩවල ජීවිත ගණනයක් සඳහා.</p>
+        </details>
+        <details>
+          <summary>සේනායික වේලාව (24-ප්‍රතිපත්ති) ප්‍රතිපරිවර්තනය 12-ප්‍රතිපත්ති AM/PM සමග අපරාධය කළ හැකි අතරම කියවන්න?</summary>
+          <p>සේනා සහ 24 ප්‍රහාර වේලා ගණනය 0000 (12:00 AM මධ්‍යරාත්‍රිය) වෙනින් 2359 (11:59 PM) දක්වා අම් හෝ පී.එම් ලේබල් නොභිරිමින් අදාළ වේ. සක්‍රිය ප්‍රහාර 01:00 වෙනින් 11:59 දක්වා ප්‍රධාන සහිත ප්‍රමාණයක් සහිත වේ (උදාහරණයක් ලෙස 0630 යනයි 6:30 AM සඳහා), 1200 යනය 12:00 PM මධ්‍යාන්‍ය සඳහා, සහ අපරාධ හෝ සංධ්‍යා ප්‍රහාර 1:00 PM වෙනින් 11:59 PM දක්වා ඔබට 12 එකක් ඔරල් අදාළ වේ (උදාහරණයක් ලෙස 6:00 PM 1800 යනයි, Eighteen Hundred Hours ලෙස කියවනු ඇත).</p>
+        </details>
+        <details>
+          <summary>Arizona, Utah, හෝ Indiana වලට අයිති වේලා කොන්දේසියන් අතර විශේෂ හෝ DST නොවේ නියමිතයින් කියවන්න?</summary>
+          <p>අමෙරිකා එකතු රාජ්‍යයේ රාජ්‍යයක් දිනය පහරදීම් වේලාව (Daylight Saving Time) වෙත අඩංගුවේ සැලසුම් ගනිනවා. අරිසොනා (America/Phoenix) අවස්ථාවන් සඳහා මොවුන් තාන්ත්‍රික වේලාව (Mountain Standard Time) (UTC-07:00) යම් අවස්ථාවන් තුළ තිබේ. එම රාජ්‍යයේ උතුරු-නැගෙනහිර ප්‍රදේශයේ නාවහෝ ජාතිය (Navajo Nation) දිනය පහරදීම් වේලාව අදාළ කරයි. යූටා (Utah) මොවුන් තාන්ත්‍රික වේලාව දිනය පහරදීම් වේලාව සහිත අදාළ කරයි (UTC-07:00 හිමුණු කාලය, UTC-06:00 වසරේ කාලය), ඉන්ඩියානා (Indiana) අමෙරිකා/ඉන්ඩියානා/ඉන්ඩියානාපොලිස් (America/Indiana/Indianapolis) (ඉස්ටර්න්) සහ උතුරු-නැගෙනහිර/දකුණු-නැගෙනහිර ප්‍රදේශයන් මධ්‍යම වේලායේ අදාළ කරයි.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% ක්‍රයන්වාසික නිකුත් කාල අකුරු ප්‍රමාණය මුළු ක්‍රයන්වාසික ECMAScript Intl APIs සහ බ්‍රවුසරු tzdata මධ්‍යමවලදී: IP තේරීම් නොමැති, සේවාදායක සුරක්ෂිත සේවා නොමැති, පොප්-අප් නොමැති.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyTimeZone</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser IANA Time Zone Detector, UTC Converter &amp; DST Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/tz-engine.js" defer></script>
+  <script src="/assets/js/tz-modes.js" defer></script>
+</body>
+</html>

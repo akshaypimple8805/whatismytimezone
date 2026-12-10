@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ku" dir="ltr" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Bêne Zimanê? Zimanê IANA Canûn, UTC Offset û DST Live</title>
+  <meta name="description" content="Bêve zimanê li serayê tu anîn. Zimanê canonical IANA bêjîkirin, zimanê tîk live, UTC offset, DST biravê, planê dîngêran, Unix û Discord timestamps.">
+  <meta name="theme-color" content="#fefdfb">
+  <link rel="canonical" href="https://whatismytimezone.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="en" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://whatismytimezone.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://whatismytimezone.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://whatismytimezone.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://whatismytimezone.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://whatismytimezone.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://whatismytimezone.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://whatismytimezone.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://whatismytimezone.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://whatismytimezone.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://whatismytimezone.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://whatismytimezone.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://whatismytimezone.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://whatismytimezone.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://whatismytimezone.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="nb" href="https://whatismytimezone.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://whatismytimezone.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://whatismytimezone.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://whatismytimezone.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://whatismytimezone.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://whatismytimezone.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://whatismytimezone.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://whatismytimezone.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://whatismytimezone.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://whatismytimezone.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://whatismytimezone.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://whatismytimezone.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://whatismytimezone.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://whatismytimezone.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="fil" href="https://whatismytimezone.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://whatismytimezone.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://whatismytimezone.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://whatismytimezone.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://whatismytimezone.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://whatismytimezone.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://whatismytimezone.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://whatismytimezone.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://whatismytimezone.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://whatismytimezone.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://whatismytimezone.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://whatismytimezone.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://whatismytimezone.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://whatismytimezone.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://whatismytimezone.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://whatismytimezone.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://whatismytimezone.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://whatismytimezone.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://whatismytimezone.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://whatismytimezone.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://whatismytimezone.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://whatismytimezone.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://whatismytimezone.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://whatismytimezone.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://whatismytimezone.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://whatismytimezone.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://whatismytimezone.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://whatismytimezone.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://whatismytimezone.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://whatismytimezone.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://whatismytimezone.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://whatismytimezone.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://whatismytimezone.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://whatismytimezone.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://whatismytimezone.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://whatismytimezone.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://whatismytimezone.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://whatismytimezone.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://whatismytimezone.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://whatismytimezone.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://whatismytimezone.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://whatismytimezone.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://whatismytimezone.maharashtraboardsolutions.net/rw/">
+  <link rel="alternate" hreflang="x-default" href="https://whatismytimezone.maharashtraboardsolutions.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bêne Zimanê? Zimanê IANA Canûn, UTC Offset û DST Live">
+  <meta property="og:description" content="Bêve zimanê li serayê tu anîn. Zimanê canonical IANA bêjîkirin, zimanê tîk live, UTC offset, DST biravê, planê dîngêran, Unix û Discord timestamps.">
+  <meta property="og:url" content="https://whatismytimezone.maharashtraboardsolutions.net/ku/">
+  <meta property="og:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bêne Zimanê? Zimanê IANA Canûn, UTC Offset û DST Live">
+  <meta name="twitter:description" content="Bêve zimanê li serayê tu anîn. Zimanê canonical IANA bêjîkirin, zimanê tîk live, UTC offset, DST biravê, planê dîngêran, Unix û Discord timestamps.">
+  <meta name="twitter:image" content="https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239f1239'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23fefdfb' stroke-width='3'/%3E%3Cpath d='M32 20v12l8 5' fill='none' stroke='%23fefdfb' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='15' r='6' fill='%230369a1' stroke='%23fefdfb' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website", "name": "WhatIsMyTimeZone", "url": "https://whatismytimezone.maharashtraboardsolutions.net/", "inLanguage": "ku"}, {"@type": "ImageObject", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/ku/#webpage", "url": "https://whatismytimezone.maharashtraboardsolutions.net/ku/", "name": "Bêne Zimanê? Zimanê IANA Canûn, UTC Offset û DST Live", "inLanguage": "ku", "isPartOf": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://whatismytimezone.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-10", "dateModified": "2026-12-10", "description": "Bêve zimanê li serayê tu anîn. Zimanê canonical IANA bêjîkirin, zimanê tîk live, UTC offset, DST biravê, planê dîngêran, Unix û Discord timestamps."}, {"@type": "BreadcrumbList", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/ku/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Heval", "item": "https://whatismytimezone.maharashtraboardsolutions.net/ku/"}]}, {"@type": "WebApplication", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/ku/#app", "name": "Bêne Zimanê? Zimanê Live, UTC Offset û DST Check", "url": "https://whatismytimezone.maharashtraboardsolutions.net/ku/", "inLanguage": "ku", "applicationCategory": "UtilitiesApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Bêve zimanê li serayê tu anîn. Zimanê canonical IANA bêjîkirin, zimanê tîk live, UTC offset, DST biravê, planê dîngêran, Unix û Discord timestamps."}, {"@type": "HowTo", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/ku/#howto", "name": "Çawa Zimanê Demê ya Rojhilatê xwe bibinî û Demên ji Navbera Serokên Sînoranê bi 3 Qelemên Plan Bikin", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Pêşên zêdekirinê ya saetê jî, Zonên Kanonî IANA, Offset-ê UTC, û Status-ê DST ji ser sîfa naverê bibinî, ya ji kerema Copy IANA ID, Copy ISO-8601, Copy UTC Offset, ya Copy Epoch bixwîne."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Bêjêrê Zonêkêrtina, UTCêkê Bêrojê, û Meeting Plannerê bi xwendin xwe re di navbera xwe re 14:00 UTC û navbera xwe re 09:00 û 17:00 bizîns û tiştan û tiştanek ji bo tiştanek û tiştanek."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Bêjî DST Check, Unix û Discord, ya herê 24h herî zû bike girêdayê, dîroka dinê, ya zêdekirina 24-geha herî zû bike girêdayê, tagî dinîk Discord, ya xwendin 24-geha herî zû bike girêdayê."}]}, {"@type": "FAQPage", "@id": "https://whatismytimezone.maharashtraboardsolutions.net/ku/#faq", "mainEntity": [{"@type": "Question", "name": "Zonê demê xwe, offset-ê UTC û pêşkeftê IANA-ya kanonî ji bo xwe çi ye?", "acceptedAnswer": {"@type": "Answer", "text": "Bîninê de tilekê mehmetî li ser zêdeyanekê de WhatIsMyTimeZone. Navneteweyî ti navbera navneteweyî ti navbera xwendinê ti xwe hat navbera kanonîkî IANA (bûtenê America/New_York, Europe/London, û Asia/Kolkata), ofsetekê numerekî UTC (bûtenê UTC-05:00 û UTC+05:30), navê pêvajî bike bike, û toketekê xwe li ser 1-klikî xweş bike bike."}}, {"@type": "Question", "name": "Ez GMT me û UTC, û ez dixwazim demê UTC (bê 14:00 UTC) ji bo demê xwe çêbim?", "acceptedAnswer": {"@type": "Answer", "text": "UTC (Koyekî û dîrokî mezin) serê li ser serveran, avîjyon, û API‑kê pêk tê bi xwendin bike. GMT (Gorînî mezin) mezinê civakî mezin li ser UK bike li ser UTC+00:00 û li ser zî bûn li ser zîgêran de BST bike. Bi kur e ku timestampekê 14:00 UTC bike, bi xwendin UTC ofsetekê li ser xwe: dema xwe, 14:00 UTC 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00), û 19:30 IST (UTC+05:30) bike, û bi tabekê UTC li ser xwe bi xwe dixwaz bike."}}, {"@type": "Question", "name": "Bê çawa zêmanê min EST/PST/ISTê li ser Daylight Time (EDT/PDT) dixwaz bû û çû gundek sê dayikê xwe bû?", "acceptedAnswer": {"@type": "Answer", "text": "Zonê te demê standartê nîşan dide ji bo ku Demê Pêşkeftinê (Daylight Saving Time) nehatiye serkeftin bilî mehê zistanê, yê ji bo ku herweha bingehîn nabe, ji alîyê Arizona, Hawaii, Hindistan (IST), û Japonya. Ji bo pêşkeftina baharê, saetan ji 01:59 ta 03:00 digerin (yek saet xweşandinê ji bo roji 23 saetanê hilbijartin); ji bo paşbikeftina xustê, saetan ji 01:59 ta 01:00 digerin (yek saet zêdekirin ji bo roji 25 saetanê)."}}, {"@type": "Question", "name": "Bûn û çêbîn zêmanê min li Windows 11, Mac, iPhone, Android û Nintendo Switch?", "acceptedAnswer": {"@type": "Answer", "text": "Bê Windows 11, Settings > Time & language > Date & time û çêbê Set time zone automatically û çêbê pick your city manually. Bê macOS, System Settings > General > Date & Time. Bê iPhone, Settings > General > Date & Time û bê Android, Settings > System > Date & time. Bê Nintendo Switch, System Settings > System > Date and Time, çêbê disable Synchronize Clock via Internet an jî pick your exact UTC city."}}, {"@type": "Question", "name": "Bûn planê derê bi zêmanekanê birojî bi xelkê tiştê nîn?", "acceptedAnswer": {"@type": "Answer", "text": "Bêjî tabê Meetin Planerê li ser û re, herî herê tiştê tiştê dixwaz, rojê mezinê mezinê bi kurdanê de dixwaz û kêmîna 15-minîtirê dixwaz. Serokên xelkê biroka 09:00 û 17:00 bi her şehîrê dixwaz, û Copy Invite Times biçûrîna çavkanîna rûpelê bi serfiravê kalendarê."}}, {"@type": "Question", "name": "Bûn xwendin û çêbîn timestamp Unixê bi data xweş û tag Discord <t:...>?", "acceptedAnswer": {"@type": "Answer", "text": "Bêjî tabê Unix û Discord li ser û re, çêbê Unix timestampê 10-digit bi sekûndan û 13-digit bi milisekûndan (ya roj û waqt dixwaz dixebin), û dixwaz UTC, waqtê li ser, ISO-8601 û çêkirina çareserî. Li serê çavkanîna, dixebin Copy Tag li ser her çêkirina Discord tag yekê de <t:EPOCH:F> li ser data û waqtê penîn û <t:EPOCH:R> li ser çêkirina çareserê li serên Discordê."}}, {"@type": "Question", "name": "Bûn çawa çêbînê 24‑zimanê (military time) li ser 12‑zimanê (AM/PM) çavê li girtin?", "acceptedAnswer": {"@type": "Answer", "text": "Sekîl û 24ê zîmanê bi 0000 (12:00 AM minîdîna) û 2359 (11:59 PM) bi xwendin nûbûn û nûpelê AM û PM nîn. Sîrokên 01:00 û 11:59 bi xwendin nûpelê leading zero (bûnê 0630ê 6:30 AM) nîn. 1200 12:00 PM çiya xwe nîn. û bi 1:00 PMê 11:59 PMê di navê rojê û şopîkê de, sazê 12ê bi xwendinê (bûnê 6:00 PM bi 1800, di navê Eighteen Hundred Hours de)."}}, {"@type": "Question", "name": "Bûn çawa zêmanekanê li ser Arizona, Utah û Indiana dibe DSTê li ser hevpeyî û li ser dîroka nîn?", "acceptedAnswer": {"@type": "Answer", "text": "Li Amerîkayê, devên dikarin bi rawestinê li ser Demê Standartê Salana (Standard Time) bi DST re bibijîrin. Arizona (America/Phoenix) li ser Demê Standartê Moutain (UTC-07:00) re salê hatiye, ta ku bi PDT li havîn û bi MST li zistan re hevbikeve, jî ku Navajo Nation li şerî ya bêjeyê ya Arizona DST bibîne. Utah bi Demê Moutain re DST bibîne (UTC-07:00 zistan, UTC-06:00 havîn), jî Indiana li ser America/Indiana/Indianapolis (Eastern) û navenda şerî/navenda bashurê li ser Demê Central re bibijîrin."}}]}]}</script>
+</head>
+<body data-default-mode="myzone">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/ku/" class="brand" aria-label="WhatIsMyTimeZone Home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.1"/><path d="M16 9v7l5 3" stroke="#9f1239" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="7" r="3" fill="#0369a1"/></svg></span>
+        <span class="brand-text">
+          <strong>WhatIsMyTimeZone</strong>
+          <small>Zimanê Zimanê UTC û DST Bêjîkirin</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/ku/" aria-current="page">Heval</a>
+        <a href="/tools/">Zimanê Tools</a>
+        <a href="#guide">Rêzname</a>
+        <a href="/contact/">Bêrojî</a>
+      </nav>
+      <div class="topbar-controls">
+        <select id="langSelect" class="lang-select" aria-label="Choose language">
+          <option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pl">Polski</option><option value="ro">Română</option><option value="cs">Čeština</option><option value="hu">Magyar</option><option value="el">Ελληνικά</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option><option value="no">Norsk</option><option value="sk">Slovenčina</option><option value="bg">Български</option><option value="hr">Hrvatski</option><option value="sr">Srpski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="vi">Tiếng Việt</option><option value="th">ภาษาไทย</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="tl">Filipino</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="ku" selected>Kurdî</option><option value="sw">Kiswahili</option><option value="af">Afrikaans</option><option value="am">አማርኛ</option><option value="az">Azərbaycan</option><option value="sl">Slovenščina</option><option value="lt">Lietuvių</option><option value="lv">Latviešu</option><option value="et">Eesti</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="my">မြန်မာဘာသာ</option><option value="km">ភាសាខ្មែរ</option><option value="lo">ລາວ</option><option value="kk">Қазақша</option><option value="uz">Oʻzbekcha</option><option value="ps">پښتو</option><option value="si">සිංහල</option><option value="zu">isiZulu</option><option value="yo">Yorùbá</option><option value="ha">Hausa</option><option value="ig">Igbo</option><option value="so">Soomaali</option><option value="is">Íslenska</option><option value="ca">Català</option><option value="eu">Euskara</option><option value="gl">Galego</option><option value="cy">Cymraeg</option><option value="ga">Gaeilge</option><option value="ka">ქართული</option><option value="hy">Հայերեն</option><option value="mn">Монгол</option><option value="bs">Bosanski</option><option value="mk">Македонски</option><option value="sq">Shqip</option><option value="be">Беларуская</option><option value="xh">isiXhosa</option><option value="rw">Kinyarwanda</option>
+        </select>
+        <button id="themeToggleBtn" type="button" class="icon-btn" aria-label="Toggle Light or Dark mode" aria-pressed="false">
+          <svg id="themeSunIcon" hidden viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
+          <svg id="themeMoonIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="menuToggleBtn" type="button" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="/ku/">Heval</a>
+      <a href="/tools/">Zimanê Tools</a>
+      <a href="#guide">Rêzname</a>
+      <a href="/contact/">Bêrojî</a>
+    </div>
+  </header>
+  <main id="top" class="container main-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">Bêne Zimanê? Zimanê Live, UTC Offset û DST Check</h1>
+      <p class="hero-subtitle">Zimanê canonical IANA bêjîkirin bi zûto, UTC offset dixwaz, DST biravê û Unix Epoch live bi 1 klikê Copy chips.</p>
+      <div class="hero-pills" aria-label="Dedicated time zone utilities">
+        <a href="/time-zone-converter/" class="hero-pill">Çêbîn Zêmanê</a>
+        <a href="/utc-to-local-time/" class="hero-pill">UTC li Zêmanê</a>
+        <a href="/meeting-time-zone-planner/" class="hero-pill">Planê Derê</a>
+        <a href="/daylight-saving-time-check/" class="hero-pill">DSTê</a>
+        <a href="/unix-timestamp-converter/" class="hero-pill">Unix û Discord</a>
+        <a href="/military-time-converter/" class="hero-pill">Milî 24h</a>
+      </div>
+    </div>
+
+    <section id="tzConsole" class="console-card" data-default-mode="myzone" aria-label="Interactive Time Zone Detector, Converter, Meeting Planner, DST, Unix and Military Time Console">
+      <div class="mode-tabs" role="tablist" aria-label="Time zone tool modes">
+        <button type="button" class="mode-tab active" data-mode="myzone" role="tab" aria-selected="true">Zêmanê Min</button>
+        <button type="button" class="mode-tab" data-mode="converter" role="tab" aria-selected="false">Çêbîn Zêmanê</button>
+        <button type="button" class="mode-tab" data-mode="utclocal" role="tab" aria-selected="false">UTC li Zêmanê</button>
+        <button type="button" class="mode-tab" data-mode="meeting" role="tab" aria-selected="false">Planê Derê</button>
+        <button type="button" class="mode-tab" data-mode="dst" role="tab" aria-selected="false">DSTê</button>
+        <button type="button" class="mode-tab" data-mode="unix" role="tab" aria-selected="false">Unix û Discord</button>
+        <button type="button" class="mode-tab" data-mode="military" role="tab" aria-selected="false">Milî 24h</button>
+      </div>
+
+      <div data-panel="myzone">
+        <div class="panel-head-row">
+          <h2>Your Live Time Zone, UTC Offset &amp; Canonical IANA Zone</h2>
+          <div class="panel-head-actions">
+            <span id="myZoneBadge" class="status-badge">Detecting...</span>
+            <button id="clockFormatToggleBtn" type="button" class="btn btn-secondary btn-sm">Switch to 12h AM/PM</button>
+          </div>
+        </div>
+
+        <div class="tz-clock-hero">
+          <div>
+            <div id="liveLocalClock" class="tz-clock-big">00:00:00</div>
+            <div id="liveLocalDate" class="tz-date-sub">Detecting browser date and local time zone...</div>
+          </div>
+          <div class="tz-hero-badges">
+            <span id="legacyAliasBadge" class="status-badge is-info" hidden></span>
+          </div>
+        </div>
+
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Zonê IANA Kanonî</span>
+            <span id="ianaZoneVal" class="metric-value">Detecting...</span>
+            <span id="ianaRegionSub" class="metric-sub">Browser Intl IANA ID</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Xwendin UTC û Navneteweyî</span>
+            <span id="utcOffsetVal" class="metric-value">UTC+00:00</span>
+            <span id="tzAbbrVal" class="metric-sub">Standard Time</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Bûnê DST û Parêzgera</span>
+            <span id="dstStatusVal" class="metric-value">Checking...</span>
+            <span id="dstCountdownSub" class="metric-sub">Scanning upcoming clock change</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Unix Epoch û ISO Hayê</span>
+            <span id="liveEpochVal" class="metric-value">0</span>
+            <span id="liveIsoVal" class="metric-sub">ISO-8601</span>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button id="copyIanaBtn" type="button" class="btn btn-primary">Xwendin ID IANA</button>
+          <button id="copyIsoBtn" type="button" class="btn btn-secondary">Xwendin ISO-8601</button>
+          <button id="copyUtcBtn" type="button" class="btn btn-secondary">Xwendin UTC Offset</button>
+          <button id="copyEpochBtn" type="button" class="btn btn-secondary">Xwendin Epoch</button>
+        </div>
+
+        <div class="world-ref-grid" aria-label="Live global reference clocks">
+          <div class="world-ref-card">
+            <span class="world-ref-city">UTC</span>
+            <span id="refUtcTime" class="world-ref-time">00:00:00</span>
+            <span id="refUtcSub" class="world-ref-sub">UTC+00:00</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">New York</span>
+            <span id="refNyTime" class="world-ref-time">00:00:00</span>
+            <span id="refNySub" class="world-ref-sub">America/New_York</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">London</span>
+            <span id="refLonTime" class="world-ref-time">00:00:00</span>
+            <span id="refLonSub" class="world-ref-sub">Europe/London</span>
+          </div>
+          <div class="world-ref-card">
+            <span class="world-ref-city">Tokyo</span>
+            <span id="refTokTime" class="world-ref-time">00:00:00</span>
+            <span id="refTokSub" class="world-ref-sub">Asia/Tokyo</span>
+          </div>
+        </div>
+      </div>
+
+      <div data-panel="converter" hidden>
+        <div class="panel-head-row">
+          <h2>Global Time Zone Converter &amp; Hour Difference Calculator</h2>
+          <span id="convDiffReadout" class="status-badge is-info">Ready</span>
+        </div>
+        <div class="input-row">
+          <label for="convDateTimeInput" class="chip-label">Date &amp; Time:</label>
+          <input id="convDateTimeInput" class="text-input" type="datetime-local" aria-label="Date and time to convert">
+          <button id="convNowBtn" type="button" class="btn btn-secondary">Bêrojekê û têkiliya xwendin</button>
+        </div>
+        <div class="tz-converter-grid">
+          <div class="ctrl-box">
+            <label for="convFromSelect">Zonê Tîmê</label>
+            <select id="convFromSelect" class="select-input"></select>
+          </div>
+          <button id="convSwapBtn" type="button" class="btn btn-secondary" aria-label="Swap source and target time zones">Parêzgera Zonê</button>
+          <div class="ctrl-box">
+            <label for="convToSelect">Zonê Tîmêya Nav</label>
+            <select id="convToSelect" class="select-input"></select>
+          </div>
+        </div>
+        <div id="convResultMain" class="verdict-banner is-info" role="status">Select source and target time zones to compare times.</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Time Zone</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Date</th>
+                <th>UTC Offset</th>
+              </tr>
+            </thead>
+            <tbody id="convMultiBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="utclocal" hidden>
+        <div class="panel-head-row">
+          <h2>Live UTC Clock &amp; UTC to Local Time Converter</h2>
+          <span id="utcLocalDetectedBadge" class="status-badge is-info">Detecting Local Zone...</span>
+        </div>
+        <div class="tz-clock-hero">
+          <div>
+            <div id="utcLiveClock" class="tz-clock-big">00:00:00 UTC</div>
+            <div id="utcLiveDate" class="tz-date-sub">Coordinated Universal Time</div>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="utcTimeInput" class="text-input" type="time" value="14:00" aria-label="UTC time to convert">
+          <select id="utcTargetZoneSelect" class="select-input" aria-label="Target local time zone"></select>
+          <button id="utcConvertBtn" type="button" class="btn btn-primary">Xwendin UTC</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Quick UTC:</span>
+          <button type="button" class="sample-chip utc-chip" data-utc="00:00">00:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="12:00">12:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="14:00">14:00 UTC</button>
+          <button type="button" class="sample-chip utc-chip" data-utc="19:00">19:00 UTC</button>
+        </div>
+        <div id="utcConvertResult" class="verdict-banner is-ok" role="status">Converting UTC time to your local zone...</div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>UTC Time</th>
+                <th>Local (24h)</th>
+                <th>Local (12h)</th>
+                <th>Day Shift</th>
+              </tr>
+            </thead>
+            <tbody id="utc24TableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="meeting" hidden>
+        <div class="panel-head-row">
+          <h2>Multi-City Meeting Time Zone Overlap Planner</h2>
+        </div>
+        <div class="input-row">
+          <input id="meetingDateInput" class="text-input" type="date" aria-label="Meeting date">
+          <select id="meetingAddSelect" class="select-input" aria-label="Add city time zone"></select>
+          <button id="meetingAddBtn" type="button" class="btn btn-secondary">Şehê li gundê xwendinê</button>
+          <button id="meetingBestSlotBtn" type="button" class="btn btn-accent">Bestsellerê li gundê xwendinê</button>
+          <button id="meetingCopyBtn" type="button" class="btn btn-primary">Xwendinê li ser xwendinê</button>
+        </div>
+        <div class="meeting-slider-wrap">
+          <div class="meeting-slider-head">
+            <strong id="meetingSelectedLabel">Selected: 14:00 UTC</strong>
+            <span class="chip-label">Green = 09:00 to 17:00 Work Hours</span>
+          </div>
+          <input id="meetingHourSlider" class="meeting-range" type="range" min="0" max="95" step="1" value="56" aria-label="Meeting UTC time slider">
+          <div class="meeting-scale-labels">
+            <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:45 UTC</span>
+          </div>
+        </div>
+        <div id="meetingCitiesList" class="meeting-cities-list"></div>
+      </div>
+
+      <div data-panel="dst" hidden>
+        <div class="panel-head-row">
+          <h2>Daylight Saving Time (DST) Status &amp; Next Clock Change</h2>
+          <span id="dstInspectStatusBadge" class="status-badge">Checking DST...</span>
+        </div>
+        <div class="input-row">
+          <select id="dstZoneSelect" class="select-input" aria-label="Select time zone for DST inspection"></select>
+          <button id="dstCheckBtn" type="button" class="btn btn-primary">Bêrojê DST</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Current Offset</span>
+            <span id="dstInspectOffset" class="metric-value">UTC+00:00</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Next Clock Change</span>
+            <span id="dstInspectNextDate" class="metric-value">Scanning...</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Countdown</span>
+            <span id="dstInspectCountdown" class="metric-value">0d 00h 00m 00s</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Shift Direction</span>
+            <span id="dstInspectDirection" class="metric-value">Checking...</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>IANA Zone</th>
+                <th>Abbr</th>
+                <th>Current Offset</th>
+                <th>DST Status</th>
+                <th>Next Transition</th>
+              </tr>
+            </thead>
+            <tbody id="dstMatrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div data-panel="unix" hidden>
+        <div class="panel-head-row">
+          <h2>Unix Epoch Timestamp &amp; Discord Dynamic Tag Generator</h2>
+          <button id="unixCopyNowBtn" type="button" class="btn btn-secondary btn-sm">Xwendin Epoch</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Live Unix Seconds</span>
+            <span id="unixLiveSeconds" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Live Unix Milliseconds</span>
+            <span id="unixLiveMillis" class="metric-value">0</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">UTC Output</span>
+            <span id="unixOutUtc" class="metric-value">Ready</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">ISO-8601 &amp; Relative</span>
+            <span id="unixOutIso" class="metric-value">Ready</span>
+            <span id="unixOutRelative" class="metric-sub">Now</span>
+          </div>
+        </div>
+        <div class="input-row">
+          <input id="unixInput" class="text-input" type="text" placeholder="Enter Unix timestamp (s or ms)" aria-label="Unix epoch timestamp">
+          <select id="unixUnitSelect" class="select-input" aria-label="Timestamp unit">
+            <option value="auto">Auto (s / ms)</option>
+            <option value="s">Seconds (10-digit)</option>
+            <option value="ms">Milliseconds (13-digit)</option>
+          </select>
+          <button id="unixConvertBtn" type="button" class="btn btn-primary">Xwendin Epoch</button>
+          <button id="unixUseNowBtn" type="button" class="btn btn-secondary">Bêrojekê û têkiliya xwendinê</button>
+        </div>
+        <div id="unixOutLocal" class="verdict-banner is-info" role="status">Local converted date and time...</div>
+        <div class="input-row">
+          <input id="unixDateInput" class="text-input" type="datetime-local" aria-label="Human date to Unix epoch">
+          <select id="unixDateZoneSelect" class="select-input" aria-label="Input date time zone">
+            <option value="local">My Local Time Zone</option>
+            <option value="utc">UTC</option>
+          </select>
+          <button id="unixDateToEpochBtn" type="button" class="btn btn-accent">Rojname û Epoch</button>
+        </div>
+        <div class="summary-strip">
+          <span class="chip-label">Epoch (s):</span>
+          <code id="unixOutEpochSec">0</code>
+          <span class="chip-label">Epoch (ms):</span>
+          <code id="unixOutEpochMs">0</code>
+        </div>
+        <div id="discordTagGrid" class="discord-grid"></div>
+      </div>
+
+      <div data-panel="military" hidden>
+        <div class="panel-head-row">
+          <h2>Military Time (24-Hour) &amp; 12-Hour AM/PM Converter</h2>
+        </div>
+        <div class="input-row">
+          <input id="milInput" class="text-input" type="text" value="1800" maxlength="5" placeholder="e.g. 1800 or 0630" aria-label="Military 24-hour time">
+          <button id="milTo12Btn" type="button" class="btn btn-primary">Bêrojekê 12h AM/PM</button>
+        </div>
+        <div class="chip-group">
+          <span class="chip-label">Common:</span>
+          <button type="button" class="sample-chip mil-chip" data-mil="0000">0000</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="0600">0600</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1200">1200</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1530">1530</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="1800">1800</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2145">2145</button>
+          <button type="button" class="sample-chip mil-chip" data-mil="2359">2359</button>
+        </div>
+        <div class="input-row">
+          <select id="stdHourSelect" class="select-input" aria-label="12-hour hour">
+            <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6" selected>6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option>
+          </select>
+          <input id="stdMinInput" class="text-input" type="number" min="0" max="59" value="00" aria-label="Minutes">
+          <select id="stdAmPmSelect" class="select-input" aria-label="AM or PM">
+            <option value="AM">AM</option>
+            <option value="PM" selected>PM</option>
+          </select>
+          <button id="stdToMilBtn" type="button" class="btn btn-accent">Bêrojekê 24h Militer</button>
+        </div>
+        <div class="diag-grid">
+          <div class="metric-tile is-primary">
+            <span class="metric-label">Military / 24h</span>
+            <span id="milResult24" class="metric-value">1800 (18:00)</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">12-Hour Standard</span>
+            <span id="milResult12" class="metric-value">6:00 PM</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Spoken Phrasing</span>
+            <span id="milSpoken" class="metric-value">Eighteen Hundred Hours</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">Zulu / NATO Note</span>
+            <span id="milZuluNote" class="metric-value">Zulu format: 1800Z</span>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-block:0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Military</th>
+                <th>24-Hour</th>
+                <th>12-Hour</th>
+                <th>Spoken Format</th>
+              </tr>
+            </thead>
+            <tbody id="mil24ChartBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="privacy-sla">100% di navê xwendinê de xwendinê tiştî, navê Intl APIs ti navê ECMAScript û bazîrê bazîrê tzdata: sifirê IPê di navê têkiliya, sifirê têkiliya xwendinê, sifirê popûps.</p>
+      <script>window.TZ_CONFIG = {"defaultMode": "myzone", "pageSlug": "/ku/", "lang": "ku"};</script>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement slot reserve">Sponsor / AdSense Kêlka Sipê (Bê Jimûn Zêmanê, Nûbun Pêkê)</div>
+
+    <section class="seo-sections">
+      <article class="content-card">
+        <p>Li ser çêkirina &#x27;ez ki time zone-im?&#x27; ya &#x27;ez li nav time zone-ê ye?&#x27;, hûn ji bo gridên navxweşê ya navxweş, listên pêşkeftî ya welatên, ya alîkarîyên ku hêj dikin navên pêşkeftî ya IANA ji hêla Asia/Calcutta ji alîye Asia/Kolkata didin, têyîn dibin. WhatIsMyTimeZone saetê asayişî ya browser-ê ji bo IntlDateTimeFormat di nav serê de têxîne, navên pêşkeftî ya zone-ên xweşdibîne, saniyên zîndekî ya ticking-ê di formatê 12-saetî ya 24-saetî de nîşan dide, offsetê xweşekî ya UTC-ê hesab dikin û şarê pêşînîninê ya transitionê ya Daylight Saving Time-ê hesab dikin, û alîkarîyê ya converterê ya navnetîkî, alîkarîyê ya UTC ji bo saetê navnetîkî, sliderê ya navxweşekî ya gotûbêjanên mobile-safe, builderê ya Unix û Discord timestamp, û converterê ya saetê askerî yek ji bo xweşekî ya Daylight Porcelain têdide.</p>
+      </article>
+
+      <article id="guide" class="content-card">
+        <h2>Rêznameya Bêzimanê Canûn, IANA IDs, UTC Offset û DST Rûlên</h2>
+        <div class="aeo-capsule">Zanîna tevî jêrî û zêde tevî jêrî li gundê consoleya xwendinê de li ser têne dîroka îro jî: îroya kanonîkî IANA (bûyî America/New_York, Europe/London, û Asia/Kolkata), ofsetê numêrî UTC (bûyî UTC-05:00 û UTC+05:30), û daxwînê DST (daylight saving time). Bi vê têne bi xwe girêdayî bike bê jî rojîna çavkanî bike li ser dîroka çavkanî û serveran.</div>
+
+        <h3>1. Zimanê Canonical IANA vs. UTC Offset vs. GMT Abbreviation</h3>
+        <p>Zanînkaran bi kurdanêkê de bi xebatêkê dehênêkê de û çavkanîkê de zêde bikevinin, bi xebatêkê dehênêkê de û çavkanîkê de zêde bikevinin. Bi xebatêkê dehênêkê de, IST bi Kurdî li gundê Indian Standard Time (UTC+05:30), Irish Standard Time (UTC+01:00) û Israel Standard Time (UTC+02:00) bikevinin, bi xebatêkê dehênêkê de, CST bi Kurdî li gundê North American Central Standard Time (UTC-06:00), China Standard Time (UTC+08:00) û Cuba Standard Time (UTC-05:00) bikevinin. Îdentîkê canonical IANA tzdb li gundê Area/Location format bi xebatêkê dehênêkê û çavkanîkê de zêde bikevinin.</p>
+
+        <h3>2. DST Rûlên, Statekê US bi Vîs û Dîrokên GLOBAL</h3>
+        <p>Bêjîna tevgera tevîkî (EST, CST, MST, PST) û di navbera tevgera xweşî (EDT, CDT, MDT, PDT) li ser di navbera mezinêkî û redaweya DST de bûn, bi xwe re li gorê xweşekê nînûn. Li ser Îlonkê, bi navê derbasî bi xwe re li ser di navbera di navê derbasî de bûn, bi xwe re li gorê xweşekê nînûn, Arizona (bêrojî Navajo) û Hawaii li ser tevgera xweşî di navbera mezinêkî de. Bêjin li ser Îlonkê û Îranbûrê, di navbera mezinêkî û redaweya DST de di navbera mezinêkî de û navbera mezinêkî de, ofsetên transatlantîk di navbera mezinêkî de di bêranbûnê de û çûkê de bi satîkê 1 satîkê bi 2 û 3 satîkê her çûkê û çûkê.</p>
+
+        <h3>3. Çavkan û Parêz û Zimanê Zimanê Windows 11, Mac, iPhone, Android û Nintendo Switch</h3>
+        <p>Ji bo laptop, telefon, konsol, ya aplikasyona calendara, gotarê saetê xwezendekî ve tê, têkiliyên xwezendekî zêde dibin ji bo: toggle-ya otomatik a saetê xwezendekî bi kar nabûn, lokasyona xwezendekî ya VPN, ya naverokê tzdata ji bo gotarên serkefta serhêlê. Gotarê browserê di nav xwe de dibin, gotarê saetê xwezendekî ya sistemê ve tê, hêj dikin ku têkiliya xwezendekî di nav settings-ê de ye, ya di masking-ê de, ya di nav preferences-ê ya hesaba calendara, ji bo Google Calendar ya Outlook.</p>
+
+        <div class="trust-bar">
+          <div>
+            <strong>Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a> &bull; WhatIsMyTimeZone</strong>
+            <div class="author-meta">
+              <span>Updated: December 10, 2026</span>
+              <span>&bull;</span>
+              <span>ECMAScript Intl API &amp; IANA tzdata</span>
+              <span>&bull;</span>
+              <span>72 Languages</span>
+            </div>
+          </div>
+          <a href="/tools/" class="btn btn-outline">Zimanê Tools</a>
+        </div>
+      </article>
+
+      <section class="content-card">
+        <h2>Bûnêkî Tîmîng Xweşekê li Gorûnêkê</h2>
+        <div class="cards-grid-2">
+          <div class="mini-card"><h3>Detektîkê Canonical IANA û Aliasê Li Dîtin</h3><p>Detektîkê zimanê IANA li li ser webê li serê li serê û li serê aliasê li dîtin, deka Asia/Calcutta û Europe/Kiev bi navêkanonê li ser navêkanonê li dîtin.</p></div>
+          <div class="mini-card"><h3>Hesankirina DSTê Qetî</h3><p>Skanê zimanê chonê li serê xwe li serê 365 rojê li serê û navêkanonê li serê dîrokê dîrokê û li serê countdownê li serê xwe dikin.</p></div>
+          <div class="mini-card"><h3>Zarokên Rojavê 24hê</h3><p>Bêjî 24-sa&#x27;atî xweşînê tiştî xweşînê bi rojavayê de û xweşînê bi rojavê de bi xweşînê nûbûnê û xweşînê bi xweşînê nûbûnê bi xweşînê nûbûnê.</p></div>
+          <div class="mini-card"><h3>Unix Epoch, Discord Tags û Milî 24h</h3><p>Kodên dinamik a Discord-ê bikin ku ji bo kopîyê taybetdidin, epochên Unix 10 hanê ya 13 hanê bigehivîstin, û demên 24 saetê (militerî) terçibikin.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Çawa Zimanê Demê ya Rojhilatê xwe bibinî û Demên ji Navbera Serokên Sînoranê bi 3 Qelemên Plan Bikin</h2>
+        <ol>
+          <li>Pêşên zêdekirinê ya saetê jî, Zonên Kanonî IANA, Offset-ê UTC, û Status-ê DST ji ser sîfa naverê bibinî, ya ji kerema Copy IANA ID, Copy ISO-8601, Copy UTC Offset, ya Copy Epoch bixwîne.</li>
+          <li>Bêjêrê Zonêkêrtina, UTCêkê Bêrojê, û Meeting Plannerê bi xwendin xwe re di navbera xwe re 14:00 UTC û navbera xwe re 09:00 û 17:00 bizîns û tiştan û tiştanek ji bo tiştanek û tiştanek.</li>
+          <li>Bêjî DST Check, Unix û Discord, ya herê 24h herî zû bike girêdayê, dîroka dinê, ya zêdekirina 24-geha herî zû bike girêdayê, tagî dinîk Discord, ya xwendin 24-geha herî zû bike girêdayê.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Devekaran, rojhelat û safarên li gund WhatIsMyTimeZone çavkanin</h2>
+        <ul>
+          <li>Pêşkeftên IANA-ya kanonî û pakiya xweş bidahat, ji bo stringên xweşekî nûveyî ve tê, û toggle-an 12h/24h, ISO-8601 û saniyên Epoch di nav serê de didaxin.</li>
+          <li>100% li ser xweşekî xwe ji bo Intl.DateTimeFormat-ên asûyî çalak dikin, bê logging-ê IP, bê paywall-ê Pro û bê têkiliya xweşekî li ser screen-ên mobile.</li>
+          <li>Hefdî kalkulatoreya kronolojîya interaktîv ji bo page-ên bookmarkekî ve tê, û lokalîzasyona têstkirî li ser 72 ziman, ji ku heta beş edition-ê RTL.</li>
+        </ul>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Pirsênên Pirsîkara</h2>
+        <details open>
+          <summary>Zonê demê xwe, offset-ê UTC û pêşkeftê IANA-ya kanonî ji bo xwe çi ye?</summary>
+          <p>Bîninê de tilekê mehmetî li ser zêdeyanekê de WhatIsMyTimeZone. Navneteweyî ti navbera navneteweyî ti navbera xwendinê ti xwe hat navbera kanonîkî IANA (bûtenê America/New_York, Europe/London, û Asia/Kolkata), ofsetekê numerekî UTC (bûtenê UTC-05:00 û UTC+05:30), navê pêvajî bike bike, û toketekê xwe li ser 1-klikî xweş bike bike.</p>
+        </details>
+        <details>
+          <summary>Ez GMT me û UTC, û ez dixwazim demê UTC (bê 14:00 UTC) ji bo demê xwe çêbim?</summary>
+          <p>UTC (Koyekî û dîrokî mezin) serê li ser serveran, avîjyon, û API‑kê pêk tê bi xwendin bike. GMT (Gorînî mezin) mezinê civakî mezin li ser UK bike li ser UTC+00:00 û li ser zî bûn li ser zîgêran de BST bike. Bi kur e ku timestampekê 14:00 UTC bike, bi xwendin UTC ofsetekê li ser xwe: dema xwe, 14:00 UTC 09:00 EST (UTC-05:00), 10:00 EDT (UTC-04:00), û 19:30 IST (UTC+05:30) bike, û bi tabekê UTC li ser xwe bi xwe dixwaz bike.</p>
+        </details>
+        <details>
+          <summary>Bê çawa zêmanê min EST/PST/ISTê li ser Daylight Time (EDT/PDT) dixwaz bû û çû gundek sê dayikê xwe bû?</summary>
+          <p>Zonê te demê standartê nîşan dide ji bo ku Demê Pêşkeftinê (Daylight Saving Time) nehatiye serkeftin bilî mehê zistanê, yê ji bo ku herweha bingehîn nabe, ji alîyê Arizona, Hawaii, Hindistan (IST), û Japonya. Ji bo pêşkeftina baharê, saetan ji 01:59 ta 03:00 digerin (yek saet xweşandinê ji bo roji 23 saetanê hilbijartin); ji bo paşbikeftina xustê, saetan ji 01:59 ta 01:00 digerin (yek saet zêdekirin ji bo roji 25 saetanê).</p>
+        </details>
+        <details>
+          <summary>Bûn û çêbîn zêmanê min li Windows 11, Mac, iPhone, Android û Nintendo Switch?</summary>
+          <p>Bê Windows 11, Settings &gt; Time &amp; language &gt; Date &amp; time û çêbê Set time zone automatically û çêbê pick your city manually. Bê macOS, System Settings &gt; General &gt; Date &amp; Time. Bê iPhone, Settings &gt; General &gt; Date &amp; Time û bê Android, Settings &gt; System &gt; Date &amp; time. Bê Nintendo Switch, System Settings &gt; System &gt; Date and Time, çêbê disable Synchronize Clock via Internet an jî pick your exact UTC city.</p>
+        </details>
+        <details>
+          <summary>Bûn planê derê bi zêmanekanê birojî bi xelkê tiştê nîn?</summary>
+          <p>Bêjî tabê Meetin Planerê li ser û re, herî herê tiştê tiştê dixwaz, rojê mezinê mezinê bi kurdanê de dixwaz û kêmîna 15-minîtirê dixwaz. Serokên xelkê biroka 09:00 û 17:00 bi her şehîrê dixwaz, û Copy Invite Times biçûrîna çavkanîna rûpelê bi serfiravê kalendarê.</p>
+        </details>
+        <details>
+          <summary>Bûn xwendin û çêbîn timestamp Unixê bi data xweş û tag Discord &lt;t:...&gt;?</summary>
+          <p>Bêjî tabê Unix û Discord li ser û re, çêbê Unix timestampê 10-digit bi sekûndan û 13-digit bi milisekûndan (ya roj û waqt dixwaz dixebin), û dixwaz UTC, waqtê li ser, ISO-8601 û çêkirina çareserî. Li serê çavkanîna, dixebin Copy Tag li ser her çêkirina Discord tag yekê de &lt;t:EPOCH:F&gt; li ser data û waqtê penîn û &lt;t:EPOCH:R&gt; li ser çêkirina çareserê li serên Discordê.</p>
+        </details>
+        <details>
+          <summary>Bûn çawa çêbînê 24‑zimanê (military time) li ser 12‑zimanê (AM/PM) çavê li girtin?</summary>
+          <p>Sekîl û 24ê zîmanê bi 0000 (12:00 AM minîdîna) û 2359 (11:59 PM) bi xwendin nûbûn û nûpelê AM û PM nîn. Sîrokên 01:00 û 11:59 bi xwendin nûpelê leading zero (bûnê 0630ê 6:30 AM) nîn. 1200 12:00 PM çiya xwe nîn. û bi 1:00 PMê 11:59 PMê di navê rojê û şopîkê de, sazê 12ê bi xwendinê (bûnê 6:00 PM bi 1800, di navê Eighteen Hundred Hours de).</p>
+        </details>
+        <details>
+          <summary>Bûn çawa zêmanekanê li ser Arizona, Utah û Indiana dibe DSTê li ser hevpeyî û li ser dîroka nîn?</summary>
+          <p>Li Amerîkayê, devên dikarin bi rawestinê li ser Demê Standartê Salana (Standard Time) bi DST re bibijîrin. Arizona (America/Phoenix) li ser Demê Standartê Moutain (UTC-07:00) re salê hatiye, ta ku bi PDT li havîn û bi MST li zistan re hevbikeve, jî ku Navajo Nation li şerî ya bêjeyê ya Arizona DST bibîne. Utah bi Demê Moutain re DST bibîne (UTC-07:00 zistan, UTC-06:00 havîn), jî Indiana li ser America/Indiana/Indianapolis (Eastern) û navenda şerî/navenda bashurê li ser Demê Central re bibijîrin.</p>
+        </details>
+      </article>
+
+      <aside class="safety-box">100% di navê xwendinê de xwendinê tiştî, navê Intl APIs ti navê ECMAScript û bazîrê bazîrê tzdata: sifirê IPê di navê têkiliya, sifirê têkiliya xwendinê, sifirê popûps.</aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p style="margin:0;">&copy; <span id="yearSpan">2026</span> <strong>WhatIsMyTimeZone</strong> &bull; Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener"><strong>Akshay Pimple</strong></a></p>
+        <p style="margin:4px 0 0;font-size:0.8rem;">Browser IANA Time Zone Detector, UTC Converter &amp; DST Diagnostics &bull; Zero Tracking &bull; Free Forever</p>
+      </div>
+      <nav class="footer-links" aria-label="Legal and company">
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/tz-engine.js" defer></script>
+  <script src="/assets/js/tz-modes.js" defer></script>
+</body>
+</html>
