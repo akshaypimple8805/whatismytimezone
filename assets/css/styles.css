@@ -454,6 +454,8 @@ html[data-theme="night"] .tz-clock-hero {
   margin-bottom: 11px;
 }
 .ctrl-box { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ctrl-box .select-input,
+.ctrl-box .text-input { flex: 0 0 auto; width: 100%; height: 40px; }
 .ctrl-box label {
   font-size: 0.74rem;
   font-weight: 700;
