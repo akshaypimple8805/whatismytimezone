@@ -81,5 +81,15 @@
   "btn_mil_12": "Na 12h AM/PM",
   "btn_12_mil": "Na 24h Military",
   "privacy_sla": "100% klientská přesnost časování přes nativní ECMAScript Intl API a browser tzdata: žádné sledování IP, žádné úložiště serveru, žádné popup okna.",
-  "ad_reserve": "Sponzor / AdSense Ready Slot (Pod časovým pásmem, Zero Layout Shift)"
+  "ad_reserve": "Sponzor / AdSense Ready Slot (Pod časovým pásmem, Zero Layout Shift)",
+  "h2_myzone": "Vaše živé časové pásmo, posun UTC a kanonické pásmo IANA",
+  "btn_toggle_12h": "Přepnout na 12hodinový formát AM/PM",
+  "h2_conv": "Globální převodník časových pásem a kalkulačka rozdílu hodin",
+  "lbl_date_time": "Datum a čas:",
+  "th_iana_zone": "Časové pásmo IANA",
+  "h2_utclocal": "Živé hodiny UTC a převodník UTC na místní čas",
+  "h2_meeting": "Plánovač překrytí časových pásem pro schůzky ve více městech",
+  "h2_dst": "Stav letního času (DST) a další změna hodin",
+  "h2_unix": "Unixový časový razítko a generátor dynamických tagů Discord",
+  "h2_military": "Vojenský čas (24hodinový) a převodník 12hodinového formátu AM/PM"
 }

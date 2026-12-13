@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM болгох",
   "btn_12_mil": "24h цэргийн болгох",
   "privacy_sla": "100% клиент тараас precise timing, native ECMAScript Intl APIs болон browser tzdata ашиглан: IP track hiideg bish, server storage bish, popup bish.",
-  "ad_reserve": "Нэвтрүүлэгч / AdSense тайлбарын байр (Цагийн хэлбэрийн доор, Layout Shift гүй)"
+  "ad_reserve": "Нэвтрүүлэгч / AdSense тайлбарын байр (Цагийн хэлбэрийн доор, Layout Shift гүй)",
+  "h2_myzone": "Та өөрийн цагийн дэлгэрэнгүй, UTC өмнөх/хойш хэмжээ болон IANA цагийн зон",
+  "btn_toggle_12h": "12-цагийн AM/PM руу шилжүүлэх",
+  "h2_conv": "Дэлгэрэнгүй цагийн зон конвертер болон цагийн ялгаа тоолол",
+  "lbl_date_time": "Огноо & Цаг:",
+  "th_iana_zone": "IANA цагийн зон",
+  "h2_utclocal": "Цагийн UTC болон UTC-оос хотын цаг руу конвертер",
+  "h2_meeting": "Олон хотын хэлэлцүүлгийн цагийн зон хайлтын төлөвлөлт",
+  "h2_dst": "Цаг солилтын төлөв болон дараагийн цаг солилтын хугацаа",
+  "h2_unix": "Unix Epoch Timestamp болон Discord динамик тэг үүсгэлт",
+  "h2_military": "Цэргийн цаг (24-цаг) болон 12-цагийн AM/PM конвертер"
 }

@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM-ks",
   "btn_12_mil": "24h mil.ks",
   "privacy_sla": "100% kliendi poolt kasutatav tarkaajaaegne täpsus ECMAScript Intl API-de ja brauseri tzdata kaudu: null IP jälgimine, null serveri salvestus, null üleminekute kuvamine.",
-  "ad_reserve": "Sponsor / AdSense Valmis Koht (Ajaõhise Konsoli alla, Nulli Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Valmis Koht (Ajaõhise Konsoli alla, Nulli Layout Shift)",
+  "h2_myzone": "Sinu elav ajavöönd, UTC-vahe ja kanoniline IANA-vöönd",
+  "btn_toggle_12h": "Vaheta 12-tunnisele AM/PM",
+  "h2_conv": "Globaalne ajavööndite konverter ja tunni erinevuse arvutaja",
+  "lbl_date_time": "Kuupäev ja kellaaeg:",
+  "th_iana_zone": "IANA ajavöönd",
+  "h2_utclocal": "Elav UTC-kell ja UTC kohaliku ajaga konverter",
+  "h2_meeting": "Mitmelinnalise kohtumise ajavööndite ületimise plaanija",
+  "h2_dst": "Kesviaja (DST) staatus ja järgmine kella muutus",
+  "h2_unix": "Unixi epohhaaegade märk ja Discord dunaamiline tägigeneraator",
+  "h2_military": "Militaariaeg (24-tunnine) ja 12-tunnine AM/PM konverter"
 }

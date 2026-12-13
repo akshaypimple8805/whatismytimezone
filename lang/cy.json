@@ -81,5 +81,15 @@
   "btn_mil_12": "I 12h AM/PM",
   "btn_12_mil": "I 24h Milwrol",
   "privacy_sla": "100% cyfartal precision timing o ran ECMAScript Intl APIs native a browser tzdata: nul IP tracking, nul server storage, nul popups.",
-  "ad_reserve": "Sponsor / AdSense Gwrthwyneb (I mewn amserlwyneb Console, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Gwrthwyneb (I mewn amserlwyneb Console, Zero Layout Shift)",
+  "h2_myzone": "Eich Ardal Amser Byw, Cyfresiad UTC a Chyfarwyddiad IANA Canolog",
+  "btn_toggle_12h": "Newid i 12h AM/PM",
+  "h2_conv": "Trosiwr Ardalau Amser Rhyngwladol a Chyfrifiannydd Gwahaniaeth Awr",
+  "lbl_date_time": "Dyddiad a Amser:",
+  "th_iana_zone": "Ardal Amser IANA",
+  "h2_utclocal": "Orllew UTC Byw a Throsiwr UTC i Amster Lleol",
+  "h2_meeting": "Cynllunydd Rhyngwedd Amser Cyfarfod Dinasoedd Lluosog",
+  "h2_dst": "Statws Amser Gwagored (DST) a'r Newid Orllew Nesaidd",
+  "h2_unix": "Amser Damcain Unix a Gennydd Tag Dynamig Discord",
+  "h2_military": "Amser Milwr (24 Awr) a Throsiwr 12 Awr AM/PM"
 }

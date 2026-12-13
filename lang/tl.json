@@ -81,5 +81,15 @@
   "btn_mil_12": "Patungo sa 12h AM/PM",
   "btn_12_mil": "Patungo sa 24h Military",
   "privacy_sla": "100% precision timing sa client-side gamit ang native ECMAScript Intl APIs at browser tzdata: walang IP tracking, walang server storage, walang popups.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Babae Time Zone Console, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Babae Time Zone Console, Zero Layout Shift)",
+  "h2_myzone": "Iyong Live na Oras na Zone, UTC Offset at Kanonikal na IANA Zone",
+  "btn_toggle_12h": "Palitan sa 12h AM/PM",
+  "h2_conv": "Global Time Zone Converter at Hour Difference Calculator",
+  "lbl_date_time": "Petsa at Oras:",
+  "h2_utclocal": "Live UTC Clock at UTC to Local Time Converter",
+  "h2_dst": "Daylight Saving Time (DST) Status at Susunod na Pagbabago ng Oras",
+  "h2_unix": "Unix Epoch Timestamp at Discord Dynamic Tag Generator",
+  "h2_military": "Military Time (24-Hour) at 12-Hour AM/PM Converter",
+  "th_iana_zone": "Ihan ng Oras ng IANA",
+  "h2_meeting": "Planner ng Overlap ng Oras ng Zonang Panig ng Multi-City Meeting"
 }

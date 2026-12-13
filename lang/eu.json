@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM-entzun",
   "btn_12_mil": "24h militarira",
   "privacy_sla": "100% klien-side precision timing via native ECMAScript Intl API-ak eta browser tzdata: zero IP tracking, zero server storage, zero popups.",
-  "ad_reserve": "Sponsor / AdSense Slot (Time Zone konzolaren behera, zero layout shift)"
+  "ad_reserve": "Sponsor / AdSense Slot (Time Zone konzolaren behera, zero layout shift)",
+  "h2_myzone": "Zure biziko ordu-eremua, UTC desbiderazioa eta kanonikoa IANA eremua",
+  "btn_toggle_12h": "12h AM/PM-ra aldatu",
+  "h2_conv": "Global Ordu-eremu Konbertzailea eta Ordu Diferentzia Kalkulatzailea",
+  "lbl_date_time": "Data eta ordua:",
+  "th_iana_zone": "IANA Ordu-eremua",
+  "h2_utclocal": "Biziko UTC Orloa eta UTC-ti Lokal Ordu Konbertzailea",
+  "h2_meeting": "Hir Multiboizko Topaketa Ordu-eremu Superposazio Plangailua",
+  "h2_dst": "Argazki Ordua (DST) Egoera eta Hurrengo Ordu Aldaketa",
+  "h2_unix": "Unix Epooko Marka eta Discord Dinamiko Etiketa Generatzailea",
+  "h2_military": "Militar Ordua (24-ordu) eta 12-ordu AM/PM Konbertzailea"
 }

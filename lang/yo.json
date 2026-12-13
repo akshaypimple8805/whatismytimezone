@@ -81,5 +81,15 @@
   "btn_mil_12": "Lè 12h AM/PM",
   "btn_12_mil": "Lè 24h Mọ́lẹ̀",
   "privacy_sla": "100% ìṣẹ́-ìṣẹ́pọ̀ ìbànújọ́ra pẹ̀lú Intl APIs nọ̀mọ̀ ECMAScript tó ìpinnu tàbọ̀rọ̀ àti tàbọ̀rọ̀ tàbọ̀rọ̀ àgbáyé: ìṣe ìpinnu, ìṣe àlàyé, ìṣe pop-up.",
-  "ad_reserve": "Àtọ́ Ìmọ̀ / AdSense Ready Slot (Below Time Zone Console, Zero Layout Shift)"
+  "ad_reserve": "Àtọ́ Ìmọ̀ / AdSense Ready Slot (Below Time Zone Console, Zero Layout Shift)",
+  "h2_myzone": "Ọna Ọjọ́ Àìmọ̀kàn Gbogbo Agbegbe, Ọfọfọ UTC & Ẹ̀ka IANA Tún Tún",
+  "btn_toggle_12h": "Sìwájú à 12h AM/PM",
+  "h2_conv": "Ọfọfọ Àìmọ̀kàn Gbogbo Agbegbe & Àkọ́sílẹ̀ Àkọ́kọ́",
+  "lbl_date_time": "Ọjọ́ & Àkọ́kọ́:",
+  "th_iana_zone": "Ẹ̀ka Àìmọ̀kàn IANA",
+  "h2_utclocal": "Ọlọ́run Àìmọ̀kàn UTC & Ọfọfọ Àìmọ̀kàn UTC ní Àìlẹ̀kùn",
+  "h2_meeting": "Àkọ́kọ́ Àìmọ̀kàn Àgbáyé Àjọṣepọ̀ Olúwọ́n Àìmọ̀kàn",
+  "h2_dst": "Ìtànjẹ́ Àìmọ̀kàn Àìmọ̀kàn (DST) & Àkọ́kọ́ Tún Tún Àkọ́kọ́",
+  "h2_unix": "Ọ̀rọ̀ Àìmọ̀kàn Unix & Ọ̀rọ̀ Àìmọ̀kàn Àìmọ̀kàn Discord",
+  "h2_military": "Àìmọ̀kàn Àìmọ̀kàn (24-Àkọ́kọ́) & Ọfọfọ Àìmọ̀kàn 12-Àkọ́kọ́ AM/PM"
 }

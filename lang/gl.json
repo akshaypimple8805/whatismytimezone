@@ -81,5 +81,15 @@
   "btn_mil_12": "A 12h AM/PM",
   "btn_12_mil": "A 24h Militar",
   "privacy_sla": "Precisión de 100% do lado do cliente via APIs nativas ECMAScript Intl e tzdata do navegador: cero rastreamento de IP, cero almacenamento no servidor, cero popups.",
-  "ad_reserve": "Sloto de Patrocinio / AdSense Pronto (Debaxo Consola de Zona Horaria, Zero Deslocamento de Layout)"
+  "ad_reserve": "Sloto de Patrocinio / AdSense Pronto (Debaxo Consola de Zona Horaria, Zero Deslocamento de Layout)",
+  "h2_myzone": "O teu fuso horario en directo, desface UTC e zona IANA canónica",
+  "btn_toggle_12h": "Cambiar a formato 12h AM/PM",
+  "h2_conv": "Conversor global de fusos horarios e calculador de diferenza de horas",
+  "lbl_date_time": "Data e hora:",
+  "th_iana_zone": "Zona IANA",
+  "h2_utclocal": "Reloxo UTC en directo e conversor de UTC a hora local",
+  "h2_meeting": "Planificador de solapamento de reunións entre múltiples cidades",
+  "h2_dst": "Estado do horario de verán (DST) e seguinte cambio de reloxo",
+  "h2_unix": "Marca temporal Unix e xerador de etiquetas dinámicas de Discord",
+  "h2_military": "Hora militar (24 horas) e conversor de formato 12 horas AM/PM"
 }

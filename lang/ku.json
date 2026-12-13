@@ -81,5 +81,15 @@
   "btn_mil_12": "Bêrojekê 12h AM/PM",
   "btn_12_mil": "Bêrojekê 24h Militer",
   "privacy_sla": "100% di navê xwendinê de xwendinê tiştî, navê Intl APIs ti navê ECMAScript û bazîrê bazîrê tzdata: sifirê IPê di navê têkiliya, sifirê têkiliya xwendinê, sifirê popûps.",
-  "ad_reserve": "Sponsor / AdSense Kêlka Sipê (Bê Jimûn Zêmanê, Nûbun Pêkê)"
+  "ad_reserve": "Sponsor / AdSense Kêlka Sipê (Bê Jimûn Zêmanê, Nûbun Pêkê)",
+  "h2_myzone": "Demjimera We ya Zindî, Cîhê UTC & Demjimera IANA ya Canonîkal",
+  "btn_toggle_12h": "Guherînin bo 12k AM/PM",
+  "h2_conv": "Guhertokerê Cîhanî ya Demjimêran & Hesabkerê Cûrbecûra Demjimêran",
+  "lbl_date_time": "Roj & Demjimêr:",
+  "th_iana_zone": "Demjimera IANA",
+  "h2_utclocal": "Klocka Zindî ya UTC & Guhertokerê UTC bo Demjimera Navendî",
+  "h2_meeting": "Planekirina Demjimera Civînê ya Coğrafî ya Gelek-Şaredar",
+  "h2_dst": "Mawqeya Demjimera Hevînê (DST) & Guherîna Pêşero ya Klockê",
+  "h2_unix": "Dema Unix Epoch & Afirînerê Etîketa Dînamik a Discord",
+  "h2_military": "Demjimera Leşkerî (24-Katek) & Guhertokerê 12-Katek AM/PM"
 }

@@ -81,5 +81,15 @@
   "btn_mil_12": "Kubaka 12h AM/PM",
   "btn_12_mil": "Kubaka 24h Military",
   "privacy_sla": "100% imiterere y'icyo y'ubwiyunge mu ntego y'Intl ECMAScript mu mwero wa browser neza na tzdata: ibyo zibiri zishyize kubwira, ibyo zibiri zishyize kubwira mu sero, ibyo zibiri zishyize kubona.",
-  "ad_reserve": "Ibikoresho rw'icyo mu kumenya / Icyo cy'AdSense (Kubwira mu kijoro k'umunani, Zero Layout Shift)"
+  "ad_reserve": "Ibikoresho rw'icyo mu kumenya / Icyo cy'AdSense (Kubwira mu kijoro k'umunani, Zero Layout Shift)",
+  "h2_myzone": "Icyaha ryawe rya kure, UTC Offset & Canonical IANA Zone",
+  "btn_toggle_12h": "Gusohoka ku 12h AM/PM",
+  "lbl_date_time": "Icyo & Hora:",
+  "h2_conv": "Guhindura Amasaha y'Igihugu & Gushushanya Ibice by'Amasaha",
+  "th_iana_zone": "Icyerekezo cy'Amasaha cy'IANA",
+  "h2_utclocal": "Gikoresho cy'Uburenganzira bw'UTC & Guhindura UTC ku Gihe cy'aho Uhari",
+  "h2_meeting": "Gushushanya Igihe cy'Icyumweru cy'Ibiji Bya Masi",
+  "h2_dst": "Ibitekerezo bya DST & Guhindura Gikurikira cy'Amasaha",
+  "h2_unix": "Icyerekezo cy'Unix Epoch & Ubuziranenge bw'Discord",
+  "h2_military": "Amasaha y'Umuhamagari (24-Amasaha) & Guhindura 12-Amasaha AM/PM"
 }

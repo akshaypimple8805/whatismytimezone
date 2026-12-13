@@ -81,5 +81,15 @@
   "btn_mil_12": "U 12h AM/PM",
   "btn_12_mil": "U 24h vojno",
   "privacy_sla": "100% klijent-sidrana precizna merenja vremena kroz native ECMAScript Intl API-je i browser tzdata: nula IP praćenja, nula server skladištenja, nula prozora.",
-  "ad_reserve": "Sponzorski / AdSense mesto (ispod konzole vremenske zone, bez pomeranja rasporeda)"
+  "ad_reserve": "Sponzorski / AdSense mesto (ispod konzole vremenske zone, bez pomeranja rasporeda)",
+  "h2_myzone": "Ваша актуелна временска зона, UTC pomeraj и каноничка IANA зона",
+  "btn_toggle_12h": "Пребаци на 12ч AM/PM",
+  "h2_conv": "Глобални конвертер временских зона и калкулатор разлике у сатима",
+  "lbl_date_time": "Датум и време:",
+  "th_iana_zone": "IANA временска зона",
+  "h2_utclocal": "Уживо UTC сат и конвертер UTC у локално време",
+  "h2_meeting": "Планирач преклапања временских зона за састанке у више градова",
+  "h2_dst": "Статус летњег рачунања времена (DST) и следећа промена сата",
+  "h2_unix": "Unix епох тајмстамп и генератор динамичких Discord ознака",
+  "h2_military": "Војно време (24-часовно) и конвертер 12-часовног AM/PM"
 }

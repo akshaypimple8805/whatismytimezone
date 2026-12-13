@@ -81,5 +81,15 @@
   "btn_mil_12": "A 12h AM/PM",
   "btn_12_mil": "A 24h Militar",
   "privacy_sla": "Precisió del 100% del costat del client mitjançant APIs natives ECMAScript Intl i tzdata del navegador: cap rastreig IP, cap emmagatzematge de servidors, cap finestra emergente.",
-  "ad_reserve": "Slot de patrocinador / AdSense preparat (abans del consola de zona horària, desplaçament zero de disposició)"
+  "ad_reserve": "Slot de patrocinador / AdSense preparat (abans del consola de zona horària, desplaçament zero de disposició)",
+  "h2_myzone": "La teva zona horària en directe, desplaçament UTC i zona IANA canònica",
+  "btn_toggle_12h": "Canvia a format 12 h AM/PM",
+  "h2_conv": "Convertidor global de zones horàries i calculador de diferència horària",
+  "lbl_date_time": "Data i hora:",
+  "th_iana_zone": "Zona horària IANA",
+  "h2_utclocal": "Reloj UTC en directe i convertidor UTC a hora local",
+  "h2_meeting": "Planificador de solapament de zones horàries per a reunions de múltiples ciutats",
+  "h2_dst": "Estat de l'hora d'estiu (DST) i proper canvi d'hora",
+  "h2_unix": "Marca de temps Unix Epoch i generador d'etiquetes dinàmiques de Discord",
+  "h2_military": "Hora militar (24 h) i convertidor de format 12 h AM/PM"
 }

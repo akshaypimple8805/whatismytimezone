@@ -81,5 +81,15 @@
   "btn_mil_12": "Nwere 12h AM/PM",
   "btn_12_mil": "Nwere 24h Military",
   "privacy_sla": "Ọrụ ụtụtụ 100% nke client-side dịka ọrụ nchekwa ọrụ n'ime ECMAScript Intl APIs na browser tzdata: ọrụ IP tracking ọhụrụ, ọrụ server storage ọhụrụ, ọrụ popups ọhụrụ.",
-  "ad_reserve": "Ọrụ Sponsor / AdSense (N'ebe ọ bụlụ Console Ọrụ Ụlọ Ụtụtụ, Ọrụ Ụzọ Ụzọ Na-achọ Ihe Ụzọ Na-akpọ"
+  "ad_reserve": "Ọrụ Sponsor / AdSense (N'ebe ọ bụlụ Console Ọrụ Ụlọ Ụtụtụ, Ọrụ Ụzọ Ụzọ Na-achọ Ihe Ụzọ Na-akpọ",
+  "h2_myzone": "Ọkara Ọra Bụ Nke A, Nkepụta UTC & IANA Zone Kanonịkọlụ",
+  "btn_toggle_12h": "Mechaghara 12h AM/PM",
+  "h2_conv": "Nkepụta Ọkara Ọra Ndị Oke & Nkepụta Nkepụta Ọra",
+  "lbl_date_time": "Ụbọchị & Ọra:",
+  "th_iana_zone": "IANA Ọkara Ọra",
+  "h2_utclocal": "Ọkara Ọra UTC Bụ Nke A & Nkepụta UTC nke Ọra Nke A",
+  "h2_meeting": "Nkepụta Ọkara Ọra Ndị Obodo Nke Ọra Nke Ọhụrụ",
+  "h2_dst": "Ọkara Ọra (DST) Nke Nchekwa & Nkepụta Ọkara Ọra Nke Ọzọ",
+  "h2_unix": "Nkepụta Unix Epoch & Discord Dynamic Tag Generator",
+  "h2_military": "Ọkara Ọra Military (24-Ọra) & Nkepụta 12-Ọra AM/PM"
 }

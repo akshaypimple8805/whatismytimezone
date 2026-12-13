@@ -81,5 +81,15 @@
   "btn_mil_12": "Chuyển sang 12h AM/PM",
   "btn_12_mil": "Chuyển sang 24h quân sự",
   "privacy_sla": "Chính xác 100% qua ECMAScript Intl APIs và dữ liệu múi giờ trình duyệt: không theo dõi IP, không lưu trữ server, không popup.",
-  "ad_reserve": "Khung quảng cáo sẵn sàng (Dưới bảng điều khiển múi giờ, Không có dịch chuyển bố cục)"
+  "ad_reserve": "Khung quảng cáo sẵn sàng (Dưới bảng điều khiển múi giờ, Không có dịch chuyển bố cục)",
+  "h2_myzone": "Múi giờ trực tiếp của bạn, độ lệch UTC và múi giờ IANA chuẩn",
+  "btn_toggle_12h": "Chuyển sang định dạng 12 giờ AM/PM",
+  "h2_conv": "Bộ chuyển đổi múi giờ toàn cầu và máy tính khoảng cách giờ",
+  "lbl_date_time": "Ngày & giờ:",
+  "th_iana_zone": "Múi giờ IANA",
+  "h2_utclocal": "Đồng hồ UTC trực tiếp & bộ chuyển đổi UTC sang giờ địa phương",
+  "h2_meeting": "Lên kế hoạch thời gian chồng chéo cuộc họb nhiều thành phố",
+  "h2_dst": "Trạng thái giờ mùa hè (DST) & lần thay đổi đồng hồ tiếp theo",
+  "h2_unix": "Dấu thời gian Unix Epoch & bộ tạo thẻ động Discord",
+  "h2_military": "Giờ quân sự (24 giờ) & bộ chuyển đổi 12 giờ AM/PM"
 }

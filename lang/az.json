@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM-ə çevir",
   "btn_12_mil": "24h askeri saatə çevir",
   "privacy_sla": "100% istənsistəklikli təqdim etkinlik native ECMAScript Intl API-lər və browser tzdata vasitəsilə: sıfır IP izləmə, sıfır server depo, sıfır pop-up.",
-  "ad_reserve": "Sponsor / AdSense Hazır Slot (Zaman Dilim Konsolunun Altı, Sıfır Layout Kayması)"
+  "ad_reserve": "Sponsor / AdSense Hazır Slot (Zaman Dilim Konsolunun Altı, Sıfır Layout Kayması)",
+  "h2_myzone": "Sizin Canlı Vaxt Zonanız, UTC Ofseti və Kanonik IANA Zonası",
+  "btn_toggle_12h": "12 saatlıq AM/PM-ə keçin",
+  "h2_conv": "Qlobal Vaxt Zonası Konverteri və Saat Fərqi Kalkulyatoru",
+  "lbl_date_time": "Tarix və Vaxt:",
+  "th_iana_zone": "IANA Vaxt Zonası",
+  "h2_utclocal": "Canlı UTC Saatı və UTC-dan Yerli Vaxta Konverter",
+  "h2_meeting": "Çoxşəhərli Toplantı Vaxt Zonası Üst-üstə Düşmə Planlaşdırıcısı",
+  "h2_dst": "Gün Işığından Yararlanma Vaxti (DST) Statusu və Növbəti Saat Dəyişikliyi",
+  "h2_unix": "Unix Epok Zaman Damgası və Discord Dinamik Teq Qeneratörü",
+  "h2_military": "Hərbi Vaxt (24-saatlıq) və 12-saatlıq AM/PM Konverteri"
 }

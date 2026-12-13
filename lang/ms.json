@@ -81,5 +81,15 @@
   "btn_mil_12": "Ke 12h AM/PM",
   "btn_12_mil": "Ke 24h Military",
   "privacy_sla": "100% presisi masa sisi pelanggan melalui API Intl native ECMAScript dan tzdata peramban: tanpa jejak IP, tanpa penyimpanan perisian, tanpa pop-up.",
-  "ad_reserve": "Slot Sponsor / AdSense Siap (Di Bawah Konsol Peratus Masa, Nol Geseran Layout)"
+  "ad_reserve": "Slot Sponsor / AdSense Siap (Di Bawah Konsol Peratus Masa, Nol Geseran Layout)",
+  "h2_myzone": "Zona Masa Anda Secara Langsung, Penambalan UTC & Zona IANA Kanonik",
+  "btn_toggle_12h": "Tukar kepada 12 jam AM/PM",
+  "h2_conv": "Penyemak Zona Masa Global & Kalkulator Perbejaran Jam",
+  "lbl_date_time": "Tarikh & Masa:",
+  "th_iana_zone": "Zona Masa IANA",
+  "h2_utclocal": "Jam UTC Langsung & Penukar UTC kepada Masa Tempatan",
+  "h2_meeting": "Perancang Perlapisan Zona Masa Mesra Mesra Bandar-bandar",
+  "h2_dst": "Status Waktu Simpanan Cahaya (DST) & Pertukaran Jam Seterusnya",
+  "h2_unix": "Cap Masa Epoch Unix & Pencipta Tag Dinamik Discord",
+  "h2_military": "Masa Tentera (24-Jam) & Penukar 12-Jam AM/PM"
 }

@@ -81,5 +81,15 @@
   "btn_mil_12": "To 12h AM/PM",
   "btn_12_mil": "To 24h Military",
   "privacy_sla": "100% precision ka timiinta side-ka ah oo ka mid ah Intl API-ka native oo ECMAScript iyo tzdata ka mid ah oo ka mid ah browser-ka: sharka IP-ka oo bilaashada server-ka oo mid ah popups-ka bilaashada.",
-  "ad_reserve": "Sponsor / AdSense Siyaasadeed (Soo Maanta Waaqtiisuu Kala Duwan, Kala Guriyaasha Oo Kala Qaaday)"
+  "ad_reserve": "Sponsor / AdSense Siyaasadeed (Soo Maanta Waaqtiisuu Kala Duwan, Kala Guriyaasha Oo Kala Qaaday)",
+  "h2_myzone": "Waqti Horeysanaga, UTC Offset iyo IANA Zone Kanan",
+  "btn_toggle_12h": "Badali 12h AM/PM",
+  "h2_conv": "Badeliinta Waqtiga Dunida & Kalkulatoorka Farqiga Saacadood",
+  "lbl_date_time": "Taariikhda & Waqtiga:",
+  "th_iana_zone": "IANA Waqtiga Zoon",
+  "h2_utclocal": "Saacadda UTC Dhaqaaq ah & Badeliinta UTC ila Waqtiga Maalmaha",
+  "h2_meeting": "Qorsheeyaha Waqtiga Kulanka Magaalada Badan",
+  "h2_dst": "Xaaladda Waqtiga Bixinta (DST) & Beddelka Saacadda Soo Socda",
+  "h2_unix": "Timestamp-ka Unix Epoch & Abuuraha Tag-ka Discord",
+  "h2_military": "Waqtiga Ciidanka (24-Saa) & Badeliinta 12-Saa AM/PM"
 }

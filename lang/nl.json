@@ -81,5 +81,15 @@
   "btn_mil_12": "Naar 12h AM/PM",
   "btn_12_mil": "Naar 24h Military",
   "privacy_sla": "100% client-side precisietijd via native ECMAScript Intl APIs en browser tzdata: geen IP-tracking, geen serveropslag, geen popups.",
-  "ad_reserve": "Sponsor / AdSense Klaar Slot (Onder Tijdzone Console, Nul Layout Verschuiving)"
+  "ad_reserve": "Sponsor / AdSense Klaar Slot (Onder Tijdzone Console, Nul Layout Verschuiving)",
+  "h2_myzone": "Uw live tijdzone, UTC-offset en canonische IANA-zone",
+  "btn_toggle_12h": "Schakel over naar 12-uurs AM/PM",
+  "h2_conv": "Wereldwijde tijdzoneconverter en uurverschilcalculator",
+  "lbl_date_time": "Datum & Tijd:",
+  "th_iana_zone": "IANA-tijdzone",
+  "h2_utclocal": "Live UTC-klok en UTC naar lokale tijdconverter",
+  "h2_meeting": "Planner voor overlapping van vergaderingstijdzones in meerdere steden",
+  "h2_dst": "Zomertijd (DST)-status en volgende klokwijziging",
+  "h2_unix": "Unix-epoche-tijdstempel en Discord-dynamische taggenerator",
+  "h2_military": "Militaire tijd (24-uurs) en 12-uurs AM/PM-converter"
 }

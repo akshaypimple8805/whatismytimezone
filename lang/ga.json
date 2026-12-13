@@ -81,5 +81,15 @@
   "btn_mil_12": "I 12h AM/PM",
   "btn_12_mil": "I 24h Militaire",
   "privacy_sla": "100% comhoibriú i dteideal clien-side trí Intl APIs nóiriúcháin agus tír amháin ECMAScript: tuarascáil íoc nó IP, tuarascáil scoile, tuarascáil popups.",
-  "ad_reserve": "Spaidseálaí / Spás AdSense Reatha (Íos an Chonsóil Aimseora Ama, Athrú Meán Líne gan Éileamh)"
+  "ad_reserve": "Spaidseálaí / Spás AdSense Reatha (Íos an Chonsóil Aimseora Ama, Athrú Meán Líne gan Éileamh)",
+  "h2_myzone": "Do Chóras Amháin Beo, Luachanna UTS & Zón IANA Canonach",
+  "btn_toggle_12h": "Athraigh go 12u RN/IN",
+  "h2_conv": "Conraitheoir Chóras Amháin Domhanda & Recknóir Difríochta Uaire",
+  "lbl_date_time": "Dáta & Am:",
+  "th_iana_zone": "Zón Amháin IANA",
+  "h2_utclocal": "Clog UTS Beo & Conraitheoir UTS go hAm Áitiúil",
+  "h2_meeting": "Pleanálaí Idirghabhála Córas Amháin Comhdhála Il-Chathrach",
+  "h2_dst": "Stádas Am Caite Seomra (ACS) & Athrú Clog Ar Aghaidh",
+  "h2_unix": "Stampa Amach Unix & Ginearálaí Tag Dinimeach Discord",
+  "h2_military": "Am Míleata (24-Uair) & Conraitheoir 12-Uair RN/IN"
 }

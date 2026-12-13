@@ -81,5 +81,15 @@
   "btn_mil_12": "Kwenye 12h AM/PM",
   "btn_12_mil": "Kwenye 24h Military",
   "privacy_sla": "Uhifadhi 100% wa ujuzi wa kawaida kwa API za Intl za ECMAScript na data za tz za kidokezo: hatua ya kutoa IP, hatua ya kutoa data ya serikali, hatua ya popups.",
-  "ad_reserve": "Sponsor / AdSense Cha Kiasi (Kwenye Kichwa cha Mwaka wa Kijamii, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Cha Kiasi (Kwenye Kichwa cha Mwaka wa Kijamii, Zero Layout Shift)",
+  "h2_myzone": "Mwelekeo wa Wakati wa Sasa, Tofauti ya UTC na Mkoa wa IANA",
+  "btn_toggle_12h": "Badilisha kuwa 12h AM/PM",
+  "h2_conv": "Mbadala wa Mwelekeo wa Wakati wa Dunia & Hesabu ya Tofauti ya Saa",
+  "lbl_date_time": "Tarehe & Wakati:",
+  "th_iana_zone": "Mwelekeo wa Wakati wa IANA",
+  "h2_utclocal": "Saa ya UTC wa Sasa & Mbadala wa UTC kuwa Mstari wa Wakati",
+  "h2_meeting": "Mpangaji wa Mwelekeo wa Wakati wa Kuungana wa Miji Mengine",
+  "h2_dst": "Hali ya Wakati wa Mwaka Mzito (DST) & Mabadiliko Ya Kuendeleza Saa Baadaye",
+  "h2_unix": "Mstari wa Epoch ya Unix & Mjenzi wa Tag ya Dinamiki ya Discord",
+  "h2_military": "Wakati wa Jeshi (24-Saa) & Mbadala wa 12-Saa AM/PM"
 }

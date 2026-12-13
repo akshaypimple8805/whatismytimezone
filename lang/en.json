@@ -81,5 +81,15 @@
   "btn_mil_12": "To 12h AM/PM",
   "btn_12_mil": "To 24h Military",
   "privacy_sla": "100% client-side precision timing via native ECMAScript Intl APIs and browser tzdata: zero IP tracking, zero server storage, zero popups.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Below Time Zone Console, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Below Time Zone Console, Zero Layout Shift)",
+  "h2_myzone": "Your Live Time Zone, UTC Offset & Canonical IANA Zone",
+  "btn_toggle_12h": "Switch to 12h AM/PM",
+  "h2_conv": "Global Time Zone Converter & Hour Difference Calculator",
+  "lbl_date_time": "Date & Time:",
+  "th_iana_zone": "IANA Time Zone",
+  "h2_utclocal": "Live UTC Clock & UTC to Local Time Converter",
+  "h2_meeting": "Multi-City Meeting Time Zone Overlap Planner",
+  "h2_dst": "Daylight Saving Time (DST) Status & Next Clock Change",
+  "h2_unix": "Unix Epoch Timestamp & Discord Dynamic Tag Generator",
+  "h2_military": "Military Time (24-Hour) & 12-Hour AM/PM Converter"
 }

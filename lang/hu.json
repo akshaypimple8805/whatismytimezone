@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM formátumba",
   "btn_12_mil": "24h katonai formátumba",
   "privacy_sla": "100% kliensoldal pontos időmérés natív ECMAScript Intl API-k és böngésző tzadatáson keresztül: nulla IP nyomkövetés, nulla szerver tárolás, nulla pop-up ablak.",
-  "ad_reserve": "Sponsor / AdSense Készenlétű Felsőbb Időzóna Konzol (Nulla Elmozdulás)"
+  "ad_reserve": "Sponsor / AdSense Készenlétű Felsőbb Időzóna Konzol (Nulla Elmozdulás)",
+  "h2_myzone": "Élő időzónád, UTC eltérés és kanonikus IANA zóna",
+  "btn_toggle_12h": "Átkapcsolás 12 órás AM/PM formátumra",
+  "h2_conv": "Globális időzóna átalakító és óra különbség számító",
+  "lbl_date_time": "Dátum és idő:",
+  "th_iana_zone": "IANA időzóna",
+  "h2_utclocal": "Élő UTC óra és UTC-helyi idő átalakító",
+  "h2_meeting": "Többvárosi találkozó időzóna átfedés tervező",
+  "h2_dst": "Nyári időszámítás (DST) állapot és következő óraváltás",
+  "h2_unix": "Unix időbélyeg és Discord dinamikus címke generátor",
+  "h2_military": "Katonai idő (24 órás) és 12 órás AM/PM átalakító"
 }

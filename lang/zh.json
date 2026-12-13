@@ -81,5 +81,15 @@
   "btn_mil_12": "转换为 12h AM/PM",
   "btn_12_mil": "转换为 24h 军用时间",
   "privacy_sla": "100% 客户端原生 ECMAScript Intl API 和浏览器 tzdata 的精确计时：零 IP 追踪，零服务器存储，零弹窗。",
-  "ad_reserve": "赞助商/AdSense 就绪位置（时区控制台下方，零布局偏移）"
+  "ad_reserve": "赞助商/AdSense 就绪位置（时区控制台下方，零布局偏移）",
+  "h2_myzone": "您的实时时区、UTC 偏移量与规范 IANA 时区",
+  "btn_toggle_12h": "切换为 12 小时制 AM/PM",
+  "h2_conv": "全球时区转换器与时差计算器",
+  "lbl_date_time": "日期与时间：",
+  "th_iana_zone": "IANA 时区",
+  "h2_utclocal": "实时 UTC 时钟与 UTC 转本地时间转换器",
+  "h2_meeting": "多城市会议时区重叠规划器",
+  "h2_dst": "夏令时 (DST) 状态与下一次调钟时间",
+  "h2_unix": "Unix 时间戳与 Discord 动态标签生成器",
+  "h2_military": "军用时间 (24 小时制) 与 12 小时制 AM/PM 转换器"
 }

@@ -81,5 +81,15 @@
   "btn_mil_12": "12 soatlik AM/PM ga aylantirish",
   "btn_12_mil": "24 soatlik askariy vaqtga aylantirish",
   "privacy_sla": "100% istemchi tomonlik to'g'ri vaqtlamo'g'ri nazorat ECMAScript Intl API-lari va brauzer tzdata yordamida: nol IP ko'rib chiqish, nol server saqlanishi, nol pop-uplar.",
-  "ad_reserve": "Sponsor / AdSense Tayanchli Slot (Pastki Vaqt Zonasi Konsoliga, Nol Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Tayanchli Slot (Pastki Vaqt Zonasi Konsoliga, Nol Layout Shift)",
+  "h2_myzone": "Sizning faqatgi vaqt zonangiz, UTC ofseti va kanonik IANA zona",
+  "btn_toggle_12h": "12 soatlik AM/PM ga o‘tish",
+  "h2_conv": "Global vaqt zonalar konvertori va soat farqi hisoblash",
+  "lbl_date_time": "Sana va vaqt:",
+  "th_iana_zone": "IANA vaqt zonasi",
+  "h2_utclocal": "Faqatgi UTC soat va UTC dan yerli vaqtga konverter",
+  "h2_meeting": "Ko‘p shaharli uchrashuv vaqt zonasi ustunlik rejasi",
+  "h2_dst": "Quyosh saqlash vaqti (DST) holati va keyingi soat o‘zgarishi",
+  "h2_unix": "Unix Epokh sanasi va Discord dinamik tegi generatori",
+  "h2_military": "Askeriy vaqt (24-soatlik) va 12-soatlik AM/PM konverteri"
 }

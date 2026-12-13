@@ -81,5 +81,15 @@
   "btn_mil_12": "Pēc 12h AM/PM",
   "btn_12_mil": "Pēc 24h Military",
   "privacy_sla": "100% klienta puses precīzā laika izmēra izmantošana ar nativiem ECMAScript Intl API un browsera tzdata: nulle IP izsekošanā, nulle servera saglabāšanā, nulle popups.",
-  "ad_reserve": "Sponsor / AdSense Gatavo Slots (Lejā Kronometru Konzolā, Nulles Layout Pārslīdzinājums)"
+  "ad_reserve": "Sponsor / AdSense Gatavo Slots (Lejā Kronometru Konzolā, Nulles Layout Pārslīdzinājums)",
+  "h2_myzone": "Jūsu pašreizējā laika zona, UTC posms un kanoniskā IANA zona",
+  "btn_toggle_12h": "Pārslēgt uz 12 stundu AM/PM formātu",
+  "h2_conv": "Globālā laika zonas konvertētājs un stundu starpības kalkulators",
+  "lbl_date_time": "Datums un laiks:",
+  "th_iana_zone": "IANA laika zona",
+  "h2_utclocal": "Tiešais UTC pulkstenis un UTC uz vietējo laiku konvertētājs",
+  "h2_meeting": "Daļšpilsētu sapulču laika zonas pārklājuma plānotājs",
+  "h2_dst": "Dienas gaismas laika (DST) statuss un nākamais pulkstena maiņa",
+  "h2_unix": "Unix epokas laika zīmogs un Discord dinamiskā taga ģenerētājs",
+  "h2_military": "Militārais laiks (24 stundu) un 12 stundu AM/PM konvertētājs"
 }

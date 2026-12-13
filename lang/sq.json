@@ -81,5 +81,15 @@
   "btn_mil_12": "Në 12h AM/PM",
   "btn_12_mil": "Në 24h Military",
   "privacy_sla": "100% presicion timing klient-side përmes API-n native ECMAScript Intl dhe tzdata e browser: zero tracking IP, zero ruajtje server, zero popups.",
-  "ad_reserve": "Sllot i gatshëm për Sponsor / AdSense (nën Konsolin e Fusës Orarie, pa Ndryshim të Strukturas)"
+  "ad_reserve": "Sllot i gatshëm për Sponsor / AdSense (nën Konsolin e Fusës Orarie, pa Ndryshim të Strukturas)",
+  "h2_myzone": "Fusha orare e jetes, UTC Offset dhe Zona IANA Kanonike",
+  "btn_toggle_12h": "Ndërro në 12h AM/PM",
+  "h2_conv": "Kalkulues i Konvertimit Global Orar dhe i Diferencës së Orës",
+  "lbl_date_time": "Data & Ora:",
+  "th_iana_zone": "Zona Orare IANA",
+  "h2_utclocal": "Ora e Jetë UTC dhe Konvertues UTC në Ora Vendore",
+  "h2_meeting": "Planifikues i Përpunimit të Orës së Kundërvetitjeve në Qytete të Shkalla",
+  "h2_dst": "Statusi i Orave të Verës (DST) & Ndryshimi i Radhës i Ores",
+  "h2_unix": "Unix Epoch Timestamp & Gjenerues i Tagut Dinamik i Discord",
+  "h2_military": "Ora Militare (24-Ore) dhe Konvertues 12-Ore AM/PM"
 }

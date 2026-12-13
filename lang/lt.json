@@ -81,5 +81,15 @@
   "btn_mil_12": "Iki 12h AM/PM",
   "btn_12_mil": "Iki 24h mil.",
   "privacy_sla": "100% kliento pusėje tikslus laikų matinimas naudojant natyvios ECMAScript Intl API ir naršyklės tzdata: nulio IP sekmavimo, nulio saugojimo ir nulio pop-up.",
-  "ad_reserve": "Sponsor / AdSense Gaminis Vietovės Konsolės Apačioje (Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Gaminis Vietovės Konsolės Apačioje (Zero Layout Shift)",
+  "h2_myzone": "Jūsų gyvuoju laiko juosta, UTC skirtumas ir kanoninė IANA zona",
+  "btn_toggle_12h": "Perjungti į 12 valandų AM/PM formatą",
+  "h2_conv": "Globalus laiko juostų konverteris ir valandų skirtumo skaičiuoklė",
+  "lbl_date_time": "Data ir laikas:",
+  "th_iana_zone": "IANA laiko zona",
+  "h2_utclocal": "Gyvas UTC laikrodis ir UTC į vietinį laiką konverteris",
+  "h2_meeting": "Daugmiestų susitikimo laiko juostų persidengimo planuotojas",
+  "h2_dst": "Dienos šviesos laiko (DST) būsena ir kitas laikrodžio keitimas",
+  "h2_unix": "Unix epochos laiko žymė ir Discord dinaminis žymės generuotojas",
+  "h2_military": "Karinis laikas (24-valandinis) ir 12-valandų AM/PM konverteris"
 }

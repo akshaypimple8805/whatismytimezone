@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM-muotoon",
   "btn_12_mil": "24h Militaarimuotoon",
   "privacy_sla": "100% asiakepuolinen tarkka aikapalvelu natiivien ECMAScript Intl API:jen ja selaimen tzdata-avulla: ei IP-seurantaa, ei palvelintallennusta, ei popupia.",
-  "ad_reserve": "Sponsori / AdSense-valmis paikka (Aikavyöhykkeen konsolin alla, nollan layout-vaihtelu)"
+  "ad_reserve": "Sponsori / AdSense-valmis paikka (Aikavyöhykkeen konsolin alla, nollan layout-vaihtelu)",
+  "h2_myzone": "Oma aikavyöhykkeesi, UTC-ero ja virallinen IANA-vyöhyke",
+  "btn_toggle_12h": "Vaihda 12 tunnin AM/PM-muotoon",
+  "h2_conv": "Globaali aikavyöhykemuunnin ja tunnin erotuksen laskuri",
+  "lbl_date_time": "Päivämäärä ja aika:",
+  "th_iana_zone": "IANA-aikavyöhyke",
+  "h2_utclocal": "Live UTC-kello ja UTC:n paikalliseksi ajaksi muunnin",
+  "h2_meeting": "Monikaupunkikokouksen aikavyöhykepäällekkäisyyksien suunnittelija",
+  "h2_dst": "Kesäajan (DST) tila ja seuraava kellon siirto",
+  "h2_unix": "Unix-aikaleima ja Discordin dynaaminen tunnistegeneraattori",
+  "h2_military": "Sotilasaika (24-tunnin) ja 12-tunnin AM/PM-muunnin"
 }

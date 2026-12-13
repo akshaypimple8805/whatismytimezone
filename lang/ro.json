@@ -81,5 +81,15 @@
   "btn_mil_12": "La 12h AM/PM",
   "btn_12_mil": "La 24h Militare",
   "privacy_sla": "100% precizie pe client, folosind API-uri ECMAScript Intl nativi și datele de fus orar din browser: zero urmărire IP, zero stocare pe server, zero pop-up.",
-  "ad_reserve": "Slot de rețetă Sponsor / AdSense Gata (Sub Consolea de zonă orară, Zero Layout Shift)"
+  "ad_reserve": "Slot de rețetă Sponsor / AdSense Gata (Sub Consolea de zonă orară, Zero Layout Shift)",
+  "h2_myzone": "Fusul orar live, deplasarea UTC si zona canonica IANA",
+  "btn_toggle_12h": "Trece la format 12h AM/PM",
+  "h2_conv": "Convertor global de fuse orare si calculator de diferenta orara",
+  "lbl_date_time": "Data si ora:",
+  "th_iana_zone": "Zona orara IANA",
+  "h2_utclocal": "Ceas live UTC si convertor UTC in ora locala",
+  "h2_meeting": "Planificator de suprapunere orara pentru intalniri in mai multe orase",
+  "h2_dst": "Stare ora de vara (DST) si urmatoarea schimbare de ceas",
+  "h2_unix": "Timestamp Unix Epoch si generator de tag-uri dinamice Discord",
+  "h2_military": "Ora militarii (24 de ore) si convertor 12 ore AM/PM"
 }

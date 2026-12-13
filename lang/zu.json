@@ -81,5 +81,15 @@
   "btn_mil_12": "Kwe 12h AM/PM",
   "btn_12_mil": "Kwe 24h Military",
   "privacy_sla": "100% ukuqondisa ekhusele kwe-client kuqondisa i-Intl APIs nge-ECMAScript nge-tzdata elinikezwe: ukuqondisa iphathi elandelayo, ukuqondisa imali elandelayo, ukuqondisa amapopups elandelayo.",
-  "ad_reserve": "Isithombe se-Ad / Isibonelo se-AdSense (Phansi kwe-Console ye-Time Zone, Izinga lokuhlengisa lalandelayo)"
+  "ad_reserve": "Isithombe se-Ad / Isibonelo se-AdSense (Phansi kwe-Console ye-Time Zone, Izinga lokuhlengisa lalandelayo)",
+  "h2_myzone": "I-zone yakho leliyasengayo, UTC Offset & Canonical IANA Zone",
+  "lbl_date_time": "Usuku & Isikhathi:",
+  "btn_toggle_12h": "Shintsha ku-12h AM/PM",
+  "h2_conv": "Uhlelo Lwezikhathi Zezwe Lonke & Ubhalo Lwehora Yezwe",
+  "th_iana_zone": "I-IANA Time Zone",
+  "h2_utclocal": "I-UTC Clock Ephilayo & Uguqulusi Lwe-UTC Ku-Local Time",
+  "h2_meeting": "Uhlelo Lwezikhathi Zolungano Lwezidolobha Eziningi",
+  "h2_dst": "Imo Yomsebenzi Wosuku Olude (DST) & Ushintsho Lwekhlokhi Olulandelayo",
+  "h2_unix": "I-Unix Epoch Timestamp & Umdali We-Discord Dynamic Tag",
+  "h2_military": "I-Military Time (24-Hour) & Uguqulusi Lwe-12-Hour AM/PM"
 }

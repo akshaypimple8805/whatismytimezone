@@ -81,5 +81,15 @@
   "btn_mil_12": "Do 12h AM/PM",
   "btn_12_mil": "Do 24h Military",
   "privacy_sla": "100% precyzja po stronie klienta dzięki natywnej bibliotece ECMAScript Intl i tzdata przeglądarki: zero śledzenia IP, zero przechowywania na serwerze, zero okienek.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Poniżej konsoli strefy czasowej, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Poniżej konsoli strefy czasowej, Zero Layout Shift)",
+  "h2_myzone": "Twoja strefa czasowa na żywo, przesunięcie UTC i kanoniczna strefa IANA",
+  "btn_toggle_12h": "Przełącz na 12-godzinny format AM/PM",
+  "h2_conv": "Globalny konwerter stref czasowych i kalkulator różnicy godzin",
+  "lbl_date_time": "Data i godzina:",
+  "th_iana_zone": "Strefa czasowa IANA",
+  "h2_utclocal": "Zegar UTC na żywo i konwerter czasu UTC na czas lokalny",
+  "h2_meeting": "Planer nakładania się stref czasowych spotkań w wielu miastach",
+  "h2_dst": "Status czasu letniego (DST) i następna zmiana zegara",
+  "h2_unix": "Znacznik czasu epoki Unix i generator dynamicznych tagów Discord",
+  "h2_military": "Czas wojskowy (24-godzinny) i konwerter czasu 12-godzinnego AM/PM"
 }

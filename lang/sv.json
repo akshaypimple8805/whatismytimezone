@@ -81,5 +81,15 @@
   "btn_mil_12": "Till 12h AM/PM",
   "btn_12_mil": "Till 24h militär",
   "privacy_sla": "100% klientsidig precision via native ECMAScript Intl API och browser tzdata: noll IP-spårning, noll serverlagring, noll popup.",
-  "ad_reserve": "Sponsor / AdSense Redo Slot (Under Time Zone Console, Noll Layout Skift)"
+  "ad_reserve": "Sponsor / AdSense Redo Slot (Under Time Zone Console, Noll Layout Skift)",
+  "h2_myzone": "Din lokala tidszon, UTC-offset och kanoniska IANA-zon",
+  "btn_toggle_12h": "Växla till 12-timmars AM/PM",
+  "h2_conv": "Global tidsomvandlare och timdifferenskalkylator",
+  "lbl_date_time": "Datum & tid:",
+  "th_iana_zone": "IANA-tidszon",
+  "h2_utclocal": "Live UTC-klocka och UTC till lokal tid-omvandlare",
+  "h2_meeting": "Planerare för mötestid över flera städer",
+  "h2_dst": "Sommartid (DST) status och nästa klockbyte",
+  "h2_unix": "Unix-epokstidsstämpel och Discord dynamisk tagg-generator",
+  "h2_military": "Militär tid (24-timmars) och 12-timmars AM/PM-omvandlare"
 }

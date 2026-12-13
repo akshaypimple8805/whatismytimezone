@@ -81,5 +81,15 @@
   "btn_mil_12": "Auf 12h AM/PM umrechnen",
   "btn_12_mil": "Auf 24h Militär umrechnen",
   "privacy_sla": "100% clientseitige Präzisionszeitmessung über native ECMAScript Intl APIs und browser-tzdata: keine IP-Verfolgung, keine Server-Speicherung, keine Pop-ups.",
-  "ad_reserve": "Sponsor / AdSense Bereitstellungsplatz (Unter Zeit-Zone-Konsole, Null Layout-Shift)"
+  "ad_reserve": "Sponsor / AdSense Bereitstellungsplatz (Unter Zeit-Zone-Konsole, Null Layout-Shift)",
+  "h2_myzone": "Ihre Live-Zeitzone, UTC-Offset und kanonische IANA-Zone",
+  "btn_toggle_12h": "Auf 12-Stunden-Anzeige AM/PM umstellen",
+  "h2_conv": "Globaler Zeitzonen-Konverter und Stundenunterschied-Rechner",
+  "lbl_date_time": "Datum & Uhrzeit:",
+  "th_iana_zone": "IANA-Zeitzone",
+  "h2_utclocal": "Live-UTC-Uhr und UTC-zu-Lokalzeit-Konverter",
+  "h2_meeting": "Planer für Mehrstädte-Meeting-Zeitzonen-Überschneidungen",
+  "h2_dst": "Sommerzeit (DST) Status und nächste Uhrzeitänderung",
+  "h2_unix": "Unix-Epoch-Zeitstempel und Discord-Dynamischer-Tag-Generator",
+  "h2_military": "Militärzeit (24-Stunden) und 12-Stunden-AM/PM-Konverter"
 }

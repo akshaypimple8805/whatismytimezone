@@ -81,5 +81,15 @@
   "btn_mil_12": "Kwisibini AM/PM",
   "btn_12_mil": "Kwisibini 24h Military",
   "privacy_sla": "100% ukuqhubekisa ukuqhubekisa kwi-precision kwi-client ngokusemthethweni we-ECMAScript Intl APIs ne-broswer tzdata: ukuqhubekisa i-IP elidekile, ukuqhubekisa i-storage elidekile, ukuqhubeka i-popups elidekile.",
-  "ad_reserve": "Isikhuselo se-Ad / Isikhuselo se-AdSense (Phezulu kwi-Console ye-Time Zone, Ukuhlukanisa i-Layout okuyiziro)"
+  "ad_reserve": "Isikhuselo se-Ad / Isikhuselo se-AdSense (Phezulu kwi-Console ye-Time Zone, Ukuhlukanisa i-Layout okuyiziro)",
+  "h2_myzone": "I-zone yakho lexesha elingaphezulu, i-UTC Offset & i-Canonical IANA Zone",
+  "btn_toggle_12h": "Hlangana ku-12h AM/PM",
+  "lbl_date_time": "Ukuhlala & Ixesha:",
+  "h2_conv": "Uguqulelo Lwexesha Lomhlaba & Ibhalo Leentambo Zeeyure",
+  "th_iana_zone": "Ummandla Weexesha Lwe-IANA",
+  "h2_utclocal": "I-Uthi Yamanqanaba Yentsimbi Ye-UTC & Uguqulelo Lwe-UTC Kuzozo Lasekhaya",
+  "h2_meeting": "Umhlinzeki Weexesha Wentlanganiso Yezixeko Ezininzi",
+  "h2_dst": "Imeko Yexesha Lokusindisa (DST) & Uguqulelo Lwentliziyo Olulandelayo",
+  "h2_unix": "Isigaba Se-Unix Epoch & Umvelisi We-Tag Ye-Discord",
+  "h2_military": "Ixesha Lezwe Lonke (24-Hour) & Uguqulelo Lwe-12-Hour AM/PM"
 }

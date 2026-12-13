@@ -81,5 +81,15 @@
   "btn_mil_12": "Ke 12h AM/PM",
   "btn_12_mil": "Ke 24h Military",
   "privacy_sla": "Presisi waktu 100% sisi klien melalui API Intl ECMAScript native dan browser tzdata: zero IP tracking, zero server storage, zero popups.",
-  "ad_reserve": "Slot Sponsor / AdSense Siap (Di Bawah Konsol Zona Waktu, Nol Geser Layout)"
+  "ad_reserve": "Slot Sponsor / AdSense Siap (Di Bawah Konsol Zona Waktu, Nol Geser Layout)",
+  "h2_myzone": "Zona Waktu Aktif Anda, Offset UTC, dan Zona IANA Kanonis",
+  "btn_toggle_12h": "Beralih ke 12 jam AM/PM",
+  "h2_conv": "Konverter Zona Waktu Global & Kalkulator Selisih Jam",
+  "lbl_date_time": "Tanggal & Waktu:",
+  "th_iana_zone": "Zona Waktu IANA",
+  "h2_utclocal": "Jam UTC Langsung & Konverter UTC ke Waktu Lokal",
+  "h2_meeting": "Perencana Overlap Zona Waktu Rapat Multi-Kota",
+  "h2_dst": "Status Waktu Musiman (DST) & Perubahan Jam Berikutnya",
+  "h2_unix": "Stempel Waktu Epoch Unix & Generator Tag Dinamis Discord",
+  "h2_military": "Waktu Militer (24 Jam) & Konverter 12 Jam AM/PM"
 }

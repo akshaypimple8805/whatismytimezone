@@ -81,5 +81,15 @@
   "btn_mil_12": "Til 12h AM/PM",
   "btn_12_mil": "Til 24h Militi",
   "privacy_sla": "100% klientsíðan nákvæmni tíma með nativa ECMAScript Intl API og browser tzdata: niðurstæði IP-spjótning, niðurstæði serveralag, niðurstæði popups.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Undir Tíminnstæki, Engin Layout Verschiebung)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Undir Tíminnstæki, Engin Layout Verschiebung)",
+  "h2_myzone": "Lífsandi tímasvæði, UTC afvik og kánónískt IANA svæði",
+  "btn_toggle_12h": "Skipti yfir á 12 klst AM/PM",
+  "h2_conv": "Heimsvíð tímasvæðisvél & tímafrumsreiknari",
+  "lbl_date_time": "Dagsetning & tími:",
+  "th_iana_zone": "IANA Tímasvæði",
+  "h2_utclocal": "Lífsandi UTC klukka & UTC í staðbundinn tími",
+  "h2_meeting": "Margbæjarsamkomu tímasvæðis yfirliðsáætlun",
+  "h2_dst": "Sumartíma (DST) stöðu & næsta klukkabreyting",
+  "h2_unix": "Unix tímapunktur & Discord dýnamískur tágvörðari",
+  "h2_military": "Herjaðstími (24 klst) & 12 klst AM/PM vél"
 }

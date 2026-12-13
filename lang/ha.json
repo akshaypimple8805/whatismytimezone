@@ -81,5 +81,15 @@
   "btn_mil_12": "To 12h AM/PM",
   "btn_12_mil": "To 24h Military",
   "privacy_sla": "100% taimake da kuma native ECMAScript Intl API-ai da taimakon taimakon bayan taimakon bayan, taimakon bayan IP da aka taimaka, taimakon bayan server da aka taimaka, taimakon bayan popups.",
-  "ad_reserve": "Sannan / AdSense Karkara da Karkara (Bata Karkara da Console da Karkara da Karkara, Karkar da Karkara da Karkara)"
+  "ad_reserve": "Sannan / AdSense Karkara da Karkara (Bata Karkara da Console da Karkara da Karkara, Karkar da Karkara da Karkara)",
+  "h2_myzone": "Lokacin Duniya na Gida, Tsawon UTC & IANA Zone na Asali",
+  "btn_toggle_12h": "Canja zuwa 12h AM/PM",
+  "h2_conv": "Mayar da Kayan Aiki na Lokacin Duniya & Lissafi na Yawan Kwanaki",
+  "lbl_date_time": "Kwanaki & Lokaci:",
+  "h2_utclocal": "Kwallon UTC na Yau da Gobe & Mayar da UTC zuwa Lokacin Gida",
+  "h2_meeting": "Shirye-shiryen Taron Jirgin Sama na Birane da Yawan Lokaci",
+  "h2_dst": "Matsayin Lokacin Kwanan Wata (DST) & Canje-canje na Kwallon na Gaba",
+  "h2_unix": "Lambar Unix Epoch & Mayar da Alamar Discord",
+  "h2_military": "Lokacin Soja (24-Kwanaki) & Mayar da 12-Kwanaki AM/PM",
+  "th_iana_zone": "IANA Lokacin Wuri"
 }

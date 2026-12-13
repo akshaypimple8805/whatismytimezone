@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM ဖြင့် ပြန်လုပ်ရန်",
   "btn_12_mil": "24h Military (Military Time) ဖြင့် ပြန်လုပ်ရန်",
   "privacy_sla": "ECMAScript Intl API နှင့် browser tzdata ဖြင့် 100% client-side precision timing: zero IP tracking, zero server storage, zero popups.",
-  "ad_reserve": "စီးပွားရေးစက်စပ်ရုံ (Time Zone Console ျဖက်စက်ရုံ, Layout Shift Zero)"
+  "ad_reserve": "စီးပွားရေးစက်စပ်ရုံ (Time Zone Console ျဖက်စက်ရုံ, Layout Shift Zero)",
+  "btn_toggle_12h": "12h AM/PM က ပြောင်းရန်",
+  "lbl_date_time": "နေ့စဉ် & နာရီ:",
+  "th_iana_zone": "IANA တိုင်းခွေနယ်",
+  "h2_dst": "Daylight Saving Time (DST) နေရာ & အဆောက်အအုံ နာရီ ပြောင်းလဲချက်",
+  "h2_unix": "Unix Epoch Timestamp နှင့် Discord Dynamic Tag Generator",
+  "h2_military": "စစ်ဘေးအချိန် (24 နာရီ) နှင့် 12 နာရီ AM/PM ပြောင်းလဲရန်",
+  "h2_myzone": "သင့်ရဲ့ လိုက် ရက်စွဲချိန်၊ UTC ချက်ချင်းနှင့် Canonical IANA Zone",
+  "h2_conv": "ကမ္ဘာလုံးစလုံး ရက်စွဲချိန် ပြောင်းလဲရန် နှင့် နာရီခွဲခြားမှု ကုလသမဂ္ဂ",
+  "h2_meeting": "အများမြို့ စာချုပ် အချိန် ရက်စွဲချိန် ချိတ်ဆက်မှု အစီအစဉ်စီမံခန့်ခွဲရန်",
+  "h2_utclocal": "လိုက် UTC နာရီနှင့် UTC ကိုရေတီအချိန်ပြောင်းရန်ကွန်ဗာတာ"
 }

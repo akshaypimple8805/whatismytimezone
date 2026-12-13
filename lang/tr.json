@@ -81,5 +81,15 @@
   "btn_mil_12": "12h AM/PM'e çevir",
   "btn_12_mil": "24h Askerî'ye çevir",
   "privacy_sla": "100% istemci tarafı hassas zamanlama yerel ECMAScript Intl API'leri ve tarayıcı tzdata sayesinde: IP izleme yok, sunucu depolama yok, popup yok.",
-  "ad_reserve": "Sponsor / AdSense Hazır Slot (Zaman Dilimi Konsolunun Altı, Düzen Kayması Yok)"
+  "ad_reserve": "Sponsor / AdSense Hazır Slot (Zaman Dilimi Konsolunun Altı, Düzen Kayması Yok)",
+  "h2_myzone": "Canli Saat Diliminiz, UTC Farki ve Kanonik IANA Bolgesi",
+  "btn_toggle_12h": "12 saatlik AM/PM moda gec",
+  "h2_conv": "Global Saat Dilimi Donusturucu ve Saat Farki Hesaplayici",
+  "lbl_date_time": "Tarih ve Saat:",
+  "th_iana_zone": "IANA Saat Dilimi",
+  "h2_utclocal": "Canli UTC Saati ve UTC Yerel Saat Donusturucu",
+  "h2_meeting": "Coklu Sehirlere Gorusme Saati Dilimi Ust Ustu Gelme Planlayici",
+  "h2_dst": "Yaz Saati Uygulama Durumu ve Bir Sonraki Saat Degisikligi",
+  "h2_unix": "Unix Epoch Zaman Damgasi ve Discord Dinamik Etikett Uretici",
+  "h2_military": "Askeri Saat (24-Saatlik) ve 12-Saatlik AM/PM Donusturucu"
 }
