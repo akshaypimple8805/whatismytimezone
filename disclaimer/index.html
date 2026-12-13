@@ -60,20 +60,22 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Disclaimer</h1>
-      <p><em>Effective Date: December 10, 2026 &bull; Last updated: December 10, 2026</em></p>
-      <p><strong>WhatIsMyTimeZone</strong> (<code>https://whatismytimezone.maharashtraboardsolutions.net/</code>) is provided free as an informational browser utility for checking local IANA time zones, UTC offsets, Daylight Saving Time transitions, meeting overlaps, Unix timestamps, Discord tags, and 24-hour military times.</p>
-
-      <h2>1. Device Clock &amp; tzdata Dependencies</h2>
-      <p>Live clock readouts and detected time zones reflect your device's operating system clock, NTP synchronization, browser privacy settings (such as anti-fingerprinting UTC spoofing in hardened browsers), and your browser's installed IANA <code>tzdata</code> table. Sudden legislative DST changes enacted by national governments require an up-to-date browser and OS to appear accurately.</p>
-
-      <h2>2. Non-Affiliation Statement</h2>
-      <p>WhatIsMyTimeZone is an independent utility developed by Akshay Pimple and is <strong>not affiliated with, endorsed by, or sponsored by</strong> IANA, ICANN, NIST, Discord, Microsoft, Apple, Google, Nintendo, or any calendar software vendor.</p>
-
-      <h2>3. Limitation of Liability</h2>
-      <p>Always double-check critical flight departures, financial cutoffs, legal deadlines, and production server schedules against official authorities before acting on converted times.</p>
-    </section>
+<style>
+.tz-leg{padding-block:8px 18px}
+.tz-tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--bg-soft,#f8fafc);color:var(--primary,#9f1239);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.tz-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.tz-panel{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff));box-shadow:var(--shadow,none)}
+.tz-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.tz-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.tz-field input,.tz-field select,.tz-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));color:var(--text,#0f172a);font:inherit}
+@media(max-width:760px){.tz-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card tz-leg">
+  <span class="tz-tag">Scheduling Boundary</span>
+  <h1>Disclaimer</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>World clocks reflect your device hardware clock and browser IANA timezone bundle. Always verify critical flight departures, market opens, court filings, and government deadlines against official national time authorities. Independently run by Akshay Pimple; <strong>not affiliated with IANA, ICANN, NIST, Time.gov, Google, or TimeAndDate</strong>.</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

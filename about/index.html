@@ -60,23 +60,26 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>About Us | WhatIsMyTimeZone</h1>
-      <p><em>Last updated: December 10, 2026</em></p>
-      <p><strong>WhatIsMyTimeZone</strong> (<code>https://whatismytimezone.maharashtraboardsolutions.net/</code>) is built and maintained by <strong>Akshay Pimple</strong>, an independent web developer and utility maker. I built WhatIsMyTimeZone after noticing that many legacy time-zone pages still emit deprecated aliases such as <code>Asia/Calcutta</code>, hide mobile meeting planners behind paywalls or wide horizontal scrollbars, or bury simple UTC conversions underneath intrusive popups.</p>
-
-      <h2>1. Precision Chrono Engineering &amp; Canonical IANA Standards</h2>
-      <p>All calculations run directly in your browser using the ECMAScript <code>Intl.DateTimeFormat</code> API and your browser's up-to-date IANA <code>tzdata</code> rules. Our engine automatically normalizes legacy zone identifiers (for example mapping <code>Asia/Calcutta</code> to <code>Asia/Kolkata</code>, <code>Asia/Saigon</code> to <code>Asia/Ho_Chi_Minh</code>, and <code>Europe/Kiev</code> to <code>Europe/Kyiv</code>), scans 366 days ahead via binary search to pinpoint exact minute-level DST transitions, and computes ISO-8601 offsets, Unix Epoch seconds/milliseconds, Discord dynamic tags, and 24-hour military formats with zero server round-trips.</p>
-
-      <h2>2. Mobile-First Clarity &amp; Zero Paywall Policy</h2>
-      <p>Every tool in the 7-mode console is engineered to stay responsive from <code>375px</code> mobile screens up to wide desktop monitors with zero horizontal overflow. All seven utilities and all 72 language editions remain free to use without account logins or subscription gates.</p>
-
-      <h2>3. Zero-Tracking Privacy &amp; Clean Advertising Layout</h2>
-      <p>WhatIsMyTimeZone operates without user accounts or server-side location logging. Your Light/Night display theme (<code>tz_theme_v1</code>) and 12h/24h clock preference (<code>tz_fmt_v1</code>) remain strictly inside your browser's <code>localStorage</code>. To keep the site free globally, display ads (Google AdSense) sit inside a dedicated fixed-height slot below the main interactive console so above-the-fold controls never jump.</p>
-
-      <h2>4. Worldwide Remote Support &amp; Developer Contact</h2>
-      <p>We provide worldwide remote support for bug reports, missing IANA city entries, and translation refinements. Reach me directly at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> or via our <a href="/contact/">Contact Page</a> (24 to 48 hour response target). Connect on <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
-    </section>
+<style>
+.tz-leg{padding-block:8px 18px}
+.tz-tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--bg-soft,#f8fafc);color:var(--primary,#9f1239);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.tz-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.tz-panel{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff));box-shadow:var(--shadow,none)}
+.tz-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.tz-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.tz-field input,.tz-field select,.tz-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));color:var(--text,#0f172a);font:inherit}
+@media(max-width:760px){.tz-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card tz-leg">
+  <span class="tz-tag">IANA Tzdb Timepiece Engine</span>
+  <h1>Accurate World Clock, DST Rules &amp; Remote Scheduling</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Government Daylight Saving Time shifts and cross-border remote calls break manual UTC math constantly. Created by <strong>Akshay Pimple</strong>, <strong>WhatIsMyTimeZone</strong> (<code>https://whatismytimezone.maharashtraboardsolutions.net/</code>) reads your system's native EC-402 <code>Intl.DateTimeFormat</code> IANA database locally to display exact UTC offsets, DST transition flags, and overlap meeting slots.</p>
+  <div class="tz-2col">
+    <div class="tz-panel"><h3>Zero Location Tracking</h3><p>Detects your configured OS timezone string (like <code>America/New_York</code> or <code>Asia/Kolkata</code>) directly inside browser JavaScript without requesting GPS coordinates.</p></div>
+    <div class="tz-panel"><h3>Worldwide Maintenance</h3><p>Sustained free via Google AdSense. Support via <a href="/contact/">Contact Us</a> or <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h SLA). Links: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p></div>
+  </div>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

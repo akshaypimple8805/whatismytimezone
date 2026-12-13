@@ -60,27 +60,26 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Privacy Policy</h1>
-      <p><em>Effective Date: December 10, 2026 &bull; Last updated: December 10, 2026</em></p>
-      <p>Your privacy comes first on <strong>WhatIsMyTimeZone</strong> (<code>https://whatismytimezone.maharashtraboardsolutions.net/</code>). This policy explains how our client-side time zone utilities work inside your browser, what preferences are stored locally, and how Google advertising cookies operate.</p>
-
-      <h2>1. Client-Side Time Zone Detection, Local Storage &amp; Zero Server Logs</h2>
-      <p>WhatIsMyTimeZone is a static browser application with no user accounts, no geolocation GPS prompts, and no server-side database. All time zone detection (via <code>Intl.DateTimeFormat().resolvedOptions().timeZone</code>), UTC offsets, DST transition checks, meeting overlaps, Unix Epoch conversions, and military time calculations run strictly inside your device memory and are never transmitted to any backend server. Only your Light/Night theme preference (<code>tz_theme_v1</code>) and 12h/24h clock format toggle (<code>tz_fmt_v1</code>) are stored in your browser's <code>localStorage</code>.</p>
-
-      <h2>2. Google AdSense &amp; Third-Party Cookies</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies (including the DoubleClick DART cookie) to serve ads based on a visitor's prior visits to this website or other websites.</li>
-        <li>Learn how Google uses information from sites or apps that use our services here: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>You may opt out of personalized advertising anytime via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
-
-      <h2>3. GDPR / EEA / UK &amp; CCPA / CPRA Rights</h2>
-      <p>Visitors in the European Economic Area, United Kingdom, or California may request access, correction, or deletion of any direct email communication sent to us, and may manage or opt out of personalized ad cookies through browser controls or Google Ads Settings. We never sell personal information.</p>
-
-      <h2>4. Children's Privacy (COPPA)</h2>
-      <p>WhatIsMyTimeZone collects no registration data or personal profiles from children under 13. For any privacy inquiry, email <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
-    </section>
+<style>
+.tz-leg{padding-block:8px 18px}
+.tz-tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--bg-soft,#f8fafc);color:var(--primary,#9f1239);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.tz-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.tz-panel{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff));box-shadow:var(--shadow,none)}
+.tz-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.tz-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.tz-field input,.tz-field select,.tz-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));color:var(--text,#0f172a);font:inherit}
+@media(max-width:760px){.tz-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card tz-leg">
+  <span class="tz-tag">Clock Privacy Notice</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Your local clock, selected comparison cities, and meeting sliders operate cleanly in device memory without GPS prompts or server account logging.</p>
+  <div class="tz-2col">
+    <div class="tz-panel"><h3>Google AdSense &amp; Cookies</h3><p>Third-party ad vendors including Google use cookies for ad delivery. Review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and control personalization at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p></div>
+    <div class="tz-panel"><h3>GDPR, CCPA &amp; COPPA</h3><p>We never sell visitor data. EEA/UK visitors can manage ad cookies and request deletion of emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>. Not intended for children under 13 (COPPA).</p></div>
+  </div>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">
