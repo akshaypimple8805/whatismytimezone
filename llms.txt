@@ -13,5 +13,5 @@
 
 ## Architecture & Policies
 - Static zero-backend HTML5, CSS3, and Vanilla JavaScript powered natively by browser Intl.DateTimeFormat IANA tzdata with zero server tracking.
-- Contact and feedback: marathijosh143@gmail.com
+- Contact and feedback: kpimple234+tz@gmail.com
 - Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
